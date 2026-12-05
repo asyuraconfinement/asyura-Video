@@ -1,0 +1,60 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: "Montserrat", sans-serif; }
+    .num { color: #FFD23F; }
+    #name-card { position: absolute; left: 120px; right: 120px; top: 320px; text-align: center; color: #fff;
+      text-shadow: 0 3px 16px rgba(0,0,0,.55); }
+    .name { font-weight: 900; font-size: 76px; letter-spacing: 0.02em; }
+    .name-sub { font-weight: 700; font-size: 32px; letter-spacing: 0.08em; margin-top: 10px; white-space: nowrap; }
+    .lab { position: absolute; left: 120px; right: 120px; top: 330px; display: flex; justify-content: center; }
+    .pill { display: inline-block; padding: 16px 30px; border-radius: 999px; background: rgba(16,16,16,.62);
+      color: #fff; font-weight: 800; font-size: 34px; letter-spacing: 0.1em; backdrop-filter: blur(8px); }
+    #rating { position: absolute; inset: 0; color: #fff; text-align: center; }
+    #rating-scrim { position: absolute; left: 0; right: 0; top: 0; height: 1000px;
+      background: linear-gradient(to bottom, rgba(0,0,0,.6), rgba(0,0,0,.3) 65%, rgba(0,0,0,0)); }
+    .r-label { position: absolute; left: 120px; right: 120px; top: 310px; font-weight: 800; font-size: 40px; letter-spacing: 0.16em; }
+    .r-score { position: absolute; left: 120px; right: 120px; top: 370px; font-weight: 900; font-size: 230px; line-height: 1;
+      text-shadow: 0 6px 30px rgba(0,0,0,.5); }
+    .r-of { font-size: 120px; color: #fff; }
+    .r-stars { position: absolute; left: 120px; right: 120px; top: 640px; display: flex; justify-content: center; gap: 18px; }
+    .star { width: 84px; height: 84px; fill: #FFD23F; filter: drop-shadow(0 4px 10px rgba(0,0,0,.45)); }
+  </style>
+  <div id="root" data-composition-id="overlays" data-width="1080" data-height="1920" data-duration="46.708">
+    <div id="name-card" class="clip" data-start="8.792" data-duration="3.6" data-track-index="0">
+      <div class="name">PUAN EDLIN NUR</div>
+      <div class="name-sub"><span class="num">21</span> HARI BERPANTANG</div>
+      <div class="name-sub">BERSAMA ASYURA CONFINEMENT</div>
+    </div>
+    <div id="lab-care" class="clip lab" data-start="13.417" data-duration="2.6" data-track-index="0"><span class="pill">RAWATAN &amp; PENJAGAAN</span></div>
+    <div id="lab-food" class="clip lab" data-start="18.083" data-duration="2.6" data-track-index="0"><span class="pill">PEMAKANAN BERPANTANG</span></div>
+    <div id="lab-routine" class="clip lab" data-start="26.292" data-duration="2.6" data-track-index="0"><span class="pill">RUTIN HARIAN</span></div>
+    <div id="rating" class="clip" data-start="37.292" data-duration="3.8" data-track-index="0">
+      <div id="rating-scrim"></div>
+      <div class="r-label">RATING SERVIS CL</div>
+      <div class="r-score"><span class="num">5</span><span class="r-of">/<span class="num">5</span></span></div>
+      <div class="r-stars"><svg class="star" id="star-0" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg class="star" id="star-1" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg class="star" id="star-2" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg class="star" id="star-3" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><svg class="star" id="star-4" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#name-card .name", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 8.792);
+    tl.fromTo("#name-card .name-sub", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 8.942);
+    tl.to("#name-card .name, #name-card .name-sub", { opacity: 0, duration: 0.3 }, 12.042);
+    tl.fromTo("#lab-care .pill", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 13.417);
+    tl.to("#lab-care .pill", { opacity: 0, duration: 0.3 }, 15.667);
+    tl.fromTo("#lab-food .pill", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 18.083);
+    tl.to("#lab-food .pill", { opacity: 0, duration: 0.3 }, 20.333);
+    tl.fromTo("#lab-routine .pill", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 26.292);
+    tl.to("#lab-routine .pill", { opacity: 0, duration: 0.3 }, 28.542);
+    tl.fromTo("#rating-scrim", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 37.292);
+    tl.fromTo("#rating .r-label", { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 37.292);
+    tl.fromTo("#rating .r-score", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 37.392);
+    tl.fromTo("#star-0", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 37.742);
+    tl.fromTo("#star-1", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 37.832);
+    tl.fromTo("#star-2", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 37.922);
+    tl.fromTo("#star-3", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 38.012);
+    tl.fromTo("#star-4", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 38.102);
+    tl.to("#rating-scrim, #rating .r-label, #rating .r-score, #rating .r-stars", { opacity: 0, duration: 0.3 }, 40.742);
+    window.__timelines["overlays"] = tl;
+  </script>
+</template>

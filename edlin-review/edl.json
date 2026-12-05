@@ -1,0 +1,940 @@
+{
+ "duration": 46.708,
+ "cuts": [
+  {
+   "in": 9.458,
+   "out": 11.75,
+   "at": 0.0,
+   "zoom": 1.35,
+   "sec": "hook"
+  },
+  {
+   "in": 11.833,
+   "out": 13.958,
+   "at": 2.292,
+   "zoom": 1.35,
+   "sec": "hook"
+  },
+  {
+   "in": 191.875,
+   "out": 192.958,
+   "at": 4.417,
+   "zoom": 1.6,
+   "sec": "hook"
+  },
+  {
+   "in": 193.708,
+   "out": 195.042,
+   "at": 5.5,
+   "zoom": 1.6,
+   "sec": "hook"
+  },
+  {
+   "in": 195.167,
+   "out": 197.125,
+   "at": 6.833,
+   "zoom": 1.6,
+   "sec": "hook"
+  },
+  {
+   "in": 14.542,
+   "out": 16.667,
+   "at": 8.792,
+   "zoom": 1.0,
+   "sec": "found"
+  },
+  {
+   "in": 17.375,
+   "out": 18.708,
+   "at": 10.917,
+   "zoom": 1.0,
+   "sec": "found"
+  },
+  {
+   "in": 20.292,
+   "out": 21.458,
+   "at": 12.25,
+   "zoom": 1.0,
+   "sec": "found"
+  },
+  {
+   "in": 43.625,
+   "out": 48.292,
+   "at": 13.417,
+   "zoom": 1.3,
+   "sec": "care"
+  },
+  {
+   "in": 68.292,
+   "out": 72.833,
+   "at": 18.083,
+   "zoom": 1.0,
+   "sec": "food"
+  },
+  {
+   "in": 76.208,
+   "out": 77.792,
+   "at": 22.625,
+   "zoom": 1.35,
+   "sec": "food"
+  },
+  {
+   "in": 78.833,
+   "out": 80.917,
+   "at": 24.208,
+   "zoom": 1.0,
+   "sec": "food"
+  },
+  {
+   "in": 118.958,
+   "out": 122.0,
+   "at": 26.292,
+   "zoom": 1.0,
+   "sec": "routine"
+  },
+  {
+   "in": 124.875,
+   "out": 125.833,
+   "at": 29.333,
+   "zoom": 1.3,
+   "sec": "routine"
+  },
+  {
+   "in": 126.333,
+   "out": 127.583,
+   "at": 30.292,
+   "zoom": 1.3,
+   "sec": "routine"
+  },
+  {
+   "in": 130.625,
+   "out": 131.5,
+   "at": 31.542,
+   "zoom": 1.3,
+   "sec": "routine"
+  },
+  {
+   "in": 156.0,
+   "out": 157.708,
+   "at": 32.417,
+   "zoom": 1.0,
+   "sec": "routine"
+  },
+  {
+   "in": 158.333,
+   "out": 158.625,
+   "at": 34.125,
+   "zoom": 1.35,
+   "sec": "routine"
+  },
+  {
+   "in": 160.0,
+   "out": 162.875,
+   "at": 34.417,
+   "zoom": 1.35,
+   "sec": "routine"
+  },
+  {
+   "in": 183.125,
+   "out": 185.667,
+   "at": 37.292,
+   "zoom": 1.3,
+   "sec": "rating"
+  },
+  {
+   "in": 186.458,
+   "out": 187.75,
+   "at": 39.833,
+   "zoom": 1.0,
+   "sec": "rating"
+  },
+  {
+   "in": 188.0,
+   "out": 188.542,
+   "at": 41.125,
+   "zoom": 1.0,
+   "sec": "rating"
+  },
+  {
+   "in": 189.125,
+   "out": 190.333,
+   "at": 41.667,
+   "zoom": 1.0,
+   "sec": "rating"
+  },
+  {
+   "in": 204.208,
+   "out": 205.708,
+   "at": 42.875,
+   "zoom": 1.0,
+   "sec": "close"
+  },
+  {
+   "in": 207.125,
+   "out": 208.208,
+   "at": 44.375,
+   "zoom": 1.35,
+   "sec": "close"
+  },
+  {
+   "in": 208.542,
+   "out": 209.792,
+   "at": 45.458,
+   "zoom": 1.35,
+   "sec": "close"
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "start": 0.0,
+   "end": 8.792
+  },
+  {
+   "sec": "found",
+   "start": 8.792,
+   "end": 13.417
+  },
+  {
+   "sec": "care",
+   "start": 13.417,
+   "end": 18.083
+  },
+  {
+   "sec": "food",
+   "start": 18.083,
+   "end": 26.292
+  },
+  {
+   "sec": "routine",
+   "start": 26.292,
+   "end": 37.292
+  },
+  {
+   "sec": "rating",
+   "start": 37.292,
+   "end": 42.875
+  },
+  {
+   "sec": "close",
+   "start": 42.875,
+   "end": 46.708
+  }
+ ],
+ "words": [
+  {
+   "text": "VERY",
+   "start": 0.072,
+   "end": 0.622,
+   "sec": "hook"
+  },
+  {
+   "text": "VERY",
+   "start": 0.462,
+   "end": 0.842,
+   "sec": "hook"
+  },
+  {
+   "text": "LAST",
+   "start": 0.682,
+   "end": 1.082,
+   "sec": "hook"
+  },
+  {
+   "text": "MINUTE",
+   "start": 0.922,
+   "end": 1.482,
+   "sec": "hook"
+  },
+  {
+   "text": "SAYA",
+   "start": 1.322,
+   "end": 1.802,
+   "sec": "hook"
+  },
+  {
+   "text": "NAK",
+   "start": 1.732,
+   "end": 1.942,
+   "sec": "hook"
+  },
+  {
+   "text": "DAPAT",
+   "start": 1.782,
+   "end": 2.182,
+   "sec": "hook"
+  },
+  {
+   "text": "EMERGENCY",
+   "start": 2.368,
+   "end": 2.778,
+   "sec": "hook"
+  },
+  {
+   "text": "C-SECTION",
+   "start": 2.618,
+   "end": 3.598,
+   "sec": "hook"
+  },
+  {
+   "text": "KAN",
+   "start": 3.528,
+   "end": 3.758,
+   "sec": "hook"
+  },
+  {
+   "text": "HARI",
+   "start": 3.698,
+   "end": 4.058,
+   "sec": "hook"
+  },
+  {
+   "text": "TU",
+   "start": 3.948,
+   "end": 4.298,
+   "sec": "hook"
+  },
+  {
+   "text": "KAKAK",
+   "start": 4.492,
+   "end": 4.672,
+   "sec": "hook"
+  },
+  {
+   "text": "PUN",
+   "start": 4.582,
+   "end": 4.752,
+   "sec": "hook"
+  },
+  {
+   "text": "BERTUKAR",
+   "start": 4.592,
+   "end": 5.192,
+   "sec": "hook"
+  },
+  {
+   "text": "JADI",
+   "start": 5.082,
+   "end": 5.392,
+   "sec": "hook"
+  },
+  {
+   "text": "ORANG",
+   "start": 5.572,
+   "end": 6.142,
+   "sec": "hook"
+  },
+  {
+   "text": "JAGA",
+   "start": 6.032,
+   "end": 6.502,
+   "sec": "hook"
+  },
+  {
+   "text": "BABY",
+   "start": 6.342,
+   "end": 6.742,
+   "sec": "hook"
+  },
+  {
+   "text": "FOR",
+   "start": 6.907,
+   "end": 7.197,
+   "sec": "hook"
+  },
+  {
+   "text": "HOURS",
+   "start": 7.037,
+   "end": 7.637,
+   "sec": "hook"
+  },
+  {
+   "text": "DEKAT",
+   "start": 7.852,
+   "end": 8.447,
+   "sec": "hook"
+  },
+  {
+   "text": "HOSPITAL",
+   "start": 8.477,
+   "end": 8.697,
+   "sec": "hook"
+  },
+  {
+   "text": "TENGOK",
+   "start": 8.84,
+   "end": 9.45,
+   "sec": "found"
+  },
+  {
+   "text": "DEKAT",
+   "start": 9.29,
+   "end": 9.85,
+   "sec": "found"
+  },
+  {
+   "text": "INSTAGRAM",
+   "start": 9.73,
+   "end": 10.83,
+   "sec": "found"
+  },
+  {
+   "text": "TENGOK",
+   "start": 10.972,
+   "end": 11.502,
+   "sec": "found"
+  },
+  {
+   "text": "REVIEW",
+   "start": 11.352,
+   "end": 11.802,
+   "sec": "found"
+  },
+  {
+   "text": "SEMUA",
+   "start": 11.652,
+   "end": 12.132,
+   "sec": "found"
+  },
+  {
+   "text": "ALHAMDULILLAH",
+   "start": 12.308,
+   "end": 13.318,
+   "sec": "found"
+  },
+  {
+   "text": "PAGI",
+   "start": 13.482,
+   "end": 14.032,
+   "sec": "care"
+  },
+  {
+   "text": "SAYA",
+   "start": 14.092,
+   "end": 14.222,
+   "sec": "care"
+  },
+  {
+   "text": "BANGUN",
+   "start": 14.252,
+   "end": 14.682,
+   "sec": "care"
+  },
+  {
+   "text": "DIA",
+   "start": 14.522,
+   "end": 14.782,
+   "sec": "care"
+  },
+  {
+   "text": "DAH",
+   "start": 14.622,
+   "end": 14.922,
+   "sec": "care"
+  },
+  {
+   "text": "PREPARE",
+   "start": 14.822,
+   "end": 15.152,
+   "sec": "care"
+  },
+  {
+   "text": "EVERYTHING",
+   "start": 15.252,
+   "end": 15.562,
+   "sec": "care"
+  },
+  {
+   "text": "MAKAN",
+   "start": 15.482,
+   "end": 15.912,
+   "sec": "care"
+  },
+  {
+   "text": "PUN",
+   "start": 16.012,
+   "end": 16.392,
+   "sec": "care"
+  },
+  {
+   "text": "DAH",
+   "start": 16.482,
+   "end": 16.742,
+   "sec": "care"
+  },
+  {
+   "text": "TAK",
+   "start": 16.582,
+   "end": 17.242,
+   "sec": "care"
+  },
+  {
+   "text": "PAYAH",
+   "start": 17.192,
+   "end": 17.382,
+   "sec": "care"
+  },
+  {
+   "text": "FIKIR",
+   "start": 17.222,
+   "end": 17.552,
+   "sec": "care"
+  },
+  {
+   "text": "SANGAT",
+   "start": 17.652,
+   "end": 17.982,
+   "sec": "care"
+  },
+  {
+   "text": "SAYA",
+   "start": 18.152,
+   "end": 18.342,
+   "sec": "food"
+  },
+  {
+   "text": "NAK",
+   "start": 18.192,
+   "end": 18.542,
+   "sec": "food"
+  },
+  {
+   "text": "KURANGKAN",
+   "start": 18.392,
+   "end": 19.142,
+   "sec": "food"
+  },
+  {
+   "text": "BERAT",
+   "start": 19.052,
+   "end": 19.682,
+   "sec": "food"
+  },
+  {
+   "text": "BADAN",
+   "start": 19.562,
+   "end": 19.902,
+   "sec": "food"
+  },
+  {
+   "text": "SIKIT",
+   "start": 19.752,
+   "end": 20.162,
+   "sec": "food"
+  },
+  {
+   "text": "SO",
+   "start": 20.272,
+   "end": 20.412,
+   "sec": "food"
+  },
+  {
+   "text": "KAKAK",
+   "start": 20.512,
+   "end": 20.822,
+   "sec": "food"
+  },
+  {
+   "text": "TAHU",
+   "start": 20.762,
+   "end": 21.042,
+   "sec": "food"
+  },
+  {
+   "text": "PORSI",
+   "start": 20.942,
+   "end": 21.362,
+   "sec": "food"
+  },
+  {
+   "text": "NASI",
+   "start": 21.382,
+   "end": 21.802,
+   "sec": "food"
+  },
+  {
+   "text": "MACAM",
+   "start": 21.732,
+   "end": 22.102,
+   "sec": "food"
+  },
+  {
+   "text": "MANA",
+   "start": 21.992,
+   "end": 22.522,
+   "sec": "food"
+  },
+  {
+   "text": "DIA",
+   "start": 22.677,
+   "end": 22.847,
+   "sec": "food"
+  },
+  {
+   "text": "CUKUP",
+   "start": 22.797,
+   "end": 23.127,
+   "sec": "food"
+  },
+  {
+   "text": "CUKUPKAN",
+   "start": 23.067,
+   "end": 23.507,
+   "sec": "food"
+  },
+  {
+   "text": "LAUK",
+   "start": 23.447,
+   "end": 23.807,
+   "sec": "food"
+  },
+  {
+   "text": "TU",
+   "start": 23.657,
+   "end": 24.127,
+   "sec": "food"
+  },
+  {
+   "text": "BERJAYA",
+   "start": 24.275,
+   "end": 24.625,
+   "sec": "food"
+  },
+  {
+   "text": "SIKIT",
+   "start": 24.475,
+   "end": 24.705,
+   "sec": "food"
+  },
+  {
+   "text": "LAH",
+   "start": 24.825,
+   "end": 24.985,
+   "sec": "food"
+  },
+  {
+   "text": "TURUN",
+   "start": 24.915,
+   "end": 25.805,
+   "sec": "food"
+  },
+  {
+   "text": "TURUN",
+   "start": 25.655,
+   "end": 25.985,
+   "sec": "food"
+  },
+  {
+   "text": "TU",
+   "start": 25.835,
+   "end": 26.205,
+   "sec": "food"
+  },
+  {
+   "text": "MANDIAN",
+   "start": 26.338,
+   "end": 27.113,
+   "sec": "routine"
+  },
+  {
+   "text": "HERBA",
+   "start": 26.963,
+   "end": 27.333,
+   "sec": "routine"
+  },
+  {
+   "text": "DAH",
+   "start": 27.183,
+   "end": 27.533,
+   "sec": "routine"
+  },
+  {
+   "text": "SIAP",
+   "start": 27.483,
+   "end": 27.833,
+   "sec": "routine"
+  },
+  {
+   "text": "BOLEH",
+   "start": 27.713,
+   "end": 28.653,
+   "sec": "routine"
+  },
+  {
+   "text": "MANDI",
+   "start": 28.543,
+   "end": 29.253,
+   "sec": "routine"
+  },
+  {
+   "text": "DAH",
+   "start": 29.398,
+   "end": 29.718,
+   "sec": "routine"
+  },
+  {
+   "text": "TIDUR",
+   "start": 29.698,
+   "end": 30.198,
+   "sec": "routine"
+  },
+  {
+   "text": "KITA",
+   "start": 30.358,
+   "end": 30.498,
+   "sec": "routine"
+  },
+  {
+   "text": "ORANG",
+   "start": 30.508,
+   "end": 30.678,
+   "sec": "routine"
+  },
+  {
+   "text": "BUAT",
+   "start": 30.578,
+   "end": 30.798,
+   "sec": "routine"
+  },
+  {
+   "text": "RAWATAN",
+   "start": 30.648,
+   "end": 31.168,
+   "sec": "routine"
+  },
+  {
+   "text": "LAH",
+   "start": 31.258,
+   "end": 31.458,
+   "sec": "routine"
+  },
+  {
+   "text": "URUT",
+   "start": 31.607,
+   "end": 31.937,
+   "sec": "routine"
+  },
+  {
+   "text": "SEMUA",
+   "start": 31.777,
+   "end": 32.337,
+   "sec": "routine"
+  },
+  {
+   "text": "KAKAK",
+   "start": 32.457,
+   "end": 33.047,
+   "sec": "routine"
+  },
+  {
+   "text": "SEDIAKAN",
+   "start": 33.097,
+   "end": 33.457,
+   "sec": "routine"
+  },
+  {
+   "text": "MAKANAN",
+   "start": 33.487,
+   "end": 33.837,
+   "sec": "routine"
+  },
+  {
+   "text": "SEMUA",
+   "start": 33.717,
+   "end": 34.007,
+   "sec": "routine"
+  },
+  {
+   "text": "KALAU",
+   "start": 34.197,
+   "end": 34.332,
+   "sec": "routine"
+  },
+  {
+   "text": "ADA",
+   "start": 34.472,
+   "end": 34.957,
+   "sec": "routine"
+  },
+  {
+   "text": "BAJU",
+   "start": 34.797,
+   "end": 35.557,
+   "sec": "routine"
+  },
+  {
+   "text": "NAK",
+   "start": 35.457,
+   "end": 35.697,
+   "sec": "routine"
+  },
+  {
+   "text": "KENA",
+   "start": 35.537,
+   "end": 35.877,
+   "sec": "routine"
+  },
+  {
+   "text": "BASUH",
+   "start": 35.717,
+   "end": 36.277,
+   "sec": "routine"
+  },
+  {
+   "text": "KAKAK",
+   "start": 36.217,
+   "end": 36.757,
+   "sec": "routine"
+  },
+  {
+   "text": "TAHULAH",
+   "start": 36.707,
+   "end": 37.197,
+   "sec": "routine"
+  },
+  {
+   "text": "KAKAK",
+   "start": 37.357,
+   "end": 37.837,
+   "sec": "rating"
+  },
+  {
+   "text": "VERY",
+   "start": 37.767,
+   "end": 37.997,
+   "sec": "rating"
+  },
+  {
+   "text": "ACCOMMODATIVE",
+   "start": 37.882,
+   "end": 39.537,
+   "sec": "rating"
+  },
+  {
+   "text": "LAH",
+   "start": 39.477,
+   "end": 39.717,
+   "sec": "rating"
+  },
+  {
+   "text": "KAKAK",
+   "start": 39.885,
+   "end": 40.115,
+   "sec": "rating"
+  },
+  {
+   "text": "FAHAM",
+   "start": 40.165,
+   "end": 40.505,
+   "sec": "rating"
+  },
+  {
+   "text": "LAH",
+   "start": 40.455,
+   "end": 40.585,
+   "sec": "rating"
+  },
+  {
+   "text": "KENAPA",
+   "start": 40.455,
+   "end": 40.825,
+   "sec": "rating"
+  },
+  {
+   "text": "SAYA",
+   "start": 40.685,
+   "end": 41.035,
+   "sec": "rating"
+  },
+  {
+   "text": "TAK",
+   "start": 41.165,
+   "end": 41.295,
+   "sec": "rating"
+  },
+  {
+   "text": "BOLEH",
+   "start": 41.285,
+   "end": 41.555,
+   "sec": "rating"
+  },
+  {
+   "text": "BUAT",
+   "start": 41.712,
+   "end": 41.872,
+   "sec": "rating"
+  },
+  {
+   "text": "NI",
+   "start": 41.712,
+   "end": 42.052,
+   "sec": "rating"
+  },
+  {
+   "text": "BUAT",
+   "start": 41.972,
+   "end": 42.252,
+   "sec": "rating"
+  },
+  {
+   "text": "ITU",
+   "start": 42.092,
+   "end": 42.412,
+   "sec": "rating"
+  },
+  {
+   "text": "SEMUA",
+   "start": 42.492,
+   "end": 42.772,
+   "sec": "rating"
+  },
+  {
+   "text": "PANGGIL",
+   "start": 42.947,
+   "end": 43.827,
+   "sec": "close"
+  },
+  {
+   "text": "JE",
+   "start": 43.667,
+   "end": 43.947,
+   "sec": "close"
+  },
+  {
+   "text": "KAKAK",
+   "start": 43.787,
+   "end": 44.287,
+   "sec": "close"
+  },
+  {
+   "text": "AMBIL",
+   "start": 44.45,
+   "end": 45.01,
+   "sec": "close"
+  },
+  {
+   "text": "BABY",
+   "start": 44.85,
+   "end": 45.35,
+   "sec": "close"
+  },
+  {
+   "text": "SENANG",
+   "start": 45.537,
+   "end": 46.237,
+   "sec": "close"
+  },
+  {
+   "text": "SIKIT",
+   "start": 46.077,
+   "end": 46.457,
+   "sec": "close"
+  },
+  {
+   "text": "LAH",
+   "start": 46.297,
+   "end": 46.617,
+   "sec": "close"
+  }
+ ]
+}

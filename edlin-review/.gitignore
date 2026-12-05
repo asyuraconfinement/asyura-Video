@@ -1,0 +1,6 @@
+# Built from the Drive source with tools/cut_aroll.py (59 MB) — see PREVIEW.md
+assets/aroll.mp4
+.hyperframes/
+snapshots/**/*.png
+renders/
+node_modules/
