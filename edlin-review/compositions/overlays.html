@@ -4,7 +4,7 @@
     .num { color: #FFD23F; }
     #name-card { position: absolute; left: 120px; right: 120px; top: 320px; text-align: center; color: #fff;
       text-shadow: 0 3px 16px rgba(0,0,0,.55); }
-    .name { font-weight: 900; font-size: 76px; letter-spacing: 0.02em; }
+    .name { font-weight: 900; font-size: 66px; letter-spacing: 0.02em; }
     .name-sub { font-weight: 700; font-size: 32px; letter-spacing: 0.08em; margin-top: 10px; white-space: nowrap; }
     .lab { position: absolute; left: 120px; right: 120px; top: 330px; display: flex; justify-content: center; }
     .pill { display: inline-block; padding: 16px 30px; border-radius: 999px; background: rgba(16,16,16,.62);
@@ -19,7 +19,7 @@
     .r-stars { position: absolute; left: 120px; right: 120px; top: 640px; display: flex; justify-content: center; gap: 18px; }
     .star { width: 84px; height: 84px; fill: #FFD23F; filter: drop-shadow(0 4px 10px rgba(0,0,0,.45)); }
   </style>
-  <div id="root" data-composition-id="overlays" data-width="1080" data-height="1920" data-duration="46.708">
+  <div id="root" data-composition-id="overlays" data-width="1080" data-height="1920" data-duration="52.833">
     <div id="name-card" class="clip" data-start="8.792" data-duration="3.6" data-track-index="0">
       <div class="name">PUAN EDLIN NUR</div>
       <div class="name-sub"><span class="num">21</span> HARI BERPANTANG</div>
@@ -28,7 +28,7 @@
     <div id="lab-care" class="clip lab" data-start="13.417" data-duration="2.6" data-track-index="0"><span class="pill">RAWATAN &amp; PENJAGAAN</span></div>
     <div id="lab-food" class="clip lab" data-start="18.083" data-duration="2.6" data-track-index="0"><span class="pill">PEMAKANAN BERPANTANG</span></div>
     <div id="lab-routine" class="clip lab" data-start="26.292" data-duration="2.6" data-track-index="0"><span class="pill">RUTIN HARIAN</span></div>
-    <div id="rating" class="clip" data-start="37.292" data-duration="3.8" data-track-index="0">
+    <div id="rating" class="clip" data-start="42.542" data-duration="3.8" data-track-index="0">
       <div id="rating-scrim"></div>
       <div class="r-label">RATING SERVIS CL</div>
       <div class="r-score"><span class="num">5</span><span class="r-of">/<span class="num">5</span></span></div>
@@ -46,15 +46,15 @@
     tl.to("#lab-food .pill", { opacity: 0, duration: 0.3 }, 20.333);
     tl.fromTo("#lab-routine .pill", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 26.292);
     tl.to("#lab-routine .pill", { opacity: 0, duration: 0.3 }, 28.542);
-    tl.fromTo("#rating-scrim", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 37.292);
-    tl.fromTo("#rating .r-label", { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 37.292);
-    tl.fromTo("#rating .r-score", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 37.392);
-    tl.fromTo("#star-0", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 37.742);
-    tl.fromTo("#star-1", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 37.832);
-    tl.fromTo("#star-2", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 37.922);
-    tl.fromTo("#star-3", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 38.012);
-    tl.fromTo("#star-4", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 38.102);
-    tl.to("#rating-scrim, #rating .r-label, #rating .r-score, #rating .r-stars", { opacity: 0, duration: 0.3 }, 40.742);
+    tl.fromTo("#rating-scrim", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 42.542);
+    tl.fromTo("#rating .r-label", { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 42.542);
+    tl.fromTo("#rating .r-score", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 42.642);
+    tl.fromTo("#star-0", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 42.992);
+    tl.fromTo("#star-1", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 43.082);
+    tl.fromTo("#star-2", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 43.172);
+    tl.fromTo("#star-3", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 43.262);
+    tl.fromTo("#star-4", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 43.352);
+    tl.to("#rating-scrim, #rating .r-label, #rating .r-score, #rating .r-stars", { opacity: 0, duration: 0.3 }, 45.992);
     window.__timelines["overlays"] = tl;
   </script>
 </template>

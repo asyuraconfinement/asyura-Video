@@ -1,27 +1,24 @@
 <template>
   <style>
     #root { position: absolute; inset: 0; pointer-events: none; font-family: "Montserrat", sans-serif; }
-    #ec-bg { position: absolute; inset: 0; background: #F6F1E9; }
-    #ec-logo { position: absolute; left: 120px; right: 120px; top: 470px; text-align: center; color: #2F5D46; }
-    .ec-word { font-weight: 900; font-size: 116px; letter-spacing: 0.06em; line-height: 1; }
-    .ec-sub { font-weight: 600; font-size: 40px; letter-spacing: 0.5em; margin-top: 18px; padding-left: 0.5em; }
-    .ec-note { font-weight: 600; font-size: 30px; letter-spacing: 0.06em; margin-top: 70px; color: #6c6558; }
+    #ec-bg { position: absolute; inset: 0; background: #169D53; }
+    #ec-logo { position: absolute; left: 260px; top: 500px; width: 560px; height: 424px; }
+    #ec-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    #ec-note { position: absolute; left: 300px; right: 300px; top: 980px; text-align: center; color: #fff;
+      font-weight: 600; font-size: 30px; letter-spacing: 0.06em; white-space: nowrap; }
   </style>
   <div id="root" data-composition-id="endcard" data-width="1080" data-height="1920" data-duration="3.5">
     <div id="ec-bg" class="clip" data-start="0" data-duration="3.5" data-track-index="0"></div>
     <div id="ec-logo" class="clip" data-start="0" data-duration="3.5" data-track-index="1">
-      <!-- PLACEHOLDER: replace with the Asyura Confinement logo (assets/logo.png) -->
-      <div class="ec-word">ASYURA</div>
-      <div class="ec-sub">CONFINEMENT</div>
-      <div class="ec-note">Terima kasih, Puan Edlin</div>
+      <img id="ec-logo-img" src="assets/logo-white.png" alt="Asyura Confinement" />
     </div>
+    <div id="ec-note" class="clip" data-start="0" data-duration="3.5" data-track-index="2">Terima kasih, Puan Edlin</div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#ec-bg", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 0);
-    tl.fromTo("#ec-logo .ec-word", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0.3);
-    tl.fromTo("#ec-logo .ec-sub", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.55);
-    tl.fromTo("#ec-logo .ec-note", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 1.0);
+    tl.fromTo("#ec-logo-img", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.7, ease: "power3.out" }, 0.3);
+    tl.fromTo("#ec-note", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.0);
     window.__timelines["endcard"] = tl;
   </script>
 </template>

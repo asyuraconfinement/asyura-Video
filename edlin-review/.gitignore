@@ -4,3 +4,4 @@ assets/aroll.mp4
 snapshots/**/*.png
 renders/
 node_modules/
+assets/broll/

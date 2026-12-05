@@ -44,7 +44,7 @@ def main(src, edl_path, out, work):
             "-r", str(FPS), "-c:v", "libx264", "-preset", "medium", "-crf", "16",
             "-pix_fmt", "yuv420p", "-g", str(FPS), v)
         run("-ss", f"{start:.4f}", "-t", f"{d:.4f}", "-i", src, "-vn", "-ac", "1", "-ar", "48000",
-            "-af", f"apad,atrim=0:{d:.4f},afade=t=in:d={EDGE},afade=t=out:st={d - EDGE:.4f}:d={EDGE}", a)
+            "-af", f"volume={c.get('gain', 0)}dB,apad,atrim=0:{d:.4f},afade=t=in:d={EDGE},afade=t=out:st={d - EDGE:.4f}:d={EDGE}", a)
         vlist.append(v)
         alist.append(a)
     with open(f"{work}/v.txt", "w") as f:

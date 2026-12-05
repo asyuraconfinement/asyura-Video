@@ -12,7 +12,8 @@ import wave
 
 import numpy as np
 
-# (first word start, last word start, section, zoom). Zoom = punch-in factor.
+# (first word start, last word start, section, zoom[, gain dB, text]). Zoom = punch-in factor.
+# With text, the entry is one hand-timed word (source in/out) instead of transcript words.
 PHRASES = [
     # HOOK
     (9.52, 13.56, "hook", 1.35),        # very very last minute saya nak dapat, sebab emergency c-section kan hari tu
@@ -30,12 +31,14 @@ PHRASES = [
     (76.17, 77.35, "food", 1.35),       # dia cukup-cukupkan lauk tu
     (78.83, 80.57, "food", 1.0),        # berjaya sikit lah turun-turun tu
     # Daily routine
+    (101.03, 105.85, "routine", 1.0),   # selalunya saya sebelum subuh dah bangun sebab tukar shift dengan suami
     (118.68, 121.28, "routine", 1.0),   # mandian herba dah siap, boleh mandi
     (124.96, 127.28, "routine", 1.3),   # dah tidur, kita orang buat rawatan lah
     (130.30, 130.98, "routine", 1.3),   # urut semua
     (156.16, 157.38, "routine", 1.0),   # kakak sediakan makanan semua
     (157.68, 162.30, "routine", 1.35),  # kalau ada baju nak kena basuh kakak tahulah
     # Rating
+    (174.27, 174.97, "rating", 1.6, 6.0, "lima"),  # "lima" -- said softly, so taken by hand from the waveform (+6 dB)
     (183.15, 185.33, "rating", 1.3),    # kakak very accommodative lah
     (186.49, 189.95, "rating", 1.0),    # kakak faham lah kenapa saya tak boleh buat ni, buat itu semua
     # Close
@@ -81,7 +84,12 @@ def main(tr_path, wav_path, out_path):
         return 0 <= i < len(db) and db[i] > thr
 
     kept = []
-    for a, b, sec, zoom in PHRASES:
+    for ph in PHRASES:
+        a, b, sec, zoom = ph[:4]
+        gain = ph[4] if len(ph) > 4 else 0.0
+        if len(ph) > 5:
+            kept.append({"s": a, "e": b, "text": ph[5], "sec": sec, "zoom": zoom, "gain": gain})
+            continue
         for w in words:
             if a - 0.005 <= w["s"] <= b + 0.005 and round(w["s"], 2) not in DROP:
                 s, e = w["s"], w["e"]
@@ -101,16 +109,16 @@ def main(tr_path, wav_path, out_path):
                 while t > s + 0.1 and not voiced(t - FRAME):
                     t -= FRAME
                 e = min(t + 0.04, w["e"] + 0.08)
-                kept.append({"s": s, "e": e, "text": text, "sec": sec, "zoom": zoom})
+                kept.append({"s": s, "e": e, "text": text, "sec": sec, "zoom": zoom, "gain": gain})
 
     # Group words into continuous source segments.
     out = []
     for w in kept:
-        if out and w["s"] - out[-1]["out"] <= MAX_GAP and w["sec"] == out[-1]["sec"] and w["zoom"] == out[-1]["zoom"] and w["s"] > out[-1]["in"]:
+        if out and w["s"] - out[-1]["out"] <= MAX_GAP and w["sec"] == out[-1]["sec"] and w["zoom"] == out[-1]["zoom"] and w["gain"] == out[-1]["gain"] and w["s"] > out[-1]["in"]:
             out[-1]["out"] = max(out[-1]["out"], w["e"])
             out[-1]["words"].append(w)
         else:
-            out.append({"in": w["s"], "out": w["e"], "sec": w["sec"], "zoom": w["zoom"], "words": [w]})
+            out.append({"in": w["s"], "out": w["e"], "sec": w["sec"], "zoom": w["zoom"], "gain": w["gain"], "words": [w]})
     for i, seg in enumerate(out):
         seg["in"] = max(0.0, seg["in"] - KEEP_HEAD)
         seg["out"] = seg["out"] + KEEP_TAIL
@@ -135,7 +143,7 @@ def main(tr_path, wav_path, out_path):
             cap_words.append({"text": txt, "start": round(t + w["s"] - seg["in"], 3), "end": round(t + w["e"] - seg["in"], 3), "sec": seg["sec"]})
         if not sections or sections[-1]["sec"] != seg["sec"]:
             sections.append({"sec": seg["sec"], "start": round(t, 3)})
-        cuts.append({"in": round(seg["in"], 3), "out": round(seg["out"], 3), "at": round(t, 3), "zoom": seg["zoom"], "sec": seg["sec"]})
+        cuts.append({"in": round(seg["in"], 3), "out": round(seg["out"], 3), "at": round(t, 3), "zoom": seg["zoom"], "sec": seg["sec"], "gain": seg["gain"], "src": [round(w["s"], 3) for w in seg["words"]][:1]})
         t += dur
     for i, s in enumerate(sections):
         s["end"] = sections[i + 1]["start"] if i + 1 < len(sections) else round(t, 3)

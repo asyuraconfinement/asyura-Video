@@ -209,7 +209,7 @@ def main(edl_path):
     lab_css = f"""    .num {{ color: {YELLOW}; }}
     #name-card {{ position: absolute; left: 120px; right: 120px; top: 320px; text-align: center; color: #fff;
       text-shadow: 0 3px 16px rgba(0,0,0,.55); }}
-    .name {{ font-weight: 900; font-size: 76px; letter-spacing: 0.02em; }}
+    .name {{ font-weight: 900; font-size: 66px; letter-spacing: 0.02em; }}
     .name-sub {{ font-weight: 700; font-size: 32px; letter-spacing: 0.08em; margin-top: 10px; white-space: nowrap; }}
     .lab {{ position: absolute; left: 120px; right: 120px; top: 330px; display: flex; justify-content: center; }}
     .pill {{ display: inline-block; padding: 16px 30px; border-radius: 999px; background: rgba(16,16,16,.62);
@@ -228,22 +228,20 @@ def main(edl_path):
     )
 
     # ---------- end card (logo) ----------
-    ec_css = """    #ec-bg { position: absolute; inset: 0; background: #F6F1E9; }
-    #ec-logo { position: absolute; left: 120px; right: 120px; top: 470px; text-align: center; color: #2F5D46; }
-    .ec-word { font-weight: 900; font-size: 116px; letter-spacing: 0.06em; line-height: 1; }
-    .ec-sub { font-weight: 600; font-size: 40px; letter-spacing: 0.5em; margin-top: 18px; padding-left: 0.5em; }
-    .ec-note { font-weight: 600; font-size: 30px; letter-spacing: 0.06em; margin-top: 70px; color: #6c6558; }"""
+    # Brand green from the Asyura Confinement logo file; white logo kept inside the 9:16 safe area.
+    ec_css = """    #ec-bg { position: absolute; inset: 0; background: #169D53; }
+    #ec-logo { position: absolute; left: 260px; top: 500px; width: 560px; height: 424px; }
+    #ec-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    #ec-note { position: absolute; left: 300px; right: 300px; top: 980px; text-align: center; color: #fff;
+      font-weight: 600; font-size: 30px; letter-spacing: 0.06em; white-space: nowrap; }"""
     ec_body = """    <div id="ec-bg" class="clip" data-start="0" data-duration="%(d)s" data-track-index="0"></div>
     <div id="ec-logo" class="clip" data-start="0" data-duration="%(d)s" data-track-index="1">
-      <!-- PLACEHOLDER: replace with the Asyura Confinement logo (assets/logo.png) -->
-      <div class="ec-word">ASYURA</div>
-      <div class="ec-sub">CONFINEMENT</div>
-      <div class="ec-note">Terima kasih, Puan Edlin</div>
-    </div>""" % {"d": END_CARD}
+      <img id="ec-logo-img" src="assets/logo-white.png" alt="Asyura Confinement" />
+    </div>
+    <div id="ec-note" class="clip" data-start="0" data-duration="%(d)s" data-track-index="2">Terima kasih, Puan Edlin</div>""" % {"d": END_CARD}
     ec_js = """    tl.fromTo("#ec-bg", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 0);
-    tl.fromTo("#ec-logo .ec-word", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power3.out" }, 0.3);
-    tl.fromTo("#ec-logo .ec-sub", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.55);
-    tl.fromTo("#ec-logo .ec-note", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 1.0);"""
+    tl.fromTo("#ec-logo-img", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.7, ease: "power3.out" }, 0.3);
+    tl.fromTo("#ec-note", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.0);"""
     open("compositions/endcard.html", "w").write(scene("endcard", ec_body, ec_css, ec_js, END_CARD))
 
     # ---------- sound effects: peak lands one frame after the picture ----------
@@ -270,6 +268,43 @@ def main(edl_path):
             f'data-duration="{DUR[name]}" data-volume="{VOL[name]}" data-track-index="{lane}"></audio>'
         )
 
+    # ---------- B-roll from "Behind the scenes" (muted, over Puan Edlin's voice) ----------
+    # (clip, anchor: source second of the A-roll word it lands on, or None for 0, length, media in)
+    BROLL = [
+        ("hug", None, 2.0, 0.2),        # frame 0 / thumbnail: the tearful hug with the CL
+        ("cl-walk", 193.77, 2.4, 0.0),  # "orang jaga baby"
+        ("products", 45.09, 2.0, 0.3),  # "prepare everything"
+        ("husband", 104.73, 2.6, 0.2),  # "tukar shift dengan suami"
+        ("herbs", 118.68, 2.4, 0.2),    # "mandian herba dah siap"
+        ("treatment", 125.70, 2.3, 0.3),  # "kita orang buat rawatan"
+        ("chat", 187.17, 2.4, 0.3),     # "kenapa saya tak boleh buat ni"
+    ]
+
+    def out_time(src):
+        for c in edl["cuts"]:
+            if c["in"] - 0.5 <= src < c["out"]:
+                return round(c["at"] + max(0.0, src - c["in"]), 3)
+        raise ValueError(f"source {src}s is not in the cut")
+
+    broll = []
+    starts = [0.0 if a is None else out_time(a) for _, a, _, _ in BROLL]
+    for i, (name, anchor, dur, m_in) in enumerate(BROLL):
+        st = starts[i]
+        if i + 1 < len(starts):
+            dur = round(min(dur, starts[i + 1] - st), 3)  # never overlap the next insert
+        broll.append(
+            f'      <video id="br-{name}" class="clip broll" src="assets/broll/{name}.mp4" data-start="{st}" data-duration="{dur}"\n'
+            f'        data-media-start="{m_in}" muted playsinline data-track-index="1" style="z-index: 2"\n'
+            f'        data-color-grading="{GRADE}"></video>'
+        )
+    photo_st = out_time(207.18)  # "ambil baby, senang sikit lah" -> the cheek-to-cheek photo, into the logo
+    photo_d = round(speech - photo_st, 3)
+    broll.append(
+        f'      <div id="br-photo" class="clip" data-start="{photo_st}" data-duration="{photo_d}" data-track-index="1" style="z-index: 2">\n'
+        f'        <img id="br-photo-img" src="assets/broll/photo-hug.jpg" alt="Puan Edlin bersama CL" data-color-grading="{GRADE}" />\n'
+        f'      </div>'
+    )
+
     # ---------- punch-ins on the A-roll ----------
     punch = []
     for c in edl["cuts"]:
@@ -287,6 +322,9 @@ def main(edl_path):
       #root {{ position: relative; width: 100%; height: 100%; overflow: hidden; }}
       #frame {{ position: absolute; inset: 0; }}
       #aroll {{ position: absolute; left: 0; top: 0; width: {W}px; height: {H}px; object-fit: cover; }}
+      .broll {{ position: absolute; left: 0; top: 0; width: {W}px; height: {H}px; object-fit: cover; }}
+      #br-photo {{ position: absolute; inset: 0; overflow: hidden; }}
+      #br-photo-img {{ position: absolute; left: 0; top: 0; width: {W}px; height: {H}px; object-fit: cover; object-position: 50% 40%; }}
     </style>
   </head>
   <body>
@@ -297,6 +335,9 @@ def main(edl_path):
           data-has-audio="true" data-volume="1" playsinline data-track-index="0" style="z-index: 1"
           data-color-grading="{GRADE}"></video>
       </div>
+
+      <!-- B-roll: behind the scenes, cut in over the interview (tools/prep_broll.py) -->
+{chr(10).join(broll)}
 
       <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html"
         data-start="0" data-duration="{h_end}" data-track-index="1" data-track-kind="graphics" style="z-index: 3"></div>
@@ -314,6 +355,7 @@ def main(edl_path):
       const tl = gsap.timeline({{ paused: true }});
       tl.set("#frame", {{ transformOrigin: "{FOCUS}", scale: 1 }}, 0);
 {chr(10).join(punch)}
+      tl.fromTo("#br-photo-img", {{ scale: 1.0 }}, {{ scale: 1.08, duration: {photo_d + 0.3}, ease: "none" }}, {photo_st});
       window.__timelines["main"] = tl;
     </script>
   </body>
