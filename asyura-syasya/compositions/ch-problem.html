@@ -16,7 +16,7 @@
   <div id="root" data-composition-id="ch-problem" data-width="1080" data-height="1920" data-composition-variables='[{"id": "kicker", "type": "string", "label": "Label", "default": "CABARAN IBU BARU"}, {"id": "line1", "type": "string", "label": "Tajuk baris 1", "default": "BERPANTANG SAMBIL"}, {"id": "line2", "type": "string", "label": "Tajuk baris 2 (hijau)", "default": "JAGA BABY PRAMATANG"}]'>
     <div id="ch-problem-scrim" class="scrim"></div>
     <div id="ch-problem-kicker" class="kicker"><span data-var-text="kicker">CABARAN IBU BARU</span></div>
-    <div id="ch-problem-head" class="head"><div class="l1" style="font-size:54px"><span class="w ch-problem-w">BERPANTANG</span> <span class="w ch-problem-w">SAMBIL</span></div><div class="l2" style="font-size:49px"><span class="w ch-problem-w">JAGA</span> <span class="w ch-problem-w">BABY</span> <span class="w ch-problem-w">PRAMATANG</span></div></div>
+    <div id="ch-problem-head" class="head"><div class="l1" style="font-size:48px"><span class="w ch-problem-w">BERPANTANG</span> <span class="w ch-problem-w">SAMBIL</span></div><div class="l2" style="font-size:44px"><span class="w ch-problem-w">JAGA</span> <span class="w ch-problem-w">BABY</span> <span class="w ch-problem-w">PRAMATANG</span></div></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
@@ -25,7 +25,7 @@
     tl.fromTo(".ch-problem-w", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.08 }, 0.27);
     tl.to(".ch-problem-w", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in", stagger: 0.03 }, 3.15);
     tl.to("#ch-problem-scrim", { opacity: 0, duration: 0.3, ease: "power2.in" }, 3.2);
-    tl.to("#ch-problem-kicker", { opacity: 0, filter: "blur(6px)", duration: 0.2, ease: "power2.in" }, 9.25);
+    tl.to("#ch-problem-kicker", { opacity: 0, filter: "blur(6px)", duration: 0.2, ease: "power2.in" }, 8.86);
     window.__timelines["ch-problem"] = tl;
   </script>
 </template>

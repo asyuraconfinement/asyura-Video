@@ -13,18 +13,18 @@
     .head .w { display: inline-block; }
 
   </style>
-  <div id="root" data-composition-id="ch-hook" data-width="1080" data-height="1920" data-composition-variables='[{"id": "kicker", "type": "string", "label": "Label", "default": "KISAH SEBENAR \u00b7 PUAN SYASYA"}, {"id": "line1", "type": "string", "label": "Tajuk baris 1", "default": "FIRST BABY,"}, {"id": "line2", "type": "string", "label": "Tajuk baris 2 (hijau)", "default": "LAHIR PRAMATANG"}]'>
+  <div id="root" data-composition-id="ch-hook" data-width="1080" data-height="1920" data-composition-variables='[{"id": "kicker", "type": "string", "label": "Label", "default": "KISAH SEBENAR \u00b7 PUAN SYASYA"}, {"id": "line1", "type": "string", "label": "Tajuk baris 1", "default": "KALAU SAYA TAK / AMBIL CL."}, {"id": "line2", "type": "string", "label": "Tajuk baris 2 (hijau)", "default": "MUNGKIN\u2026"}]'>
     <div id="ch-hook-scrim" class="scrim"></div>
     <div id="ch-hook-kicker" class="kicker"><span data-var-text="kicker">KISAH SEBENAR · PUAN SYASYA</span></div>
-    <div id="ch-hook-head" class="head"><div class="l1" style="font-size:80px"><span class="w ch-hook-w">FIRST</span> <span class="w ch-hook-w">BABY,</span></div><div class="l2" style="font-size:62px"><span class="w ch-hook-w">LAHIR</span> <span class="w ch-hook-w">PRAMATANG</span></div></div>
+    <div id="ch-hook-head" class="head"><div class="l1" style="font-size:58px"><span class="w ch-hook-w">KALAU</span> <span class="w ch-hook-w">SAYA</span> <span class="w ch-hook-w">TAK</span></div><div class="l1" style="font-size:80px"><span class="w ch-hook-w">AMBIL</span> <span class="w ch-hook-w">CL.</span></div><div class="l2" style="font-size:80px"><span class="w ch-hook-w">MUNGKIN…</span></div></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#ch-hook-head", { scale: 1.06 }, { scale: 1, duration: 0.7, ease: "expo.out" }, 0);
     tl.fromTo("#ch-hook-kicker", { opacity: 1 }, { opacity: 1, duration: 0.1 }, 0);
-    tl.to(".ch-hook-w", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in", stagger: 0.03 }, 6.2);
-    tl.to("#ch-hook-scrim", { opacity: 0, duration: 0.3, ease: "power2.in" }, 6.25);
-    tl.to("#ch-hook-kicker", { opacity: 0, filter: "blur(6px)", duration: 0.2, ease: "power2.in" }, 6.47);
+    tl.to(".ch-hook-w", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in", stagger: 0.03 }, 4.65);
+    tl.to("#ch-hook-scrim", { opacity: 0, duration: 0.3, ease: "power2.in" }, 4.7);
+    tl.to("#ch-hook-kicker", { opacity: 0, filter: "blur(6px)", duration: 0.2, ease: "power2.in" }, 4.7);
     window.__timelines["ch-hook"] = tl;
   </script>
 </template>

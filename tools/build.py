@@ -104,7 +104,7 @@ TITLE_CSS = f"""
     .head .w {{ display: inline-block; }}
 """
 
-SAFE_W = 690                      # 9:16 safe column (TikTok / Reels / Shorts)
+SAFE_W = 610                      # 9:16 safe column (TikTok / Reels / Shorts)
 def fit(text, base, k=0.74, lo=44):
     """Rough Montserrat-900 width model: shrink a line until it fits the safe column."""
     return int(max(lo, min(base, SAFE_W / (max(len(text), 1) * k))))

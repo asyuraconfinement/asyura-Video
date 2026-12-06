@@ -16,7 +16,7 @@
   <div id="root" data-composition-id="ch-rec" data-width="1080" data-height="1920" data-composition-variables='[{"id": "kicker", "type": "string", "label": "Label", "default": "KENAPA ASYURA"}, {"id": "line1", "type": "string", "label": "Tajuk baris 1", "default": "NEXT BABY?"}, {"id": "line2", "type": "string", "label": "Tajuk baris 2 (hijau)", "default": "ASYURA LAGI"}]'>
     <div id="ch-rec-scrim" class="scrim"></div>
     <div id="ch-rec-kicker" class="kicker"><span data-var-text="kicker">KENAPA ASYURA</span></div>
-    <div id="ch-rec-head" class="head"><div class="l1" style="font-size:80px"><span class="w ch-rec-w">NEXT</span> <span class="w ch-rec-w">BABY?</span></div><div class="l2" style="font-size:80px"><span class="w ch-rec-w">ASYURA</span> <span class="w ch-rec-w">LAGI</span></div></div>
+    <div id="ch-rec-head" class="head"><div class="l1" style="font-size:80px"><span class="w ch-rec-w">NEXT</span> <span class="w ch-rec-w">BABY?</span></div><div class="l2" style="font-size:74px"><span class="w ch-rec-w">ASYURA</span> <span class="w ch-rec-w">LAGI</span></div></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
@@ -25,7 +25,7 @@
     tl.fromTo(".ch-rec-w", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.08 }, 0.27);
     tl.to(".ch-rec-w", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in", stagger: 0.03 }, 3.15);
     tl.to("#ch-rec-scrim", { opacity: 0, duration: 0.3, ease: "power2.in" }, 3.2);
-    tl.to("#ch-rec-kicker", { opacity: 0, filter: "blur(6px)", duration: 0.2, ease: "power2.in" }, 9.17);
+    tl.to("#ch-rec-kicker", { opacity: 0, filter: "blur(6px)", duration: 0.2, ease: "power2.in" }, 7.9);
     window.__timelines["ch-rec"] = tl;
   </script>
 </template>

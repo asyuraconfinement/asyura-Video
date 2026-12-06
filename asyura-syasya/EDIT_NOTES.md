@@ -30,8 +30,17 @@ Logo Asyura Confinement + "Terima kasih, Puan Syasya" di hujung (79.2 s).
 - **SFX**: impact pada hook, whoosh pada setiap tajuk bab, pop + sparkle pada rating 11/10, whoosh sinematik ke logo.
 - **Tiada muzik latar** — tiada sumber muzik berlesen dalam projek. Letak fail lagu dalam `assets/` kalau mahu, saya boleh mix (duck bawah suara ~0.14).
 
+## Semakan v2 (maklum balas klien)
+- Hook berhenti pada "tengah serabut" — "la kot" dibuang.
+- Tajuk hook: "KALAU SAYA TAK AMBIL CL. MUNGKIN…".
+- Semua "aaa / haa / erm" dan perkataan "kot" dibuang. Setiap potongan disemak dengan transkripsi semula audio yang telah disambung (dengan dan tanpa prompt pengesan filler) serta pitch suara (filler Puan Syasya = vokal rata ~190–220 Hz).
+- "Hai," di awal intro dibuang, jadi intro bermula pada "Nama saya Syasya".
+- B-roll pada ~0:15 ditukar kepada shot CL menyusukan bayi yang jelas fokus (IMG_9965). Shot DJI lama kabur dan banyak dinding.
+- Tempoh baharu: 76.0 s (ucapan 72.2 s + logo 3.6 s). Tiada jeda ≥0.5 s.
+- Kapsyen disempitkan ke lajur 610 px supaya jauh dari butang TikTok.
+
 ## Fail
-- `index.html` — timeline utama (35 potongan interview, 11 B-roll, SFX, punch-in).
+- `index.html` — timeline utama (38 potongan interview, 11 B-roll, SFX, punch-in).
 - `compositions/` — hook, namecard, tajuk bab, rating, captions, endcard.
 - `assets/interview/syasya-selects.mp4` — bahagian interview yang digunakan (dengan handle 0.3 s) + audio yang telah diproses.
 - `../tools/` — skrip yang jana edit ini (edl.py → selects.py → broll_time.py → build.py).

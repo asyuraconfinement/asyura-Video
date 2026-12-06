@@ -16,7 +16,7 @@
   <div id="root" data-composition-id="ch-food" data-width="1080" data-height="1920" data-composition-variables='[{"id": "kicker", "type": "string", "label": "Label", "default": "PEMAKANAN BERPANTANG"}, {"id": "line1", "type": "string", "label": "Tajuk baris 1", "default": "MENU PANTANG"}, {"id": "line2", "type": "string", "label": "Tajuk baris 2 (hijau)", "default": "YANG TAK DISANGKA"}]'>
     <div id="ch-food-scrim" class="scrim"></div>
     <div id="ch-food-kicker" class="kicker"><span data-var-text="kicker">PEMAKANAN BERPANTANG</span></div>
-    <div id="ch-food-head" class="head"><div class="l1" style="font-size:77px"><span class="w ch-food-w">MENU</span> <span class="w ch-food-w">PANTANG</span></div><div class="l2" style="font-size:54px"><span class="w ch-food-w">YANG</span> <span class="w ch-food-w">TAK</span> <span class="w ch-food-w">DISANGKA</span></div></div>
+    <div id="ch-food-head" class="head"><div class="l1" style="font-size:68px"><span class="w ch-food-w">MENU</span> <span class="w ch-food-w">PANTANG</span></div><div class="l2" style="font-size:48px"><span class="w ch-food-w">YANG</span> <span class="w ch-food-w">TAK</span> <span class="w ch-food-w">DISANGKA</span></div></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
@@ -25,7 +25,7 @@
     tl.fromTo(".ch-food-w", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.08 }, 0.27);
     tl.to(".ch-food-w", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in", stagger: 0.03 }, 3.15);
     tl.to("#ch-food-scrim", { opacity: 0, duration: 0.3, ease: "power2.in" }, 3.2);
-    tl.to("#ch-food-kicker", { opacity: 0, filter: "blur(6px)", duration: 0.2, ease: "power2.in" }, 9.14);
+    tl.to("#ch-food-kicker", { opacity: 0, filter: "blur(6px)", duration: 0.2, ease: "power2.in" }, 8.86);
     window.__timelines["ch-food"] = tl;
   </script>
 </template>

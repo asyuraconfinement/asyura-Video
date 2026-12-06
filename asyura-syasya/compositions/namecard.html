@@ -22,7 +22,7 @@
   </style>
   <div id="root" data-composition-id="namecard" data-width="1080" data-height="1920" data-composition-variables='[{"id": "name", "type": "string", "label": "Nama", "default": "PUAN SYASYA"}]'>
     <div id="nm-scrim" class="scrim"></div>
-    <div id="nm-name" class="name" style="font-size:84px" data-var-text="name">PUAN SYASYA</div>
+    <div id="nm-name" class="name" style="font-size:74px" data-var-text="name">PUAN SYASYA</div>
     <div id="nm-rule" class="rule"></div>
     <div id="nm-sub" class="sub">SEBULAN BERPANTANG BERSAMA<br><b>ASYURA CONFINEMENT</b></div>
   </div>
@@ -32,8 +32,8 @@
     tl.fromTo("#nm-name", { opacity: 0, scale: 1.12, filter: "blur(8px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out" }, 0.15);
     tl.fromTo("#nm-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "expo.out" }, 0.45);
     tl.fromTo("#nm-sub", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.55);
-    tl.to(["#nm-name", "#nm-rule", "#nm-sub"], { opacity: 0, filter: "blur(6px)", duration: 0.22, ease: "power2.in" }, 7.3);
-    tl.to("#nm-scrim", { opacity: 0, duration: 0.3, ease: "power2.in" }, 7.35);
+    tl.to(["#nm-name", "#nm-rule", "#nm-sub"], { opacity: 0, filter: "blur(6px)", duration: 0.22, ease: "power2.in" }, 6.175);
+    tl.to("#nm-scrim", { opacity: 0, duration: 0.3, ease: "power2.in" }, 6.225);
     window.__timelines["namecard"] = tl;
   </script>
 </template>

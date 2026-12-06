@@ -28,4 +28,15 @@ for i, r in enumerate(table):
                     "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", f"{tmp}/p{i:02d}.mp4"], check=True)
 open(f"{tmp}/list.txt", "w").write("".join(f"file 'p{i:02d}.mp4'\n" for i in range(len(table))))
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt", "-c", "copy", "-movflags", "+faststart", OUT], check=True)
+# concat drifts if a part's real length differs from the request: re-anchor every clip on measured part lengths
+pos = 0.0
+for i, r in enumerate(table):
+    r["sel_in"] = round(pos, 3)
+    pos += float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f"{tmp}/p{i:02d}.mp4"],
+                                capture_output=True, text=True, check=True).stdout)
+for c in e["clips"]:
+    r = next(r for r in table if r["src_in"] <= c["src"] < r["src_out"])
+    c["media_start"] = round(r["sel_in"] + c["src"] - r["src_in"], 3)
+json.dump(e, open(f"{WORK}/edl.json", "w"), indent=1)
+json.dump(table, open(f"{WORK}/selects_table.json", "w"), indent=1)
 print(len(table), "ranges,", round(pos, 2), "s selects")

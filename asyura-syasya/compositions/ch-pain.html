@@ -16,7 +16,7 @@
   <div id="root" data-composition-id="ch-pain" data-width="1080" data-height="1920" data-composition-variables='[{"id": "kicker", "type": "string", "label": "Label", "default": "KERISAUAN SEBELUM BERSALIN"}, {"id": "line1", "type": "string", "label": "Tajuk baris 1", "default": "TAK PERNAH ADA"}, {"id": "line2", "type": "string", "label": "Tajuk baris 2 (hijau)", "default": "PENGALAMAN"}]'>
     <div id="ch-pain-scrim" class="scrim"></div>
     <div id="ch-pain-kicker" class="kicker"><span data-var-text="kicker">KERISAUAN SEBELUM BERSALIN</span></div>
-    <div id="ch-pain-head" class="head"><div class="l1" style="font-size:66px"><span class="w ch-pain-w">TAK</span> <span class="w ch-pain-w">PERNAH</span> <span class="w ch-pain-w">ADA</span></div><div class="l2" style="font-size:80px"><span class="w ch-pain-w">PENGALAMAN</span></div></div>
+    <div id="ch-pain-head" class="head"><div class="l1" style="font-size:58px"><span class="w ch-pain-w">TAK</span> <span class="w ch-pain-w">PERNAH</span> <span class="w ch-pain-w">ADA</span></div><div class="l2" style="font-size:80px"><span class="w ch-pain-w">PENGALAMAN</span></div></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
@@ -25,7 +25,7 @@
     tl.fromTo(".ch-pain-w", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.08 }, 0.27);
     tl.to(".ch-pain-w", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in", stagger: 0.03 }, 3.15);
     tl.to("#ch-pain-scrim", { opacity: 0, duration: 0.3, ease: "power2.in" }, 3.2);
-    tl.to("#ch-pain-kicker", { opacity: 0, filter: "blur(6px)", duration: 0.2, ease: "power2.in" }, 9.63);
+    tl.to("#ch-pain-kicker", { opacity: 0, filter: "blur(6px)", duration: 0.2, ease: "power2.in" }, 7.79);
     window.__timelines["ch-pain"] = tl;
   </script>
 </template>
