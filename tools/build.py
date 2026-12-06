@@ -118,7 +118,7 @@ def chapter(cid, kicker, l1, l2, dur, head_hold=3.0, frame0=False):
                  {"id": "line2", "type": "string", "label": "Tajuk baris 2 (hijau)", "default": l2}]
     markup = f"""    <div id="{cid}-scrim" class="scrim"></div>
     <div id="{cid}-kicker" class="kicker"><span data-var-text="kicker">{html.escape(kicker)}</span></div>
-    <div id="{cid}-head" class="head"><div class="l1" style="font-size:{fit(l1, 80)}px">{words_of(l1, cid + '-w')}</div><div class="l2" style="font-size:{fit(l2, 80)}px">{words_of(l2, cid + '-w')}</div></div>"""
+    <div id="{cid}-head" class="head">{"".join(f'<div class="l1" style="font-size:{fit(x, 80)}px">{words_of(x, cid + "-w")}</div>' for x in l1.split(" / "))}<div class="l2" style="font-size:{fit(l2, 80)}px">{words_of(l2, cid + '-w')}</div></div>"""
     t_in = 0.0 if frame0 else 0.15
     hold_end = min(t_in + head_hold, dur - 0.3)
     if frame0:   # thumbnail frame: title already on screen, settles in
@@ -150,7 +150,7 @@ def sound(sid, file, at, vol, peak=0.0, lane=5):
                f'data-track-index="{lane}" data-volume="{vol}"></audio>')
 
 CHAPTERS = [  # id, section, kicker, line1, line2
-    ("ch-hook", "hook", "KISAH SEBENAR · PUAN SYASYA", "FIRST BABY,", "LAHIR PRAMATANG"),
+    ("ch-hook", "hook", "KISAH SEBENAR · PUAN SYASYA", "KALAU SAYA TAK / AMBIL CL.", "MUNGKIN…"),
     ("ch-pain", "pain", "KERISAUAN SEBELUM BERSALIN", "TAK PERNAH ADA", "PENGALAMAN"),
     ("ch-problem", "problem", "CABARAN IBU BARU", "BERPANTANG SAMBIL", "JAGA BABY PRAMATANG"),
     ("ch-solution", "solution", "PENJAGAAN BABY", "DARI HARI PERTAMA,", "CL EVI YANG JAGA"),
