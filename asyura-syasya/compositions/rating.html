@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+
+    .scrim { position: absolute; left: 0; top: 0; width: 1080px; height: 900px;
+      background: linear-gradient(180deg, rgba(6,34,20,.78) 0%, rgba(6,34,20,.55) 45%, rgba(6,34,20,0) 100%); }
+    .kicker { position: absolute; left: 0; width: 1080px; top: 300px; text-align: center; }
+    .kicker span { display: inline-block; padding: 12px 26px; border-radius: 999px; background: rgba(11,61,36,.88);
+      border: 2px solid rgba(143,227,176,.55); color: #F6F0E4; font: 700 30px/1 'Montserrat', sans-serif; letter-spacing: .14em; }
+    .head { position: absolute; left: 0; width: 1080px; top: 380px; text-align: center; color: #fff;
+      font: 900 80px/1.04 'Montserrat', sans-serif; letter-spacing: -.01em; text-shadow: 0 6px 30px rgba(0,0,0,.45); }
+    .head .l2 { color: #8FE3B0; }
+    .head .w { display: inline-block; }
+
+    .rt-label { position: absolute; left: 0; width: 1080px; top: 318px; text-align: center; color: #F6F0E4;
+      font: 800 30px/1 'Montserrat', sans-serif; letter-spacing: .2em; text-shadow: 0 3px 14px rgba(0,0,0,.5); }
+    .rt-score { position: absolute; left: 0; width: 1080px; top: 368px; text-align: center; color: #FFD21F;
+      font: 900 190px/1 'Montserrat', sans-serif; letter-spacing: -.02em; text-shadow: 0 10px 40px rgba(0,0,0,.45); }
+    .rt-score small { font-size: 110px; color: #FFD21F; }
+    .rt-stars { position: absolute; left: 0; width: 1080px; top: 590px; text-align: center; }
+    .rt-stars .st { display: inline-block; margin: 0 6px; }
+
+  </style>
+  <div id="root" data-composition-id="rating" data-width="1080" data-height="1920">
+    <div id="rt-scrim" class="scrim"></div>
+    <div id="rt-label" class="rt-label">RATING SERVIS CL</div>
+    <div id="rt-score" class="rt-score">11<small>/10</small></div>
+    <div id="rt-stars" class="rt-stars"><span class="st rt-st"><svg viewBox="0 0 24 24" width="64" height="64"><path fill="#FFD21F" d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/></svg></span><span class="st rt-st"><svg viewBox="0 0 24 24" width="64" height="64"><path fill="#FFD21F" d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/></svg></span><span class="st rt-st"><svg viewBox="0 0 24 24" width="64" height="64"><path fill="#FFD21F" d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/></svg></span><span class="st rt-st"><svg viewBox="0 0 24 24" width="64" height="64"><path fill="#FFD21F" d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/></svg></span><span class="st rt-st"><svg viewBox="0 0 24 24" width="64" height="64"><path fill="#FFD21F" d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z"/></svg></span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#rt-scrim", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, 0);
+    tl.fromTo("#rt-label", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.4, ease: "expo.out" }, 0.05);
+    tl.fromTo("#rt-score", { opacity: 0, scale: 1.6, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out" }, 0.2);
+    tl.fromTo(".rt-st", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.6)", stagger: 0.07 }, 0.55);
+    tl.to(["#rt-label", "#rt-score", "#rt-stars"], { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power2.in" }, 3.25);
+    tl.to("#rt-scrim", { opacity: 0, duration: 0.3, ease: "power2.in" }, 3.3);
+    window.__timelines["rating"] = tl;
+  </script>
+</template>

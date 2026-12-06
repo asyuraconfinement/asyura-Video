@@ -1,0 +1,123 @@
+[
+ {
+  "id": "b01",
+  "sec": "intro",
+  "from": "DAN",
+  "to": "TERAKHIR.",
+  "src": "IMG_9967",
+  "in": 1.6,
+  "why": "hari terakhir - Syasya ketawa, CL susukan baby",
+  "at": 12.95,
+  "dur": 1.42
+ },
+ {
+  "id": "b02",
+  "sec": "pain",
+  "from": "SEBAB",
+  "to": "BABY.",
+  "src": "dji0215",
+  "in": 0.3,
+  "why": "first baby - baby di atas sofa",
+  "at": 19.07,
+  "dur": 1.81
+ },
+ {
+  "id": "b03",
+  "sec": "problem",
+  "from": "BABY",
+  "to": "PRAMATANG.",
+  "src": "dji0214",
+  "in": 7.3,
+  "why": "baby pramatang - close baby",
+  "at": 24.4,
+  "dur": 1.33
+ },
+ {
+  "id": "b04",
+  "sec": "solution",
+  "from": "DARI",
+  "to": "BUAT,",
+  "src": "dji0213",
+  "in": 10.3,
+  "why": "dari awal dia jaga, mandikan semua",
+  "at": 34.7,
+  "dur": 4.13
+ },
+ {
+  "id": "b05",
+  "sec": "solution",
+  "from": "BELAJAR",
+  "to": "JUGA.",
+  "src": "IMG_9956",
+  "in": 0.9,
+  "why": "belajar menyusu, pakai botol",
+  "at": 38.83,
+  "dur": 3.56
+ },
+ {
+  "id": "b06",
+  "sec": "solution",
+  "from": "MASA",
+  "to": "JUGA.",
+  "src": "IMG_9965",
+  "in": 7.0,
+  "why": "first time susukan",
+  "at": 42.39,
+  "dur": 2.91
+ },
+ {
+  "id": "b07",
+  "sec": "solution",
+  "from": "URUSKAN",
+  "to": "KAN",
+  "src": "dji0214",
+  "in": 30.3,
+  "why": "uruskan baby dengan CL",
+  "at": 47.29,
+  "dur": 2.41
+ },
+ {
+  "id": "b08",
+  "sec": "food",
+  "from": "MOSTLY",
+  "to": "MASAK.",
+  "src": "mimo205710",
+  "in": 0.5,
+  "why": "sayur yang Kak Evi masak",
+  "at": 50.71,
+  "dur": 2.78
+ },
+ {
+  "id": "b09",
+  "sec": "food",
+  "from": "MASA",
+  "to": "MAKAN",
+  "src": "mimo205710",
+  "in": 13.0,
+  "why": "masa pantang baru makan",
+  "at": 55.54,
+  "dur": 2.27
+ },
+ {
+  "id": "b10",
+  "sec": "result",
+  "from": "SEBAB",
+  "to": "KAN.",
+  "src": "IMG_9955",
+  "in": 0.3,
+  "why": "ada orang tolong sama-sama jaga",
+  "at": 62.81,
+  "dur": 3.34
+ },
+ {
+  "id": "b11",
+  "sec": "rec",
+  "from": "TAMBAH",
+  "to": "KAN.",
+  "src": "mimo112628",
+  "in": 6.4,
+  "why": "servis fleksibel - set pantang Asyura",
+  "at": 71.0,
+  "dur": 3.2
+ }
+]

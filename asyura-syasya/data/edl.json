@@ -1,0 +1,1560 @@
+{
+ "clips": [
+  {
+   "section": "hook",
+   "src": 206.4,
+   "dur": 2.04,
+   "at": 0.0,
+   "media_start": 86.733
+  },
+  {
+   "section": "hook",
+   "src": 208.97,
+   "dur": 3.0,
+   "at": 2.04,
+   "media_start": 89.303
+  },
+  {
+   "section": "hook",
+   "src": 216.02,
+   "dur": 1.68,
+   "at": 5.04,
+   "media_start": 92.933
+  },
+  {
+   "section": "intro",
+   "src": 5.98,
+   "dur": 2.1,
+   "at": 6.72,
+   "media_start": 0.3
+  },
+  {
+   "section": "intro",
+   "src": 8.45,
+   "dur": 4.29,
+   "at": 8.82,
+   "media_start": 2.77
+  },
+  {
+   "section": "intro",
+   "src": 12.91,
+   "dur": 1.31,
+   "at": 13.11,
+   "media_start": 7.23
+  },
+  {
+   "section": "pain",
+   "src": 25.35,
+   "dur": 4.59,
+   "at": 14.42,
+   "media_start": 9.167
+  },
+  {
+   "section": "pain",
+   "src": 29.86,
+   "dur": 2.16,
+   "at": 19.01,
+   "media_start": 13.677
+  },
+  {
+   "section": "pain",
+   "src": 32.27,
+   "dur": 1.45,
+   "at": 21.17,
+   "media_start": 16.087
+  },
+  {
+   "section": "pain",
+   "src": 39.97,
+   "dur": 1.68,
+   "at": 22.62,
+   "media_start": 18.167
+  },
+  {
+   "section": "problem",
+   "src": 62.96,
+   "dur": 0.18,
+   "at": 24.3,
+   "media_start": 26.2
+  },
+  {
+   "section": "problem",
+   "src": 63.58,
+   "dur": 1.08,
+   "at": 24.48,
+   "media_start": 26.82
+  },
+  {
+   "section": "problem",
+   "src": 163.34,
+   "dur": 2.6,
+   "at": 25.56,
+   "media_start": 70.8
+  },
+  {
+   "section": "problem",
+   "src": 130.12,
+   "dur": 0.19,
+   "at": 28.16,
+   "media_start": 52.267
+  },
+  {
+   "section": "problem",
+   "src": 130.62,
+   "dur": 1.04,
+   "at": 28.35,
+   "media_start": 52.767
+  },
+  {
+   "section": "problem",
+   "src": 131.81,
+   "dur": 0.97,
+   "at": 29.39,
+   "media_start": 53.957
+  },
+  {
+   "section": "problem",
+   "src": 133.1,
+   "dur": 3.44,
+   "at": 30.36,
+   "media_start": 55.247
+  },
+  {
+   "section": "solution",
+   "src": 55.64,
+   "dur": 4.13,
+   "at": 33.8,
+   "media_start": 20.467
+  },
+  {
+   "section": "solution",
+   "src": 60.05,
+   "dur": 0.71,
+   "at": 37.93,
+   "media_start": 24.877
+  },
+  {
+   "section": "solution",
+   "src": 64.68,
+   "dur": 0.17,
+   "at": 38.64,
+   "media_start": 27.92
+  },
+  {
+   "section": "solution",
+   "src": 65.12,
+   "dur": 3.56,
+   "at": 38.81,
+   "media_start": 28.36
+  },
+  {
+   "section": "solution",
+   "src": 69.16,
+   "dur": 2.9,
+   "at": 42.37,
+   "media_start": 32.4
+  },
+  {
+   "section": "solution",
+   "src": 74.88,
+   "dur": 4.26,
+   "at": 45.27,
+   "media_start": 35.9
+  },
+  {
+   "section": "food",
+   "src": 91.48,
+   "dur": 1.76,
+   "at": 49.53,
+   "media_start": 40.767
+  },
+  {
+   "section": "food",
+   "src": 93.39,
+   "dur": 2.13,
+   "at": 51.29,
+   "media_start": 42.677
+  },
+  {
+   "section": "food",
+   "src": 113.58,
+   "dur": 2.2,
+   "at": 53.42,
+   "media_start": 45.433
+  },
+  {
+   "section": "food",
+   "src": 116.5,
+   "dur": 3.3,
+   "at": 55.62,
+   "media_start": 48.353
+  },
+  {
+   "section": "result",
+   "src": 137.08,
+   "dur": 2.99,
+   "at": 58.92,
+   "media_start": 59.227
+  },
+  {
+   "section": "result",
+   "src": 140.46,
+   "dur": 0.98,
+   "at": 61.91,
+   "media_start": 62.607
+  },
+  {
+   "section": "result",
+   "src": 141.98,
+   "dur": 1.49,
+   "at": 62.89,
+   "media_start": 64.127
+  },
+  {
+   "section": "result",
+   "src": 143.78,
+   "dur": 1.84,
+   "at": 64.38,
+   "media_start": 65.927
+  },
+  {
+   "section": "rating",
+   "src": 159.82,
+   "dur": 1.82,
+   "at": 66.22,
+   "media_start": 68.367
+  },
+  {
+   "section": "rec",
+   "src": 170.78,
+   "dur": 5.28,
+   "at": 68.04,
+   "media_start": 74.0
+  },
+  {
+   "section": "rec",
+   "src": 176.61,
+   "dur": 0.71,
+   "at": 73.32,
+   "media_start": 79.83
+  },
+  {
+   "section": "rec",
+   "src": 178.66,
+   "dur": 4.96,
+   "at": 74.03,
+   "media_start": 81.167
+  }
+ ],
+ "words": [
+  {
+   "text": "KALAU",
+   "start": 0.0,
+   "end": 0.18,
+   "section": "hook"
+  },
+  {
+   "text": "SAYA",
+   "start": 0.18,
+   "end": 0.46,
+   "section": "hook"
+  },
+  {
+   "text": "TAK",
+   "start": 0.46,
+   "end": 0.68,
+   "section": "hook"
+  },
+  {
+   "text": "AMBIL",
+   "start": 0.68,
+   "end": 1.06,
+   "section": "hook"
+  },
+  {
+   "text": "CL,",
+   "start": 1.06,
+   "end": 1.46,
+   "section": "hook"
+  },
+  {
+   "text": "MUNGKIN",
+   "start": 2.04,
+   "end": 2.65,
+   "section": "hook"
+  },
+  {
+   "text": "SEKARANG",
+   "start": 2.65,
+   "end": 3.27,
+   "section": "hook"
+  },
+  {
+   "text": "TENGAH",
+   "start": 3.27,
+   "end": 3.79,
+   "section": "hook"
+  },
+  {
+   "text": "SERABUT",
+   "start": 3.79,
+   "end": 4.39,
+   "section": "hook"
+  },
+  {
+   "text": "SANGAT.",
+   "start": 4.39,
+   "end": 4.57,
+   "section": "hook"
+  },
+  {
+   "text": "TENGAH",
+   "start": 5.26,
+   "end": 5.64,
+   "section": "hook"
+  },
+  {
+   "text": "SERABUT",
+   "start": 5.64,
+   "end": 6.18,
+   "section": "hook"
+  },
+  {
+   "text": "TAKUT.",
+   "start": 6.18,
+   "end": 6.5,
+   "section": "hook"
+  },
+  {
+   "text": "HAI,",
+   "start": 6.8,
+   "end": 7.2,
+   "section": "intro"
+  },
+  {
+   "text": "NAMA",
+   "start": 7.38,
+   "end": 7.86,
+   "section": "intro"
+  },
+  {
+   "text": "SAYA",
+   "start": 7.86,
+   "end": 8.06,
+   "section": "intro"
+  },
+  {
+   "text": "SYASYA.",
+   "start": 8.06,
+   "end": 8.48,
+   "section": "intro"
+  },
+  {
+   "text": "HARI",
+   "start": 8.82,
+   "end": 9.07,
+   "section": "intro"
+  },
+  {
+   "text": "NI",
+   "start": 9.07,
+   "end": 9.41,
+   "section": "intro"
+  },
+  {
+   "text": "SAYA",
+   "start": 9.41,
+   "end": 9.95,
+   "section": "intro"
+  },
+  {
+   "text": "DAH",
+   "start": 9.95,
+   "end": 10.27,
+   "section": "intro"
+  },
+  {
+   "text": "BERPANTANG",
+   "start": 10.27,
+   "end": 10.87,
+   "section": "intro"
+  },
+  {
+   "text": "DENGAN",
+   "start": 10.87,
+   "end": 11.13,
+   "section": "intro"
+  },
+  {
+   "text": "CL",
+   "start": 11.13,
+   "end": 11.49,
+   "section": "intro"
+  },
+  {
+   "text": "ASYURA",
+   "start": 11.49,
+   "end": 11.95,
+   "section": "intro"
+  },
+  {
+   "text": "SELAMA",
+   "start": 11.95,
+   "end": 12.39,
+   "section": "intro"
+  },
+  {
+   "text": "SEBULAN.",
+   "start": 12.39,
+   "end": 13.01,
+   "section": "intro"
+  },
+  {
+   "text": "DAN",
+   "start": 13.03,
+   "end": 13.11,
+   "section": "intro"
+  },
+  {
+   "text": "HARI",
+   "start": 13.16,
+   "end": 13.32,
+   "section": "intro"
+  },
+  {
+   "text": "NI",
+   "start": 13.32,
+   "end": 13.5,
+   "section": "intro"
+  },
+  {
+   "text": "HARI",
+   "start": 13.5,
+   "end": 13.62,
+   "section": "intro"
+  },
+  {
+   "text": "TERAKHIR.",
+   "start": 13.62,
+   "end": 14.2,
+   "section": "intro"
+  },
+  {
+   "text": "PERKARA",
+   "start": 14.49,
+   "end": 15.05,
+   "section": "pain"
+  },
+  {
+   "text": "YANG",
+   "start": 15.05,
+   "end": 15.21,
+   "section": "pain"
+  },
+  {
+   "text": "PALING",
+   "start": 15.21,
+   "end": 15.49,
+   "section": "pain"
+  },
+  {
+   "text": "SAYA",
+   "start": 15.49,
+   "end": 15.75,
+   "section": "pain"
+  },
+  {
+   "text": "RISAU",
+   "start": 15.75,
+   "end": 16.43,
+   "section": "pain"
+  },
+  {
+   "text": "MUNGKIN",
+   "start": 16.43,
+   "end": 16.61,
+   "section": "pain"
+  },
+  {
+   "text": "CARA",
+   "start": 16.61,
+   "end": 17.63,
+   "section": "pain"
+  },
+  {
+   "text": "NAK",
+   "start": 17.63,
+   "end": 17.93,
+   "section": "pain"
+  },
+  {
+   "text": "JAGA",
+   "start": 17.93,
+   "end": 18.25,
+   "section": "pain"
+  },
+  {
+   "text": "BABY",
+   "start": 18.25,
+   "end": 18.51,
+   "section": "pain"
+  },
+  {
+   "text": "LAH",
+   "start": 18.51,
+   "end": 18.71,
+   "section": "pain"
+  },
+  {
+   "text": "KOT.",
+   "start": 18.71,
+   "end": 18.93,
+   "section": "pain"
+  },
+  {
+   "text": "SEBAB",
+   "start": 19.15,
+   "end": 19.37,
+   "section": "pain"
+  },
+  {
+   "text": "NI",
+   "start": 19.37,
+   "end": 19.51,
+   "section": "pain"
+  },
+  {
+   "text": "FIRST",
+   "start": 19.51,
+   "end": 20.43,
+   "section": "pain"
+  },
+  {
+   "text": "BABY.",
+   "start": 20.43,
+   "end": 20.71,
+   "section": "pain"
+  },
+  {
+   "text": "SO,",
+   "start": 20.99,
+   "end": 21.17,
+   "section": "pain"
+  },
+  {
+   "text": "TAK",
+   "start": 21.26,
+   "end": 21.38,
+   "section": "pain"
+  },
+  {
+   "text": "PERNAH",
+   "start": 21.38,
+   "end": 21.68,
+   "section": "pain"
+  },
+  {
+   "text": "ADA",
+   "start": 21.68,
+   "end": 21.94,
+   "section": "pain"
+  },
+  {
+   "text": "EXPERIENCE.",
+   "start": 21.94,
+   "end": 22.28,
+   "section": "pain"
+  },
+  {
+   "text": "TAK",
+   "start": 22.62,
+   "end": 22.69,
+   "section": "pain"
+  },
+  {
+   "text": "TAHU",
+   "start": 22.69,
+   "end": 22.85,
+   "section": "pain"
+  },
+  {
+   "text": "SAKIT",
+   "start": 22.85,
+   "end": 23.21,
+   "section": "pain"
+  },
+  {
+   "text": "DIA",
+   "start": 23.21,
+   "end": 23.25,
+   "section": "pain"
+  },
+  {
+   "text": "MACAM",
+   "start": 23.25,
+   "end": 23.37,
+   "section": "pain"
+  },
+  {
+   "text": "MANA",
+   "start": 23.37,
+   "end": 23.61,
+   "section": "pain"
+  },
+  {
+   "text": "KAN.",
+   "start": 23.61,
+   "end": 23.83,
+   "section": "pain"
+  },
+  {
+   "text": "BABY",
+   "start": 24.48,
+   "end": 24.68,
+   "section": "problem"
+  },
+  {
+   "text": "SAYA",
+   "start": 24.68,
+   "end": 24.9,
+   "section": "problem"
+  },
+  {
+   "text": "PRAMATANG.",
+   "start": 24.9,
+   "end": 25.56,
+   "section": "problem"
+  },
+  {
+   "text": "KITA",
+   "start": 25.56,
+   "end": 25.92,
+   "section": "problem"
+  },
+  {
+   "text": "ORANG",
+   "start": 25.92,
+   "end": 26.08,
+   "section": "problem"
+  },
+  {
+   "text": "BANYAK",
+   "start": 26.08,
+   "end": 26.3,
+   "section": "problem"
+  },
+  {
+   "text": "MACAM",
+   "start": 26.3,
+   "end": 26.74,
+   "section": "problem"
+  },
+  {
+   "text": "KELUAR",
+   "start": 26.74,
+   "end": 27.2,
+   "section": "problem"
+  },
+  {
+   "text": "MASUK",
+   "start": 27.2,
+   "end": 27.36,
+   "section": "problem"
+  },
+  {
+   "text": "HOSPITAL",
+   "start": 27.36,
+   "end": 27.68,
+   "section": "problem"
+  },
+  {
+   "text": "KAN.",
+   "start": 27.68,
+   "end": 27.96,
+   "section": "problem"
+  },
+  {
+   "text": "MASA",
+   "start": 28.16,
+   "end": 28.35,
+   "section": "problem"
+  },
+  {
+   "text": "NI",
+   "start": 28.53,
+   "end": 28.75,
+   "section": "problem"
+  },
+  {
+   "text": "KAN",
+   "start": 28.75,
+   "end": 28.83,
+   "section": "problem"
+  },
+  {
+   "text": "KITA",
+   "start": 28.83,
+   "end": 28.97,
+   "section": "problem"
+  },
+  {
+   "text": "NAK",
+   "start": 28.97,
+   "end": 29.25,
+   "section": "problem"
+  },
+  {
+   "text": "HEAL",
+   "start": 29.39,
+   "end": 29.86,
+   "section": "problem"
+  },
+  {
+   "text": "KAN.",
+   "start": 29.86,
+   "end": 30.08,
+   "section": "problem"
+  },
+  {
+   "text": "SO",
+   "start": 30.36,
+   "end": 30.44,
+   "section": "problem"
+  },
+  {
+   "text": "DALAM",
+   "start": 30.44,
+   "end": 30.64,
+   "section": "problem"
+  },
+  {
+   "text": "MASA",
+   "start": 30.64,
+   "end": 30.92,
+   "section": "problem"
+  },
+  {
+   "text": "YANG",
+   "start": 30.92,
+   "end": 31.12,
+   "section": "problem"
+  },
+  {
+   "text": "SAMA",
+   "start": 31.12,
+   "end": 31.34,
+   "section": "problem"
+  },
+  {
+   "text": "NAK",
+   "start": 31.34,
+   "end": 31.52,
+   "section": "problem"
+  },
+  {
+   "text": "JAGA",
+   "start": 31.52,
+   "end": 31.82,
+   "section": "problem"
+  },
+  {
+   "text": "BABY,",
+   "start": 31.82,
+   "end": 32.04,
+   "section": "problem"
+  },
+  {
+   "text": "KENA",
+   "start": 32.28,
+   "end": 32.44,
+   "section": "problem"
+  },
+  {
+   "text": "JAGA",
+   "start": 32.44,
+   "end": 32.72,
+   "section": "problem"
+  },
+  {
+   "text": "EMOSI",
+   "start": 32.72,
+   "end": 33.16,
+   "section": "problem"
+  },
+  {
+   "text": "APA",
+   "start": 33.16,
+   "end": 33.34,
+   "section": "problem"
+  },
+  {
+   "text": "SEMUA.",
+   "start": 33.34,
+   "end": 33.54,
+   "section": "problem"
+  },
+  {
+   "text": "SAYA",
+   "start": 33.8,
+   "end": 34.0,
+   "section": "solution"
+  },
+  {
+   "text": "RASA",
+   "start": 34.0,
+   "end": 34.4,
+   "section": "solution"
+  },
+  {
+   "text": "MEMANG",
+   "start": 34.4,
+   "end": 34.78,
+   "section": "solution"
+  },
+  {
+   "text": "DARI",
+   "start": 34.78,
+   "end": 35.02,
+   "section": "solution"
+  },
+  {
+   "text": "AWAL",
+   "start": 35.02,
+   "end": 35.82,
+   "section": "solution"
+  },
+  {
+   "text": "DIA",
+   "start": 35.82,
+   "end": 35.92,
+   "section": "solution"
+  },
+  {
+   "text": "JAGA",
+   "start": 35.92,
+   "end": 36.28,
+   "section": "solution"
+  },
+  {
+   "text": "MEMANG",
+   "start": 36.28,
+   "end": 36.42,
+   "section": "solution"
+  },
+  {
+   "text": "MANDIKAN",
+   "start": 36.42,
+   "end": 36.94,
+   "section": "solution"
+  },
+  {
+   "text": "SEMUA.",
+   "start": 36.94,
+   "end": 37.34,
+   "section": "solution"
+  },
+  {
+   "text": "DIA",
+   "start": 37.93,
+   "end": 38.06,
+   "section": "solution"
+  },
+  {
+   "text": "YANG",
+   "start": 38.06,
+   "end": 38.22,
+   "section": "solution"
+  },
+  {
+   "text": "BUAT,",
+   "start": 38.22,
+   "end": 38.5,
+   "section": "solution"
+  },
+  {
+   "text": "DIA",
+   "start": 38.68,
+   "end": 38.81,
+   "section": "solution"
+  },
+  {
+   "text": "BELAJAR",
+   "start": 38.91,
+   "end": 39.91,
+   "section": "solution"
+  },
+  {
+   "text": "MENYUSU",
+   "start": 39.91,
+   "end": 40.37,
+   "section": "solution"
+  },
+  {
+   "text": "SEMUA",
+   "start": 40.37,
+   "end": 40.49,
+   "section": "solution"
+  },
+  {
+   "text": "PAKAI",
+   "start": 40.49,
+   "end": 40.69,
+   "section": "solution"
+  },
+  {
+   "text": "BOTOL",
+   "start": 40.69,
+   "end": 41.03,
+   "section": "solution"
+  },
+  {
+   "text": "PUN",
+   "start": 41.03,
+   "end": 41.15,
+   "section": "solution"
+  },
+  {
+   "text": "DENGAN",
+   "start": 41.15,
+   "end": 41.35,
+   "section": "solution"
+  },
+  {
+   "text": "CL",
+   "start": 41.35,
+   "end": 41.77,
+   "section": "solution"
+  },
+  {
+   "text": "EVI",
+   "start": 41.77,
+   "end": 42.05,
+   "section": "solution"
+  },
+  {
+   "text": "JUGA.",
+   "start": 42.05,
+   "end": 42.25,
+   "section": "solution"
+  },
+  {
+   "text": "MASA",
+   "start": 42.47,
+   "end": 42.79,
+   "section": "solution"
+  },
+  {
+   "text": "FIRST",
+   "start": 42.79,
+   "end": 42.99,
+   "section": "solution"
+  },
+  {
+   "text": "TIME",
+   "start": 42.99,
+   "end": 43.27,
+   "section": "solution"
+  },
+  {
+   "text": "SUSUKAN",
+   "start": 43.27,
+   "end": 44.17,
+   "section": "solution"
+  },
+  {
+   "text": "PUN",
+   "start": 44.17,
+   "end": 44.37,
+   "section": "solution"
+  },
+  {
+   "text": "DENGAN",
+   "start": 44.37,
+   "end": 44.59,
+   "section": "solution"
+  },
+  {
+   "text": "DIA",
+   "start": 44.59,
+   "end": 44.91,
+   "section": "solution"
+  },
+  {
+   "text": "JUGA.",
+   "start": 44.91,
+   "end": 45.13,
+   "section": "solution"
+  },
+  {
+   "text": "SAYA",
+   "start": 45.27,
+   "end": 45.67,
+   "section": "solution"
+  },
+  {
+   "text": "SENDIRI",
+   "start": 45.67,
+   "end": 45.87,
+   "section": "solution"
+  },
+  {
+   "text": "BELAJAR",
+   "start": 45.87,
+   "end": 46.37,
+   "section": "solution"
+  },
+  {
+   "text": "MANDIKAN",
+   "start": 46.37,
+   "end": 46.81,
+   "section": "solution"
+  },
+  {
+   "text": "BABY,",
+   "start": 46.81,
+   "end": 47.15,
+   "section": "solution"
+  },
+  {
+   "text": "URUSKAN",
+   "start": 47.37,
+   "end": 47.71,
+   "section": "solution"
+  },
+  {
+   "text": "BABY",
+   "start": 47.71,
+   "end": 47.95,
+   "section": "solution"
+  },
+  {
+   "text": "DENGAN",
+   "start": 47.95,
+   "end": 48.19,
+   "section": "solution"
+  },
+  {
+   "text": "CL",
+   "start": 48.19,
+   "end": 48.45,
+   "section": "solution"
+  },
+  {
+   "text": "LAH",
+   "start": 48.45,
+   "end": 48.69,
+   "section": "solution"
+  },
+  {
+   "text": "SEBAB",
+   "start": 48.69,
+   "end": 48.95,
+   "section": "solution"
+  },
+  {
+   "text": "TAK",
+   "start": 48.95,
+   "end": 49.07,
+   "section": "solution"
+  },
+  {
+   "text": "PERNAH",
+   "start": 49.07,
+   "end": 49.37,
+   "section": "solution"
+  },
+  {
+   "text": "KAN",
+   "start": 49.37,
+   "end": 49.53,
+   "section": "solution"
+  },
+  {
+   "text": "YANG",
+   "start": 49.83,
+   "end": 49.95,
+   "section": "food"
+  },
+  {
+   "text": "PALING",
+   "start": 49.95,
+   "end": 50.15,
+   "section": "food"
+  },
+  {
+   "text": "SAYA",
+   "start": 50.15,
+   "end": 50.31,
+   "section": "food"
+  },
+  {
+   "text": "SUKA",
+   "start": 50.31,
+   "end": 50.79,
+   "section": "food"
+  },
+  {
+   "text": "MOSTLY",
+   "start": 50.79,
+   "end": 51.29,
+   "section": "food"
+  },
+  {
+   "text": "SAYUR",
+   "start": 51.52,
+   "end": 52.34,
+   "section": "food"
+  },
+  {
+   "text": "YANG",
+   "start": 52.34,
+   "end": 52.54,
+   "section": "food"
+  },
+  {
+   "text": "KAK EVI",
+   "start": 52.54,
+   "end": 52.9,
+   "section": "food"
+  },
+  {
+   "text": "MASAK.",
+   "start": 52.9,
+   "end": 53.32,
+   "section": "food"
+  },
+  {
+   "text": "SAYA",
+   "start": 53.42,
+   "end": 53.86,
+   "section": "food"
+  },
+  {
+   "text": "TAK",
+   "start": 53.86,
+   "end": 54.0,
+   "section": "food"
+  },
+  {
+   "text": "PERNAH",
+   "start": 54.0,
+   "end": 54.18,
+   "section": "food"
+  },
+  {
+   "text": "MAKAN",
+   "start": 54.18,
+   "end": 54.46,
+   "section": "food"
+  },
+  {
+   "text": "BUAH",
+   "start": 54.46,
+   "end": 54.7,
+   "section": "food"
+  },
+  {
+   "text": "NAGA",
+   "start": 54.7,
+   "end": 54.92,
+   "section": "food"
+  },
+  {
+   "text": "SEBELUM",
+   "start": 54.92,
+   "end": 55.34,
+   "section": "food"
+  },
+  {
+   "text": "NI.",
+   "start": 55.34,
+   "end": 55.48,
+   "section": "food"
+  },
+  {
+   "text": "MASA",
+   "start": 55.62,
+   "end": 55.86,
+   "section": "food"
+  },
+  {
+   "text": "PANTANG",
+   "start": 55.86,
+   "end": 56.54,
+   "section": "food"
+  },
+  {
+   "text": "NI",
+   "start": 56.54,
+   "end": 56.64,
+   "section": "food"
+  },
+  {
+   "text": "BARU",
+   "start": 56.64,
+   "end": 56.84,
+   "section": "food"
+  },
+  {
+   "text": "MAKAN",
+   "start": 56.84,
+   "end": 57.64,
+   "section": "food"
+  },
+  {
+   "text": "AND",
+   "start": 57.64,
+   "end": 57.98,
+   "section": "food"
+  },
+  {
+   "text": "TAK",
+   "start": 57.98,
+   "end": 58.3,
+   "section": "food"
+  },
+  {
+   "text": "SANGKA",
+   "start": 58.3,
+   "end": 58.58,
+   "section": "food"
+  },
+  {
+   "text": "SUKA.",
+   "start": 58.58,
+   "end": 58.74,
+   "section": "food"
+  },
+  {
+   "text": "YANG",
+   "start": 58.92,
+   "end": 59.38,
+   "section": "result"
+  },
+  {
+   "text": "SAYA",
+   "start": 59.38,
+   "end": 59.56,
+   "section": "result"
+  },
+  {
+   "text": "PERASAN",
+   "start": 59.56,
+   "end": 60.02,
+   "section": "result"
+  },
+  {
+   "text": "BILA",
+   "start": 60.02,
+   "end": 60.48,
+   "section": "result"
+  },
+  {
+   "text": "DAH",
+   "start": 60.48,
+   "end": 60.92,
+   "section": "result"
+  },
+  {
+   "text": "ADA",
+   "start": 60.92,
+   "end": 61.2,
+   "section": "result"
+  },
+  {
+   "text": "CL,",
+   "start": 61.2,
+   "end": 61.56,
+   "section": "result"
+  },
+  {
+   "text": "SAYA",
+   "start": 61.8,
+   "end": 61.91,
+   "section": "result"
+  },
+  {
+   "text": "RASA",
+   "start": 61.97,
+   "end": 62.21,
+   "section": "result"
+  },
+  {
+   "text": "LAGI",
+   "start": 62.21,
+   "end": 62.37,
+   "section": "result"
+  },
+  {
+   "text": "TENANG.",
+   "start": 62.37,
+   "end": 62.79,
+   "section": "result"
+  },
+  {
+   "text": "SEBAB",
+   "start": 62.89,
+   "end": 63.17,
+   "section": "result"
+  },
+  {
+   "text": "KITA",
+   "start": 63.17,
+   "end": 63.29,
+   "section": "result"
+  },
+  {
+   "text": "TAHU",
+   "start": 63.29,
+   "end": 63.53,
+   "section": "result"
+  },
+  {
+   "text": "MACAM",
+   "start": 63.53,
+   "end": 63.67,
+   "section": "result"
+  },
+  {
+   "text": "ADA",
+   "start": 63.67,
+   "end": 63.83,
+   "section": "result"
+  },
+  {
+   "text": "ORANG",
+   "start": 63.83,
+   "end": 64.09,
+   "section": "result"
+  },
+  {
+   "text": "YANG",
+   "start": 64.09,
+   "end": 64.37,
+   "section": "result"
+  },
+  {
+   "text": "BOLEH",
+   "start": 64.38,
+   "end": 64.7,
+   "section": "result"
+  },
+  {
+   "text": "TOLONG",
+   "start": 64.7,
+   "end": 65.06,
+   "section": "result"
+  },
+  {
+   "text": "SAMA-SAMA",
+   "start": 65.06,
+   "end": 65.5,
+   "section": "result"
+  },
+  {
+   "text": "JAGA",
+   "start": 65.5,
+   "end": 65.88,
+   "section": "result"
+  },
+  {
+   "text": "KAN.",
+   "start": 65.88,
+   "end": 65.98,
+   "section": "result"
+  },
+  {
+   "text": "11/10",
+   "start": 66.36,
+   "end": 67.32,
+   "section": "rating"
+  },
+  {
+   "text": "KOT.",
+   "start": 67.32,
+   "end": 67.58,
+   "section": "rating"
+  },
+  {
+   "text": "KALAU",
+   "start": 68.04,
+   "end": 68.88,
+   "section": "rec"
+  },
+  {
+   "text": "NAK",
+   "start": 68.88,
+   "end": 69.1,
+   "section": "rec"
+  },
+  {
+   "text": "TUKAR",
+   "start": 69.1,
+   "end": 69.66,
+   "section": "rec"
+  },
+  {
+   "text": "HARI",
+   "start": 69.66,
+   "end": 69.98,
+   "section": "rec"
+  },
+  {
+   "text": "KE,",
+   "start": 69.98,
+   "end": 70.26,
+   "section": "rec"
+  },
+  {
+   "text": "NAK",
+   "start": 70.44,
+   "end": 71.08,
+   "section": "rec"
+  },
+  {
+   "text": "TAMBAH",
+   "start": 71.08,
+   "end": 71.44,
+   "section": "rec"
+  },
+  {
+   "text": "HARI",
+   "start": 71.44,
+   "end": 71.58,
+   "section": "rec"
+  },
+  {
+   "text": "KE",
+   "start": 71.58,
+   "end": 71.78,
+   "section": "rec"
+  },
+  {
+   "text": "APA,",
+   "start": 71.78,
+   "end": 71.92,
+   "section": "rec"
+  },
+  {
+   "text": "WAKTU",
+   "start": 72.0,
+   "end": 72.36,
+   "section": "rec"
+  },
+  {
+   "text": "SEMUA",
+   "start": 72.36,
+   "end": 72.56,
+   "section": "rec"
+  },
+  {
+   "text": "BOLEH",
+   "start": 72.56,
+   "end": 72.94,
+   "section": "rec"
+  },
+  {
+   "text": "FLEKSIBEL",
+   "start": 73.32,
+   "end": 73.89,
+   "section": "rec"
+  },
+  {
+   "text": "KAN.",
+   "start": 73.89,
+   "end": 74.03,
+   "section": "rec"
+  },
+  {
+   "text": "RASA",
+   "start": 74.03,
+   "end": 74.25,
+   "section": "rec"
+  },
+  {
+   "text": "MACAM",
+   "start": 74.25,
+   "end": 74.43,
+   "section": "rec"
+  },
+  {
+   "text": "NEXT",
+   "start": 74.43,
+   "end": 74.65,
+   "section": "rec"
+  },
+  {
+   "text": "TIME,",
+   "start": 74.65,
+   "end": 74.93,
+   "section": "rec"
+  },
+  {
+   "text": "INSYAALLAH,",
+   "start": 75.01,
+   "end": 75.39,
+   "section": "rec"
+  },
+  {
+   "text": "KALAU",
+   "start": 75.61,
+   "end": 75.93,
+   "section": "rec"
+  },
+  {
+   "text": "ADA",
+   "start": 75.93,
+   "end": 76.21,
+   "section": "rec"
+  },
+  {
+   "text": "NEXT",
+   "start": 76.21,
+   "end": 76.93,
+   "section": "rec"
+  },
+  {
+   "text": "BABY",
+   "start": 76.93,
+   "end": 77.27,
+   "section": "rec"
+  },
+  {
+   "text": "MEMANG",
+   "start": 77.27,
+   "end": 77.53,
+   "section": "rec"
+  },
+  {
+   "text": "DENGAN",
+   "start": 77.53,
+   "end": 77.79,
+   "section": "rec"
+  },
+  {
+   "text": "ASYURA",
+   "start": 77.79,
+   "end": 78.31,
+   "section": "rec"
+  },
+  {
+   "text": "LAGI",
+   "start": 78.31,
+   "end": 78.55,
+   "section": "rec"
+  },
+  {
+   "text": "LAH",
+   "start": 78.55,
+   "end": 78.73,
+   "section": "rec"
+  },
+  {
+   "text": "KOT.",
+   "start": 78.73,
+   "end": 78.89,
+   "section": "rec"
+  }
+ ],
+ "speech_end": 78.99
+}

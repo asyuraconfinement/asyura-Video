@@ -1,0 +1,13 @@
+[
+ {"id":"b01","sec":"intro","from":"DAN","to":"TERAKHIR.","src":"IMG_9967","in":1.6,"why":"hari terakhir - Syasya ketawa, CL susukan baby"},
+ {"id":"b02","sec":"pain","from":"SEBAB","to":"BABY.","src":"dji0215","in":0.3,"why":"first baby - baby di atas sofa"},
+ {"id":"b03","sec":"problem","from":"BABY","to":"PRAMATANG.","src":"dji0214","in":7.3,"why":"baby pramatang - close baby"},
+ {"id":"b04","sec":"solution","from":"DARI","to":"BUAT,","src":"dji0213","in":10.3,"why":"dari awal dia jaga, mandikan semua"},
+ {"id":"b05","sec":"solution","from":"BELAJAR","to":"JUGA.","src":"IMG_9956","in":0.9,"why":"belajar menyusu, pakai botol"},
+ {"id":"b06","sec":"solution","from":"MASA","to":"JUGA.","src":"IMG_9965","in":7.0,"why":"first time susukan"},
+ {"id":"b07","sec":"solution","from":"URUSKAN","to":"KAN","src":"dji0214","in":30.3,"why":"uruskan baby dengan CL"},
+ {"id":"b08","sec":"food","from":"MOSTLY","to":"MASAK.","src":"mimo205710","in":0.5,"why":"sayur yang Kak Evi masak"},
+ {"id":"b09","sec":"food","from":"MASA","to":"MAKAN","src":"mimo205710","in":13.0,"why":"masa pantang baru makan"},
+ {"id":"b10","sec":"result","from":"SEBAB","to":"KAN.","src":"IMG_9955","in":0.3,"why":"ada orang tolong sama-sama jaga"},
+ {"id":"b11","sec":"rec","from":"TAMBAH","to":"KAN.","src":"mimo112628","in":6.4,"why":"servis fleksibel - set pantang Asyura"}
+]

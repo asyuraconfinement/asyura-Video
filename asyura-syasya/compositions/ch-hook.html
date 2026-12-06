@@ -1,0 +1,30 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+
+    .scrim { position: absolute; left: 0; top: 0; width: 1080px; height: 900px;
+      background: linear-gradient(180deg, rgba(6,34,20,.78) 0%, rgba(6,34,20,.55) 45%, rgba(6,34,20,0) 100%); }
+    .kicker { position: absolute; left: 0; width: 1080px; top: 300px; text-align: center; }
+    .kicker span { display: inline-block; padding: 12px 26px; border-radius: 999px; background: rgba(11,61,36,.88);
+      border: 2px solid rgba(143,227,176,.55); color: #F6F0E4; font: 700 30px/1 'Montserrat', sans-serif; letter-spacing: .14em; }
+    .head { position: absolute; left: 0; width: 1080px; top: 380px; text-align: center; color: #fff;
+      font: 900 80px/1.04 'Montserrat', sans-serif; letter-spacing: -.01em; text-shadow: 0 6px 30px rgba(0,0,0,.45); }
+    .head .l2 { color: #8FE3B0; }
+    .head .w { display: inline-block; }
+
+  </style>
+  <div id="root" data-composition-id="ch-hook" data-width="1080" data-height="1920" data-composition-variables='[{"id": "kicker", "type": "string", "label": "Label", "default": "KISAH SEBENAR \u00b7 PUAN SYASYA"}, {"id": "line1", "type": "string", "label": "Tajuk baris 1", "default": "FIRST BABY,"}, {"id": "line2", "type": "string", "label": "Tajuk baris 2 (hijau)", "default": "LAHIR PRAMATANG"}]'>
+    <div id="ch-hook-scrim" class="scrim"></div>
+    <div id="ch-hook-kicker" class="kicker"><span data-var-text="kicker">KISAH SEBENAR · PUAN SYASYA</span></div>
+    <div id="ch-hook-head" class="head"><div class="l1" style="font-size:80px"><span class="w ch-hook-w">FIRST</span> <span class="w ch-hook-w">BABY,</span></div><div class="l2" style="font-size:62px"><span class="w ch-hook-w">LAHIR</span> <span class="w ch-hook-w">PRAMATANG</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ch-hook-head", { scale: 1.06 }, { scale: 1, duration: 0.7, ease: "expo.out" }, 0);
+    tl.fromTo("#ch-hook-kicker", { opacity: 1 }, { opacity: 1, duration: 0.1 }, 0);
+    tl.to(".ch-hook-w", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in", stagger: 0.03 }, 6.2);
+    tl.to("#ch-hook-scrim", { opacity: 0, duration: 0.3, ease: "power2.in" }, 6.25);
+    tl.to("#ch-hook-kicker", { opacity: 0, filter: "blur(6px)", duration: 0.2, ease: "power2.in" }, 6.47);
+    window.__timelines["ch-hook"] = tl;
+  </script>
+</template>
