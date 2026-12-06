@@ -328,7 +328,7 @@ def main(edl_path):
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="{W}" data-height="{H}">
+    <div id="root" data-composition-id="main" data-start="0" data-fps="{FPS}" data-duration="{total}" data-width="{W}" data-height="{H}">
       <!-- A-roll: Puan Edlin only, cut and voice-balanced by tools/cut_aroll.py -->
       <div id="frame">
         <video id="aroll" class="clip" src="assets/aroll.mp4" data-start="0" data-duration="{speech}"
