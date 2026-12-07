@@ -1,18 +1,18 @@
 <template>
   <style>
     @font-face {
-      font-family: "Caveat Brush";
-      src: url("assets/fonts/CaveatBrush-Regular.ttf") format("truetype");
-    }
-    @font-face {
       font-family: "DM Serif Display";
       src: url("assets/fonts/DMSerifDisplay-Regular.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "DM Serif Display Italic";
+      src: url("assets/fonts/DMSerifDisplay-Italic.ttf") format("truetype");
     }
     #root {
       position: absolute;
       inset: 0;
       overflow: hidden;
-      background: #f6f0e6;
+      background: #1c2a21;
     }
     .s5-full {
       position: absolute;
@@ -21,104 +21,117 @@
       width: 1080px;
       height: 1920px;
     }
-    #s5-dots {
-      background-image: radial-gradient(circle, rgba(78, 107, 82, 0.22) 3px, rgba(78, 107, 82, 0) 3.5px);
-      background-size: 22px 22px;
-      -webkit-mask-image: radial-gradient(ellipse at 50% 46%, rgba(0, 0, 0, 0) 22%, #000 70%);
-      mask-image: radial-gradient(ellipse at 50% 46%, rgba(0, 0, 0, 0) 22%, #000 70%);
+    #s5-cam {
+      transform-origin: 540px 900px;
     }
-    #s5-flood {
-      background: #1c2a21;
-      transform-origin: 50% 0%;
+    #s5-bg {
+      object-fit: cover;
+    }
+    /* deep sage wash so the type reads like a magazine section opener */
+    #s5-wash {
+      background:
+        radial-gradient(ellipse 70% 42% at 50% 47%, rgba(24, 36, 28, 0.5) 0%, rgba(24, 36, 28, 0.74) 70%, rgba(20, 30, 24, 0.9) 100%);
+    }
+    #s5-frame {
+      position: absolute;
+      left: 70px;
+      top: 300px;
+      width: 940px;
+      height: 1060px;
+      overflow: visible;
+    }
+    #s5-frame path {
+      fill: none;
+      stroke: #c9a15c;
+      stroke-width: 3;
+      stroke-linecap: butt;
     }
     #s5-text {
       position: absolute;
-      left: 60px;
-      width: 960px;
-      top: 590px;
+      left: 120px;
+      width: 840px;
+      top: 640px;
       text-align: center;
     }
+    #s5-kick {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 700;
+      font-size: 30px;
+      letter-spacing: 0.42em;
+      margin-left: 0.42em;
+      color: #e5c98a;
+    }
+    .s5-line {
+      overflow: hidden;
+      padding: 0 10px;
+    }
+    .s5-line > div {
+      display: block;
+    }
     #s5-a {
+      margin-top: 34px;
       font-family: "DM Serif Display", serif;
-      font-size: 190px;
-      line-height: 0.95;
-      color: #2a4031;
+      font-size: 132px;
+      line-height: 1.04;
+      color: #f6f0e6;
     }
     #s5-b {
-      font-family: "Caveat Brush", cursive;
-      font-size: 150px;
-      line-height: 1;
-      color: #b8893e;
-      margin-top: 6px;
+      font-family: "DM Serif Display Italic", serif;
+      font-size: 170px;
+      line-height: 1.05;
+      color: #f3d48b;
     }
-    #s5-b span {
-      display: inline-block;
+    #s5-rule {
+      width: 160px;
+      height: 3px;
+      margin: 34px auto 0;
+      background: #c9a15c;
     }
-    #s5-doodle {
-      overflow: visible;
-    }
-    .s5-path {
-      fill: none;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-      stroke-dasharray: 1;
-      stroke-dashoffset: 1;
-    }
-    .s5-boil {
-      opacity: 0;
+    /* cream panel that rises into the menu scene */
+    #s5-wipe {
+      background: #f6f0e6;
+      transform-origin: 50% 100%;
+      transform: scaleY(0);
     }
   </style>
 
-  <div id="root" data-composition-id="s5-pantang" data-width="1080" data-height="1920">
-    <div id="s5-dots" class="s5-full"></div>
-    <svg id="s5-doodle" class="s5-full" viewBox="0 0 1080 1920" data-layout-ignore>
-      <defs>
-        <filter id="s5-w0"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="5" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G" /></filter>
-        <filter id="s5-w1"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="19" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G" /></filter>
-        <filter id="s5-w2"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="41" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G" /></filter>
-        <g id="s5-set">
-          <!-- bowl with steam -->
-          <path class="s5-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#4e6b52" stroke-width="9" d="M420 470 Q540 590 660 470 Z M400 470 L680 470" />
-          <path class="s5-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#b8893e" stroke-width="8" d="M480 440 C460 410 500 390 480 360 M540 440 C520 400 560 380 540 340 M600 440 C580 410 620 390 600 360" />
-          <!-- underline -->
-          <path class="s5-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#4e6b52" stroke-width="10" d="M250 1050 C380 1020 520 1070 640 1040 C740 1018 800 1048 840 1036" />
-          <!-- spoon & fork-ish strokes -->
-          <path class="s5-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#b8893e" stroke-width="8" d="M170 820 L240 760 M150 800 L220 740 M190 840 L260 780" />
-          <path class="s5-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#4e6b52" stroke-width="8" d="M890 800 Q910 760 930 800 Q910 840 890 800 M910 830 L910 900" />
-        </g>
-      </defs>
-      <use id="s5-d0" class="s5-boil" href="#s5-set" filter="url(#s5-w0)" />
-      <use id="s5-d1" class="s5-boil" href="#s5-set" filter="url(#s5-w1)" />
-      <use id="s5-d2" class="s5-boil" href="#s5-set" filter="url(#s5-w2)" />
-    </svg>
-    <div id="s5-text">
-      <div id="s5-a">Pantang</div>
-      <div id="s5-b"><span>makan</span> <span>apa</span> <span>tu?</span></div>
+  <div data-hf-id="hf-jmwp" id="root" data-composition-id="s5-pantang" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-75fi" id="s5-cam" class="s5-full">
+      <img data-color-grading="{&quot;preset&quot;:null,&quot;intensity&quot;:0.7,&quot;adjust&quot;:{&quot;exposure&quot;:0.03,&quot;contrast&quot;:0.08,&quot;highlights&quot;:-0.1,&quot;shadows&quot;:0.06,&quot;whites&quot;:0,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:0.02,&quot;tint&quot;:0,&quot;vibrance&quot;:0.06,&quot;saturation&quot;:0.04},&quot;details&quot;:{&quot;vignette&quot;:0,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0.4,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-7o6e" id="s5-bg" class="clip s5-full" src="assets/img/food_l1.jpg" data-start="0" data-duration="1.8" data-track-index="0" alt="Hidangan pantang">
     </div>
-    <!-- dark ground of the previous scene lifts away (colour flood) -->
-    <div id="s5-flood" class="s5-full"></div>
+    <div data-hf-id="hf-kxro" id="s5-wash" class="s5-full"></div>
+    <svg data-hf-id="hf-xqeo" id="s5-frame" viewBox="0 0 940 1060" data-layout-ignore="">
+      <path data-hf-id="hf-75wr" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1" d="M0 120 L0 0 L120 0" />
+      <path data-hf-id="hf-qkl0" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1" d="M820 0 L940 0 L940 120" />
+      <path data-hf-id="hf-ye8i" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1" d="M940 940 L940 1060 L820 1060" />
+      <path data-hf-id="hf-ifnl" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1" d="M120 1060 L0 1060 L0 940" />
+    </svg>
+    <div data-hf-id="hf-dh6j" id="s5-text">
+      <div data-hf-id="hf-la58" id="s5-kick">MENU PANTANG</div>
+      <div data-hf-id="hf-qpkj" class="s5-line"><div data-hf-id="hf-v3mu" id="s5-a">Pantang makan</div></div>
+      <div data-hf-id="hf-h5jn" class="s5-line"><div data-hf-id="hf-7es4" id="s5-b">apa tu?</div></div>
+      <div data-hf-id="hf-u43o" id="s5-rule"></div>
+    </div>
+    <div data-hf-id="hf-o27s" id="s5-wipe" class="s5-full"></div>
   </div>
 
   <script>
     (function () {
       const tl = gsap.timeline({ paused: true });
-      tl.fromTo("#s5-flood", { scaleY: 1 }, { scaleY: 0, duration: 0.42, ease: "power3.inOut" }, 0);
-      tl.fromTo("#s5-a", { opacity: 0, y: 60, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "expo.out" }, 0.22);
-      tl.fromTo("#s5-b span", { opacity: 0, scale: 0.3, rotation: -12 },
-        { opacity: 1, scale: 1, rotation: 0, duration: 0.34, ease: "back.out(2.4)", stagger: 0.09 }, 0.45);
-      tl.fromTo(".s5-path", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", stagger: 0.05 }, 0.35);
-      tl.fromTo("#s5-dots", { backgroundPosition: "0px 0px" }, { backgroundPosition: "22px -44px", duration: 1.8, ease: "none" }, 0);
-      const D = ["#s5-d0", "#s5-d1", "#s5-d2"];
-      let k = 0;
-      for (let t = 0.3; t < 1.8; t += 0.1, k++) {
-        tl.set(D, { opacity: 0 }, t);
-        tl.set(D[k % 3], { opacity: 1 }, t);
-      }
-      // the question mark wiggles
-      tl.fromTo("#s5-b span:last-child", { rotation: 0 }, { rotation: 8, duration: 0.12, ease: "sine.inOut", yoyo: true, repeat: 3 }, 1.05);
-      // zoom through into the food
-      tl.to("#s5-text", { scale: 1.6, opacity: 0, filter: "blur(12px)", duration: 0.28, ease: "power3.in" }, 1.52);
-      tl.to("#s5-doodle", { opacity: 0, duration: 0.2 }, 1.55);
+      // background: slow push-in on the plated food
+      tl.fromTo("#s5-cam", { scale: 1.18, opacity: 0 }, { scale: 1.06, opacity: 1, duration: 1.8, ease: "power1.out" }, 0);
+      // corner brackets draw in
+      tl.fromTo("#s5-frame path", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out", stagger: 0.04 }, 0.1);
+      tl.fromTo("#s5-frame", { scale: 1.06, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "expo.out" }, 0.1);
+      // type: kicker tracks in, headline lines rise out of their masks
+      tl.fromTo("#s5-kick", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 0.12);
+      tl.fromTo("#s5-a", { yPercent: 105 }, { yPercent: 0, duration: 0.5, ease: "expo.out" }, 0.22);
+      tl.fromTo("#s5-b", { yPercent: 105 }, { yPercent: 0, duration: 0.55, ease: "expo.out" }, 0.38);
+      tl.fromTo("#s5-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: "expo.out" }, 0.62);
+      // exit: cream panel rises, carrying the eye into the menu orbit
+      tl.to("#s5-text", { y: -60, opacity: 0, duration: 0.3, ease: "power2.in" }, 1.45);
+      tl.to("#s5-frame", { opacity: 0, duration: 0.2 }, 1.5);
+      tl.fromTo("#s5-wipe", { scaleY: 0 }, { scaleY: 1, duration: 0.34, ease: "power3.inOut", immediateRender: false }, 1.46);
       window.__timelines["s5-pantang"] = tl;
     })();
   </script>

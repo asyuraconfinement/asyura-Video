@@ -8,7 +8,7 @@
 | 2 | Video sambung (senyap) → freeze frame + highlight storm kata positif, 2 gelombang | 6.2 – 15.9 |
 | 3 | "What does she say about Asyura Confinement?" | 15.9 – 18.3 |
 | 4 | Screenshot testimoni WhatsApp + marker highlight + transkripsi 4 petikan | 18.3 – 34.3 |
-| 5 | "Pantang makan apa tu?" | 34.3 – 36.1 |
+| 5 | "Pantang makan apa tu?" — pembuka editorial atas gambar makanan kabur | 34.3 – 36.1 |
 | 6 | Orbit menu pantang — Breakfast / Lunch / Dinner | 36.1 – 50.1 |
 | 7 | Outro | 50.1 – 55.1 |
 
