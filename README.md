@@ -2,7 +2,7 @@
 
 Video testimoni pelanggan Asyura Confinement (Tira), disunting dengan [HyperFrames](https://hyperframes.heygen.com).
 
-- **Status:** draf v2 (belum di-render). `output/testimoni-tira-asyura.mp4` ialah render v1 yang lama.
+- **Video akhir (v2):** `output/testimoni-tira-asyura.mp4`. Suara -14 LUFS, true peak -2.2 dBTP.
 - **Format:** 9:16, 1080x1920, 30 fps, kira-kira 70 saat. Tiada muzik latar; hanya suara pelanggan dan SFX.
 - **Projek HyperFrames:** `testimoni-tira/`. Fail utama ialah `index.html`. Babak lain ada dalam `compositions/`: hook, chip waktu, caption dan end card.
 - **Skrip suntingan:** `tools/`.
