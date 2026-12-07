@@ -72,7 +72,7 @@ BROLL = [
     (49.100, 50.867, "bts", 49.32, "0% 35%", 1.28, "wipe", 1.0),           # makan malam
     (57.067, 59.400, "broll/tungku-urut", 2.00, "50% 50%", 1.02, "iris", 1.0),   # CL tak berkira
     (59.400, 62.400, "bts", 54.05, "0% 35%", 1.28, "slide", 1.0),          # jaga baby
-    (62.400, SPEECH_END, "bts", 0.00, "100% 40%", 1.28, "zoom", 0.96),     # Tamat sudah berpantang
+    (62.400, SPEECH_END, "bts", 0.00, "100% 100%", 1.33, "zoom", 0.96),     # pose akhir (crop buang teks TikTok)
 ]
 
 # Time-of-day chapter chips: (start, end, kicker, label)
