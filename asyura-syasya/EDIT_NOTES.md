@@ -39,6 +39,13 @@ Logo Asyura Confinement + "Terima kasih, Puan Syasya" di hujung (79.2 s).
 - Tempoh baharu: 76.0 s (ucapan 72.2 s + logo 3.6 s). Tiada jeda ≥0.5 s.
 - Kapsyen disempitkan ke lajur 610 px supaya jauh dari butang TikTok.
 
+## Semakan v3
+- "la kot" dimasukkan semula selepas "tengah serabut" (hook, ~0:04). Klien rasa lebih natural.
+- "kot" dimasukkan semula pada rating ("sebelas per sepuluh kot"). Kapsyen: 11/10 KOT!
+- Rating lebih meriah: selepas "kot", bunyi "wow" penonton + tepukan & sorakan pendek (2.8 s, fade-out), di bawah suara (vol 0.34 / 0.26), selain pop + sparkle sedia ada.
+- Kredit wajib (CC BY 4.0): "Crowd Wow Sound Effect 1.wav" by AudioSea (freesound.org/people/AudioSea/sounds/581410). Tepukan ialah CC0. Lihat `assets/sfx/CREDITS.md`.
+- Tempoh: 77.0 s.
+
 ## Fail
 - `index.html` — timeline utama (38 potongan interview, 11 B-roll, SFX, punch-in).
 - `compositions/` — hook, namecard, tajuk bab, rating, captions, endcard.

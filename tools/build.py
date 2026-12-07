@@ -142,7 +142,7 @@ def host(cid, start, dur, z, kind="graphics", lane=2):
                  f'data-start="{f2(start)}" data-duration="{f2(dur)}" data-track-index="{lane}" data-track-kind="{kind}" '
                  f'data-width="{W}" data-height="{H}" style="z-index:{z}"></div>')
 
-SFX_LEN = {"whoosh.mp3": 0.575, "whoosh-short.mp3": 0.575, "pop.mp3": 0.72, "impact-bass-1.mp3": 2.116,
+SFX_LEN = {"crowd-wow.mp3": 1.872, "applause-yay.mp3": 2.832, "whoosh.mp3": 0.575, "whoosh-short.mp3": 0.575, "pop.mp3": 0.72, "impact-bass-1.mp3": 2.116,
            "sparkle.mp3": 1.802, "whoosh-cinematic.mp3": 5.544}
 def sound(sid, file, at, vol, peak=0.0, lane=5):
     at = max(round(at - peak, 3), 0)
@@ -230,6 +230,9 @@ rt = scene("rating", rt_css,
 host("rating", rs, RATING_DUR, 6)
 sound("sfx-rating", "pop.mp3", rs + 0.2 + 0.12, 0.7, peak=0.121)
 sound("sfx-stars", "sparkle.mp3", rs + 0.58, 0.22, peak=0.033, lane=6)
+# crowd reaction once she has said "sebelas per sepuluh": a "wow" and short applause, under her voice
+sound("sfx-wow", "crowd-wow.mp3", rs + 1.5, 0.34, peak=0.25, lane=7)
+sound("sfx-applause", "applause-yay.mp3", rs + 1.5, 0.26, peak=0.3, lane=8)
 
 # ---- captions (one host, every group)
 cap_css = f"""

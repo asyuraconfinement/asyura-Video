@@ -33,3 +33,8 @@ All files are distributed under the [Pixabay Content License](https://pixabay.co
 - Redistribution as part of derivative works (such as videos rendered with HyperFrames)
 
 without any attribution requirement.
+
+## Added for the rating moment (Openverse / Freesound)
+
+- `applause-yay.mp3` — trimmed from "Crowd.Yay.Applause.25ppl.Short.wav" by jessepash, CC0 1.0. https://freesound.org/people/jessepash/sounds/139972
+- `crowd-wow.mp3` — "Crowd Wow Sound Effect 1.wav" by AudioSea, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). https://freesound.org/people/AudioSea/sounds/581410 — **credit required** wherever the video is published.

@@ -15,7 +15,7 @@ SIL_DB, MINSIL, PAD = -42.0, 0.28, 0.07   # silence run >= MINSIL s is cut, keep
 # (section, src_start, src_end, caption overrides {whisper_word: text})
 SEL = [
  ("hook",  206.40, 211.50, {}),
- ("hook",  216.24, 217.12, {}),                 # "tengah serabut" (stop before "lah kot")
+ ("hook",  216.24, 217.54, {"takut.": "LA KOT."}),  # "tengah serabut la kot" (client: keep it, sounds natural)
  ("intro",   6.76,   7.74, {}),                 # from "nama" (the "Hai" read as a filler)
  ("intro",   8.14,  14.00, {}),
  ("pain",   25.42,  29.42, {}),                 # ...jaga baby (no "lah kot")
@@ -33,7 +33,7 @@ SEL = [
  ("food",  116.50, 119.62, {"pandang": "PANTANG"}),
  ("result",137.08, 141.34, {"hari": "DAH"}),
  ("result",141.98, 145.38, {}),
- ("rating",159.96, 160.92, {"11": "11/10", "per": "", "10": ""}),  # no "kot"
+ ("rating",159.96, 161.18, {"11": "11/10", "per": "", "10": "", "kot.": "KOT!"}),  # "sebelas per sepuluh kot"
  ("rec",   170.78, 177.38, {}),
  ("rec",   178.66, 183.16, {"Ashura": "ASYURA"}),   # ...Asyura lagi (no "lah kot")
 ]
@@ -43,15 +43,17 @@ FILLER = {"aa", "aaa", "a", "erm", "em", "emm", "umm", "um", "hmm", "haa", "uh",
 disfl = [w for s in json.load(open(f"{WORK}/interview_disfl.json")) for w in s["words"]]  # filler-aware pass
 norm = lambda t: t.strip().strip(",.?!").lower()
 REPLACED = {6.62, 8.08, 27.78}   # auto hits whose span was mis-timed
+KEEP = {160.92}                   # the rating "kot" stays (client request)
 FORBID = []
 for src in (words, disfl):
     for i, w in enumerate(src):
-        if round(w["s"], 2) in REPLACED: continue        # re-measured by hand below
+        if round(w["s"], 2) in REPLACED | KEEP: continue  # re-measured by hand below / kept
         if norm(w["w"]) in FILLER:
             FORBID.append((w["s"], w["e"]))
             if norm(w["w"]) == "kot" and i and norm(src[i - 1]["w"]) in ("lah", "la"):
                 FORBID.append((src[i - 1]["s"], w["e"]))
-FORBID += [(217.12, 217.60), (183.16, 183.60), (29.42, 29.97), (160.92, 161.25)]   # "lah kot" endings
+FORBID += [(183.16, 183.60), (29.42, 29.97)]   # "lah kot" endings (hook + rating "kot" kept on request)
+FORBID += [(217.62, 218.00), (161.36, 161.75)]  # stop right after those kept "kot"s, before the next breath / "okay"
 # fillers located by pitch: her "aaa" is a flat ~190-220 Hz vowel with a flat spectrum, 0.2-0.45 s long;
 # every span was checked by re-transcribing the joined audio with and without a filler-biased prompt
 FORBID += [(208.37, 209.47),   # "CL, aaa, mungkin"
@@ -87,6 +89,7 @@ def subtract_forbidden(parts):
 
 def in_forbidden(w):
     """A transcript word is dropped from captions when it is a filler or mostly inside a removed span."""
+    if round(w["s"], 2) in KEEP: return False
     if norm(w["w"]) in FILLER: return True
     d = max(w["e"] - w["s"], 0.01)
     cov = sum(max(0, min(w["e"], fb) - max(w["s"], fa)) for fa, fb in FORBID)
