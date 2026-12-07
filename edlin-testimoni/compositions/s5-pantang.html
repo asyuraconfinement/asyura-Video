@@ -1,0 +1,125 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Caveat Brush";
+      src: url("assets/fonts/CaveatBrush-Regular.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "DM Serif Display";
+      src: url("assets/fonts/DMSerifDisplay-Regular.ttf") format("truetype");
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #f6f0e6;
+    }
+    .s5-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    #s5-dots {
+      background-image: radial-gradient(circle, rgba(78, 107, 82, 0.22) 3px, rgba(78, 107, 82, 0) 3.5px);
+      background-size: 22px 22px;
+      -webkit-mask-image: radial-gradient(ellipse at 50% 46%, rgba(0, 0, 0, 0) 22%, #000 70%);
+      mask-image: radial-gradient(ellipse at 50% 46%, rgba(0, 0, 0, 0) 22%, #000 70%);
+    }
+    #s5-flood {
+      background: #1c2a21;
+      transform-origin: 50% 0%;
+    }
+    #s5-text {
+      position: absolute;
+      left: 60px;
+      width: 960px;
+      top: 590px;
+      text-align: center;
+    }
+    #s5-a {
+      font-family: "DM Serif Display", serif;
+      font-size: 190px;
+      line-height: 0.95;
+      color: #2a4031;
+    }
+    #s5-b {
+      font-family: "Caveat Brush", cursive;
+      font-size: 150px;
+      line-height: 1;
+      color: #b8893e;
+      margin-top: 6px;
+    }
+    #s5-b span {
+      display: inline-block;
+    }
+    #s5-doodle {
+      overflow: visible;
+    }
+    .s5-path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+    }
+    .s5-boil {
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="s5-pantang" data-width="1080" data-height="1920">
+    <div id="s5-dots" class="s5-full"></div>
+    <svg id="s5-doodle" class="s5-full" viewBox="0 0 1080 1920" data-layout-ignore>
+      <defs>
+        <filter id="s5-w0"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="5" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G" /></filter>
+        <filter id="s5-w1"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="19" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G" /></filter>
+        <filter id="s5-w2"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="41" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G" /></filter>
+        <g id="s5-set">
+          <!-- bowl with steam -->
+          <path class="s5-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#4e6b52" stroke-width="9" d="M420 470 Q540 590 660 470 Z M400 470 L680 470" />
+          <path class="s5-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#b8893e" stroke-width="8" d="M480 440 C460 410 500 390 480 360 M540 440 C520 400 560 380 540 340 M600 440 C580 410 620 390 600 360" />
+          <!-- underline -->
+          <path class="s5-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#4e6b52" stroke-width="10" d="M250 1050 C380 1020 520 1070 640 1040 C740 1018 800 1048 840 1036" />
+          <!-- spoon & fork-ish strokes -->
+          <path class="s5-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#b8893e" stroke-width="8" d="M170 820 L240 760 M150 800 L220 740 M190 840 L260 780" />
+          <path class="s5-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#4e6b52" stroke-width="8" d="M890 800 Q910 760 930 800 Q910 840 890 800 M910 830 L910 900" />
+        </g>
+      </defs>
+      <use id="s5-d0" class="s5-boil" href="#s5-set" filter="url(#s5-w0)" />
+      <use id="s5-d1" class="s5-boil" href="#s5-set" filter="url(#s5-w1)" />
+      <use id="s5-d2" class="s5-boil" href="#s5-set" filter="url(#s5-w2)" />
+    </svg>
+    <div id="s5-text">
+      <div id="s5-a">Pantang</div>
+      <div id="s5-b"><span>makan</span> <span>apa</span> <span>tu?</span></div>
+    </div>
+    <!-- dark ground of the previous scene lifts away (colour flood) -->
+    <div id="s5-flood" class="s5-full"></div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s5-flood", { scaleY: 1 }, { scaleY: 0, duration: 0.42, ease: "power3.inOut" }, 0);
+      tl.fromTo("#s5-a", { opacity: 0, y: 60, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "expo.out" }, 0.22);
+      tl.fromTo("#s5-b span", { opacity: 0, scale: 0.3, rotation: -12 },
+        { opacity: 1, scale: 1, rotation: 0, duration: 0.34, ease: "back.out(2.4)", stagger: 0.09 }, 0.45);
+      tl.fromTo(".s5-path", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", stagger: 0.05 }, 0.35);
+      tl.fromTo("#s5-dots", { backgroundPosition: "0px 0px" }, { backgroundPosition: "22px -44px", duration: 1.8, ease: "none" }, 0);
+      const D = ["#s5-d0", "#s5-d1", "#s5-d2"];
+      let k = 0;
+      for (let t = 0.3; t < 1.8; t += 0.1, k++) {
+        tl.set(D, { opacity: 0 }, t);
+        tl.set(D[k % 3], { opacity: 1 }, t);
+      }
+      // the question mark wiggles
+      tl.fromTo("#s5-b span:last-child", { rotation: 0 }, { rotation: 8, duration: 0.12, ease: "sine.inOut", yoyo: true, repeat: 3 }, 1.05);
+      // zoom through into the food
+      tl.to("#s5-text", { scale: 1.6, opacity: 0, filter: "blur(12px)", duration: 0.28, ease: "power3.in" }, 1.52);
+      tl.to("#s5-doodle", { opacity: 0, duration: 0.2 }, 1.55);
+      window.__timelines["s5-pantang"] = tl;
+    })();
+  </script>
+</template>

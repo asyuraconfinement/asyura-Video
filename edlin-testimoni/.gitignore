@@ -1,0 +1,5 @@
+# large footage proxies (regenerate from the Drive originals, see README.md)
+assets/video/*.mp4
+.hyperframes/
+renders/
+*.mp4

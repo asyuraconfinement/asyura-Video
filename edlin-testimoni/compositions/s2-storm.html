@@ -1,0 +1,285 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1f2e25;
+    }
+    .s2-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    .s2-cam {
+      transform-origin: 0px 0px;
+    }
+    .s2-vid {
+      object-fit: cover;
+    }
+    #s2-grad {
+      background:
+        linear-gradient(180deg, rgba(20, 32, 24, 0.45) 0%, rgba(20, 32, 24, 0) 26%),
+        linear-gradient(0deg, rgba(20, 32, 24, 0.6) 0%, rgba(20, 32, 24, 0) 45%);
+    }
+    /* storm light */
+    .s2-glare {
+      position: absolute;
+      left: -300px;
+      top: -200px;
+      width: 260px;
+      height: 2400px;
+      background: linear-gradient(90deg, rgba(255, 240, 200, 0) 0%, rgba(255, 236, 190, 0.55) 50%, rgba(255, 240, 200, 0) 100%);
+      mix-blend-mode: screen;
+      opacity: 0;
+    }
+    .s2-flash {
+      position: absolute;
+      width: 900px;
+      height: 900px;
+      margin-left: -450px;
+      margin-top: -450px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 238, 196, 0.75) 0%, rgba(255, 228, 170, 0.25) 35%, rgba(255, 228, 170, 0) 68%);
+      mix-blend-mode: screen;
+      opacity: 0;
+    }
+    /* storm words */
+    .s2-word {
+      position: absolute;
+      white-space: nowrap;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: 40px;
+      color: #1d2b22;
+      opacity: 0;
+    }
+    .s2-word .card {
+      position: relative;
+      display: inline-block;
+      padding: 14px 26px 16px;
+      border-radius: 20px;
+      background: rgba(255, 251, 243, 0.96);
+      box-shadow: 0 16px 44px rgba(10, 20, 14, 0.38);
+    }
+    .s2-word .mk {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 14px;
+      height: 22px;
+      border-radius: 6px;
+      background: #f2cf7d;
+      transform-origin: 0% 50%;
+    }
+    .s2-word .tx {
+      position: relative;
+    }
+    .s2-word .tick {
+      display: inline-block;
+      width: 30px;
+      height: 30px;
+      margin-right: 12px;
+      border-radius: 50%;
+      background: #4e6b52;
+      vertical-align: -2px;
+      position: relative;
+    }
+    .s2-word .tick::after {
+      content: "";
+      position: absolute;
+      left: 10px;
+      top: 5px;
+      width: 8px;
+      height: 15px;
+      border: solid #fff;
+      border-width: 0 4px 4px 0;
+      transform: rotate(45deg);
+    }
+    .s2-spark {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      margin: -7px 0 0 -7px;
+      border-radius: 50%;
+      background: #ffe3a0;
+      box-shadow: 0 0 14px 4px rgba(255, 220, 150, 0.8);
+      opacity: 0;
+    }
+    /* captions */
+    #s2-caps {
+      position: absolute;
+      left: 120px;
+      width: 660px;
+      top: 1090px;
+      height: 150px;
+    }
+    .s2-cap {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 660px;
+      text-align: center;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: 50px;
+      line-height: 1.15;
+      color: #ffffff;
+      text-shadow:
+        0 3px 0 rgba(15, 25, 18, 0.6),
+        0 6px 24px rgba(10, 18, 12, 0.7);
+      opacity: 0;
+    }
+    .s2-cap span.bx {
+      display: inline;
+      padding: 6px 18px;
+      border-radius: 14px;
+      background: rgba(28, 44, 34, 0.82);
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+    .s2-cap em {
+      font-style: normal;
+      color: #f3d48b;
+    }
+    .s2-cap.big {
+      font-size: 84px;
+      top: -14px;
+    }
+  </style>
+
+  <div data-hf-id="hf-k4bm" id="root" data-composition-id="s2-storm" data-width="1080" data-height="1920">
+    <!-- clip A: "Nama saya Puan Edlin, saya dah berpantang 21 hari" -->
+    <div data-hf-id="hf-tcul" id="s2-cam-a" class="s2-full s2-cam">
+      <video data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0.05,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-hbso" id="s2-va" class="clip s2-full s2-vid" src="assets/video/edlin.mp4" data-start="0" data-duration="5.4" data-media-start="7.15" data-track-index="0" data-has-audio="true" data-volume="1" data-fade-in="0.08" data-fade-out="0.06" playsinline></video>
+    </div>
+    <!-- clip B: "So tengok dekat Instagram, and then tengok review semua on the page" -->
+    <div data-hf-id="hf-xaym" id="s2-cam-b" class="s2-full s2-cam">
+      <video data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0.05,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-si5w" id="s2-vb" class="clip s2-full s2-vid" src="assets/video/edlin.mp4" data-start="5.4" data-duration="5.85" data-media-start="28.15" data-track-index="0" data-has-audio="true" data-volume="1" data-fade-in="0.06" data-fade-out="0.2" playsinline></video>
+    </div>
+    <div data-hf-id="hf-ufrf" id="s2-grad" class="s2-full"></div>
+
+    <!-- storm light -->
+    <div data-hf-id="hf-f8rk" id="s2-light" class="s2-full" data-layout-ignore="">
+      <div data-hf-id="hf-80cv" id="s2-glare1" class="s2-glare"></div>
+      <div data-hf-id="hf-x4v8" id="s2-glare2" class="s2-glare"></div>
+      <div data-hf-id="hf-044t" id="s2-glare3" class="s2-glare"></div>
+      <div data-hf-id="hf-go8q" id="s2-glare4" class="s2-glare"></div>
+      <div data-hf-id="hf-e99a" id="s2-fl1" class="s2-flash" style="left: 320px; top: 340px"></div>
+      <div data-hf-id="hf-onia" id="s2-fl2" class="s2-flash" style="left: 660px; top: 445px"></div>
+      <div data-hf-id="hf-6um6" id="s2-fl3" class="s2-flash" style="left: 280px; top: 910px"></div>
+      <div data-hf-id="hf-9udu" id="s2-fl4" class="s2-flash" style="left: 600px; top: 1000px"></div>
+    </div>
+
+    <!-- wave 1 -->
+    <div data-hf-id="hf-cjce" id="s2-w1" class="s2-word" style="left: 130px; top: 300px"><span data-hf-id="hf-z7n7" class="card"><span data-hf-id="hf-ic85" class="mk"></span><span data-hf-id="hf-lc47" class="tx"><span data-hf-id="hf-coyi" class="tick"></span>Sangat hargai</span></span></div>
+    <div data-hf-id="hf-04ru" id="s2-w2" class="s2-word" style="left: 395px; top: 405px"><span data-hf-id="hf-x783" class="card"><span data-hf-id="hf-4trt" class="mk"></span><span data-hf-id="hf-ge46" class="tx"><span data-hf-id="hf-ptha" class="tick"></span>Banyak membantu</span></span></div>
+    <div data-hf-id="hf-knc6" id="s2-w3" class="s2-word" style="left: 130px; top: 870px"><span data-hf-id="hf-wsx2" class="card"><span data-hf-id="hf-60ow" class="mk"></span><span data-hf-id="hf-2ssd" class="tx">Baby dijaga</span></span></div>
+    <div data-hf-id="hf-ui5m" id="s2-w4" class="s2-word" style="left: 380px; top: 975px"><span data-hf-id="hf-wem1" class="card"><span data-hf-id="hf-5mdv" class="mk"></span><span data-hf-id="hf-evsb" class="tx">Penuh sokongan</span></span></div>
+    <!-- wave 2 -->
+    <div data-hf-id="hf-degq" id="s2-w5" class="s2-word" style="left: 130px; top: 300px"><span data-hf-id="hf-w0b0" class="card"><span data-hf-id="hf-3muq" class="mk"></span><span data-hf-id="hf-4qon" class="tx"><span data-hf-id="hf-q7sb" class="tick"></span>Penuh kesabaran</span></span></div>
+    <div data-hf-id="hf-ocky" id="s2-w6" class="s2-word" style="left: 470px; top: 405px"><span data-hf-id="hf-vlzz" class="card"><span data-hf-id="hf-38jp" class="mk"></span><span data-hf-id="hf-txqw" class="tx">Sangat prihatin</span></span></div>
+    <div data-hf-id="hf-ui22" id="s2-w7" class="s2-word" style="left: 130px; top: 870px"><span data-hf-id="hf-v7oy" class="card"><span data-hf-id="hf-4fgs" class="mk"></span><span data-hf-id="hf-zmt4" class="tx"><span data-hf-id="hf-qm3c" class="tick"></span>Terbaik!</span></span></div>
+    <div data-hf-id="hf-06iw" id="s2-w8" class="s2-word" style="left: 470px; top: 870px"><span data-hf-id="hf-utdx" class="card"><span data-hf-id="hf-415r" class="mk"></span><span data-hf-id="hf-8xdd" class="tx">CL Fatin ♥</span></span></div>
+    <div data-hf-id="hf-ova7" id="s2-w9" class="s2-word" style="left: 200px; top: 985px"><span data-hf-id="hf-uf2w" class="card"><span data-hf-id="hf-21mm" class="mk"></span><span data-hf-id="hf-9f1s" class="tx">Terima kasih Asyura</span></span></div>
+
+    <!-- sparks burst from each word -->
+    <div data-hf-id="hf-6296" id="s2-sparks" class="s2-full" data-layout-ignore=""></div>
+
+    <!-- captions of her speech -->
+    <div data-hf-id="hf-g3m0" id="s2-caps">
+      <div data-hf-id="hf-zshy" id="s2-c1" class="s2-cap"><span data-hf-id="hf-xoae" class="bx">Nama saya <em data-hf-id="hf-xb0v">Puan Edlin</em></span></div>
+      <div data-hf-id="hf-vudx" id="s2-c2" class="s2-cap"><span data-hf-id="hf-9jes" class="bx">saya dah <em data-hf-id="hf-z5x7">berpantang</em></span></div>
+      <div data-hf-id="hf-do4a" id="s2-c3" class="s2-cap big"><span data-hf-id="hf-aedr" class="bx"><em data-hf-id="hf-kn48">21 hari</em></span></div>
+      <div data-hf-id="hf-ik7n" id="s2-c4" class="s2-cap"><span data-hf-id="hf-nwp0" class="bx">So tengok dekat <em data-hf-id="hf-hycp">Instagram</em></span></div>
+      <div data-hf-id="hf-em3m" id="s2-c5" class="s2-cap"><span data-hf-id="hf-fubv" class="bx">and then tengok <em data-hf-id="hf-pfnz">review</em></span></div>
+      <div data-hf-id="hf-anzl" id="s2-c6" class="s2-cap"><span data-hf-id="hf-lnhh" class="bx">semua on the page</span></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      // ---- camera: punch-ins that keep her face high and centred ----
+      tl.fromTo("#s2-cam-a", { x: -250, y: -560, scale: 1.33 }, { x: -300, y: -640, scale: 1.4, duration: 5.4, ease: "none" }, 0);
+      tl.fromTo("#s2-cam-b", { x: -165, y: -600, scale: 1.3 }, { x: -200, y: -660, scale: 1.35, duration: 5.85, ease: "none" }, 5.4);
+
+      // ---- sparks: built once, deterministic angles ----
+      const sparkHost = document.getElementById("s2-sparks");
+      const centers = {
+        "#s2-w1": [320, 340], "#s2-w2": [650, 445], "#s2-w3": [285, 910], "#s2-w4": [575, 1015],
+        "#s2-w5": [345, 340], "#s2-w6": [675, 445], "#s2-w7": [270, 910], "#s2-w8": [615, 910], "#s2-w9": [450, 1025],
+      };
+      function burst(sel, t) {
+        const [cx, cy] = centers[sel];
+        for (let i = 0; i < 7; i++) {
+          const s = document.createElement("div");
+          s.className = "s2-spark";
+          s.style.left = cx + "px";
+          s.style.top = cy + "px";
+          sparkHost.appendChild(s);
+          const a = (i / 7) * Math.PI * 2 + 0.4;
+          const r = 170 + (i % 3) * 45;
+          tl.fromTo(s, { x: 0, y: 0, opacity: 1, scale: 1 },
+            { x: Math.cos(a) * r, y: Math.sin(a) * r, opacity: 0, scale: 0.3, duration: 0.55, ease: "power3.out", immediateRender: false }, t);
+        }
+      }
+
+      // ---- a storm word lands: card pops, marker swipes, light flashes ----
+      function land(sel, t, rot, flash) {
+        tl.fromTo(sel, { opacity: 0, scale: 1.9, rotation: rot * 3, filter: "blur(14px)" },
+          { opacity: 1, scale: 1, rotation: rot, filter: "blur(0px)", duration: 0.38, ease: "back.out(1.7)" }, t);
+        tl.fromTo(sel + " .mk", { scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power3.out" }, t + 0.18);
+        if (flash) tl.fromTo(flash, { opacity: 0 }, { opacity: 1, duration: 0.06, ease: "none", yoyo: true, repeat: 1 }, t);
+        burst(sel, t + 0.05);
+      }
+      function blowAway(sels, t) {
+        sels.forEach((s, i) => {
+          const dir = i % 2 === 0 ? -1 : 1;
+          tl.to(s, { x: dir * 700, y: -120 + i * 40, rotation: dir * 25, opacity: 0, filter: "blur(12px)", duration: 0.32, ease: "power3.in" }, t + i * 0.03);
+        });
+      }
+      function glare(sel, t) {
+        tl.fromTo(sel, { x: -300, opacity: 0, rotation: 18 },
+          { x: 1700, opacity: 1, rotation: 18, duration: 0.55, ease: "power2.inOut" }, t);
+        tl.to(sel, { opacity: 0, duration: 0.1 }, t + 0.5);
+      }
+
+      // wave 1
+      land("#s2-w1", 0.45, -4, "#s2-fl1");
+      land("#s2-w2", 1.2, 3, "#s2-fl2");
+      land("#s2-w3", 1.85, 3, "#s2-fl3");
+      land("#s2-w4", 2.55, -3, "#s2-fl4");
+      glare("#s2-glare1", 0.35);
+      glare("#s2-glare2", 1.75);
+      blowAway(["#s2-w1", "#s2-w2", "#s2-w3", "#s2-w4"], 5.05);
+      // wave 2
+      land("#s2-w5", 5.75, 3, "#s2-fl1");
+      land("#s2-w6", 6.5, -3, "#s2-fl2");
+      land("#s2-w7", 7.15, -4, "#s2-fl3");
+      land("#s2-w8", 7.85, 3, "#s2-fl4");
+      land("#s2-w9", 8.5, -2, null);
+      glare("#s2-glare3", 5.65);
+      glare("#s2-glare4", 8.4);
+      blowAway(["#s2-w5", "#s2-w6", "#s2-w7", "#s2-w8", "#s2-w9"], 10.75);
+
+      // ---- captions (word timing from the transcript) ----
+      function cap(sel, a, b) {
+        tl.fromTo(sel, { opacity: 0, y: 26, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.16, ease: "power3.out" }, a);
+        tl.to(sel, { opacity: 0, filter: "blur(6px)", duration: 0.12, ease: "power2.in" }, b - 0.12);
+      }
+      cap("#s2-c1", 0.12, 1.9);
+      cap("#s2-c2", 1.92, 3.48);
+      tl.fromTo("#s2-c3", { scale: 0.5 }, { scale: 1, duration: 0.4, ease: "back.out(2)" }, 3.5);
+      cap("#s2-c3", 3.5, 5.38);
+      cap("#s2-c4", 5.5, 8.05);
+      cap("#s2-c5", 8.07, 9.85);
+      cap("#s2-c6", 9.87, 11.2);
+
+      window.__timelines["s2-storm"] = tl;
+    })();
+  </script>
+</template>

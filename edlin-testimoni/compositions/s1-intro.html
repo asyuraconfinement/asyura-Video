@@ -1,0 +1,248 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Caveat Brush";
+      src: url("assets/fonts/CaveatBrush-Regular.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "DM Serif Display";
+      src: url("assets/fonts/DMSerifDisplay-Regular.ttf") format("truetype");
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1f2e25;
+    }
+    .s1-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    #s1-video {
+      object-fit: cover;
+    }
+    #s1-cam,
+    #s1-stage-a,
+    #s1-stage-b {
+      transform-origin: 535px 1920px;
+    }
+    #s1-photo,
+    #s1-cutout,
+    .s1-outline {
+      object-fit: cover;
+    }
+    #s1-halftone {
+      background-color: #4e6b52;
+      background-image:
+        radial-gradient(circle at 50% 34%, rgba(233, 201, 150, 0.55) 0%, rgba(233, 201, 150, 0) 42%),
+        radial-gradient(circle, rgba(246, 240, 230, 0.33) 3.4px, rgba(246, 240, 230, 0) 3.9px);
+      background-size: 1080px 1920px, 19px 19px;
+      clip-path: circle(0px at 535px 580px);
+    }
+    #s1-halftone-vig {
+      background: radial-gradient(ellipse at 50% 45%, rgba(0, 0, 0, 0) 45%, rgba(18, 30, 22, 0.55) 100%);
+    }
+    #s1-flash {
+      background: #fff8ec;
+      opacity: 0;
+    }
+    #s1-doodles {
+      overflow: visible;
+    }
+    .s1-boil {
+      opacity: 0;
+    }
+    .s1-doodle-path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+    }
+    #s1-title {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      top: 900px;
+      text-align: center;
+    }
+    #s1-thisis {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: 44px;
+      letter-spacing: 0.42em;
+      color: #fff8ec;
+      display: inline-block;
+      padding: 10px 14px 10px 30px;
+      border-radius: 12px;
+      background: #2a4031;
+    }
+    #s1-name {
+      font-family: "Caveat Brush", cursive;
+      font-size: 150px;
+      line-height: 1.02;
+      color: #ffffff;
+      -webkit-text-stroke: 16px #2a4031;
+      paint-order: stroke fill;
+      text-shadow: 0 12px 30px rgba(15, 28, 20, 0.45);
+      margin-top: 4px;
+    }
+    #s1-name span,
+    #s1-thisis span {
+      display: inline-block;
+    }
+    #s1-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 22px;
+      padding: 18px 34px;
+      border-radius: 999px;
+      background: #f6f0e6;
+      color: #22362a;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 700;
+      font-size: 38px;
+      letter-spacing: 0.02em;
+      box-shadow: 0 14px 40px rgba(10, 25, 15, 0.35);
+    }
+    #s1-pill .dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #c9a15c;
+    }
+    #s1-pill b {
+      color: #8a6a2f;
+    }
+  </style>
+
+  <div data-hf-id="hf-hu8o" id="root" data-composition-id="s1-intro" data-width="1080" data-height="1920">
+    <!-- live footage, pushes gently toward the freeze -->
+    <div data-hf-id="hf-sejy" id="s1-cam" class="s1-full">
+      <video data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0.05,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-nfb3" id="s1-video" class="clip s1-full" src="assets/video/edlin.mp4" data-start="0" data-duration="1.6" data-media-start="4.15" data-track-index="0" data-has-audio="true" data-volume="0.9" playsinline></video>
+    </div>
+
+    <!-- the freeze: still frame + halftone + sticker cut-out + boiling doodles -->
+    <div data-hf-id="hf-exs8" id="s1-freeze" class="clip s1-full" data-start="1.6" data-duration="4.6" data-track-index="1">
+      <div data-hf-id="hf-nln3" id="s1-stage-a" class="s1-full">
+        <img data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0.05,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-t7p9" id="s1-photo" class="s1-full" src="assets/img/edlin_freeze.png" alt="">
+      </div>
+      <div data-hf-id="hf-k1g2" id="s1-halftone" class="s1-full"></div>
+      <div data-hf-id="hf-jtqj" id="s1-halftone-vig" class="s1-full"></div>
+      <div data-hf-id="hf-cq5g" id="s1-stage-b" class="s1-full">
+        <img data-hf-id="hf-ehcn" id="s1-ol0" class="s1-full s1-outline s1-boil" src="assets/img/outline_0.png" alt="">
+        <img data-hf-id="hf-b1e5" id="s1-ol1" class="s1-full s1-outline s1-boil" src="assets/img/outline_1.png" alt="">
+        <img data-hf-id="hf-4ja7" id="s1-ol2" class="s1-full s1-outline s1-boil" src="assets/img/outline_2.png" alt="">
+        <img data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-yz1a" id="s1-cutout" class="s1-full" src="assets/img/edlin_cutout.png" alt="">
+      </div>
+
+      <svg data-hf-id="hf-5tub" id="s1-doodles" class="s1-full" viewBox="0 0 1080 1920" data-layout-ignore="">
+        <defs data-hf-id="hf-mh0t">
+          <filter data-hf-id="hf-734j" id="s1-wob0" x="-20%" y="-20%" width="140%" height="140%">
+            <feturbulence data-hf-id="hf-i71n" type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="n" />
+            <fedisplacementmap data-hf-id="hf-6pgr" in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+          <filter data-hf-id="hf-t4ic" id="s1-wob1" x="-20%" y="-20%" width="140%" height="140%">
+            <feturbulence data-hf-id="hf-p7mu" type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11" result="n" />
+            <fedisplacementmap data-hf-id="hf-2v63" in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+          <filter data-hf-id="hf-pnkx" id="s1-wob2" x="-20%" y="-20%" width="140%" height="140%">
+            <feturbulence data-hf-id="hf-87rd" type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="27" result="n" />
+            <fedisplacementmap data-hf-id="hf-2gv2" in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+          <g data-hf-id="hf-4hxg" id="s1-doodle-set">
+            <!-- crown over the head -->
+            <path data-hf-id="hf-ovcy" class="s1-doodle-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#f3d48b" stroke-width="9" d="M470 392 L478 322 L512 362 L538 304 L564 360 L598 320 L604 392 Z" />
+            <!-- sparkle left -->
+            <path data-hf-id="hf-36h2" class="s1-doodle-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#ffffff" stroke-width="8" d="M300 470 Q318 470 322 438 Q326 470 344 470 Q326 474 322 506 Q318 474 300 470 Z" />
+            <!-- sparkle right big -->
+            <path data-hf-id="hf-msov" class="s1-doodle-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#f3d48b" stroke-width="8" d="M736 452 Q764 452 770 404 Q776 452 804 452 Q776 458 770 506 Q764 458 736 452 Z" />
+            <!-- small sparkle right -->
+            <path data-hf-id="hf-tq4d" class="s1-doodle-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#ffffff" stroke-width="7" d="M812 560 Q826 560 829 540 Q832 560 846 560 Q832 563 829 583 Q826 563 812 560 Z" />
+            <!-- heart left -->
+            <path data-hf-id="hf-ooaf" class="s1-doodle-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#f7b8b0" stroke-width="9" d="M262 640 C232 606 266 576 290 604 C314 576 348 606 318 640 L290 672 Z" />
+            <!-- motion dashes near heart -->
+            <path data-hf-id="hf-uwkt" class="s1-doodle-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#ffffff" stroke-width="7" d="M236 700 L214 716 M252 724 L238 748" />
+            <!-- swirl right of head -->
+            <path data-hf-id="hf-eo56" class="s1-doodle-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#ffffff" stroke-width="7" d="M730 690 C770 660 820 690 800 720 C780 748 748 724 770 704 C792 684 836 700 846 730" />
+            <!-- arrow from the side pointing at her -->
+            <path data-hf-id="hf-kpf5" class="s1-doodle-path" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" style="stroke-dasharray:1;stroke-dashoffset:1" stroke="#f3d48b" stroke-width="9" d="M168 860 C150 790 190 730 300 742 M300 742 L262 722 M300 742 L268 772" />
+          </g>
+        </defs>
+        <use data-hf-id="hf-i81p" id="s1-db0" class="s1-boil" href="#s1-doodle-set" filter="url(#s1-wob0)" />
+        <use data-hf-id="hf-6y4j" id="s1-db1" class="s1-boil" href="#s1-doodle-set" filter="url(#s1-wob1)" />
+        <use data-hf-id="hf-hz4x" id="s1-db2" class="s1-boil" href="#s1-doodle-set" filter="url(#s1-wob2)" />
+      </svg>
+
+      <div data-hf-id="hf-6rtc" id="s1-title">
+        <div data-hf-id="hf-wscm" id="s1-thisis"><span data-hf-id="hf-efqn">T</span><span data-hf-id="hf-j7ez">H</span><span data-hf-id="hf-jlq0">I</span><span data-hf-id="hf-fmnq">S</span><span data-hf-id="hf-uckh">&#160;</span><span data-hf-id="hf-ry4w">I</span><span data-hf-id="hf-wgd6">S</span></div>
+        <div data-hf-id="hf-wx6v" id="s1-name"><span data-hf-id="hf-g0yr">P</span><span data-hf-id="hf-rjuk">u</span><span data-hf-id="hf-zhz4">a</span><span data-hf-id="hf-tjdp">n</span><span data-hf-id="hf-l73p">&#160;</span><span data-hf-id="hf-l6y4">E</span><span data-hf-id="hf-xifz">d</span><span data-hf-id="hf-ubzr">l</span><span data-hf-id="hf-wbiw">i</span><span data-hf-id="hf-mult">n</span><span data-hf-id="hf-me0s">&#160;</span><span data-hf-id="hf-gtkt">N</span><span data-hf-id="hf-aks4">u</span><span data-hf-id="hf-ry5l">r</span></div>
+        <div data-hf-id="hf-82io" id="s1-pill-wrap"><div data-hf-id="hf-tsfk" id="s1-pill"><span data-hf-id="hf-9gry" class="dot"></span>Customer of&#160;<b data-hf-id="hf-em9a">Asyura Confinement</b></div></div>
+      </div>
+      <div data-hf-id="hf-hoy1" id="s1-flash" class="s1-full"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const F = 1.6; // freeze moment (scene-local)
+      const END = 6.2;
+
+      // live part: slow push in
+      tl.fromTo("#s1-cam", { scale: 1 }, { scale: 1.06, duration: F, ease: "none" }, 0);
+
+      // ---- freeze: punch-in to the sticker framing ----
+      tl.fromTo(["#s1-stage-a", "#s1-stage-b"], { scale: 1.06 }, { scale: 1.38, duration: 0.42, ease: "expo.out" }, F);
+      tl.fromTo("#s1-flash", { opacity: 0.85 }, { opacity: 0, duration: 0.28, ease: "power2.out" }, F);
+      // background becomes halftone, opening from her face
+      tl.fromTo("#s1-halftone", { clipPath: "circle(0px at 535px 580px)" },
+        { clipPath: "circle(1500px at 535px 580px)", duration: 0.55, ease: "power3.inOut" }, F + 0.12);
+      tl.fromTo("#s1-halftone", { backgroundPosition: "0px 0px, 0px 0px" },
+        { backgroundPosition: "0px 0px, 38px -76px", duration: END - F, ease: "none" }, F);
+      tl.fromTo("#s1-halftone-vig", { opacity: 0 }, { opacity: 1, duration: 0.5 }, F + 0.12);
+
+      // ---- boil: outline + doodles swap drawing every 0.1 s (3 takes) ----
+      const OL = ["#s1-ol0", "#s1-ol1", "#s1-ol2"];
+      const DB = ["#s1-db0", "#s1-db1", "#s1-db2"];
+      let k = 0;
+      for (let t = F + 0.2; t < END - 0.3; t += 0.1, k++) {
+        const i = k % 3;
+        tl.set(OL, { opacity: 0 }, t);
+        tl.set(OL[i], { opacity: 1 }, t);
+        if (t >= F + 0.55) {
+          tl.set(DB, { opacity: 0 }, t);
+          tl.set(DB[i], { opacity: 1 }, t);
+        }
+      }
+      // doodles draw on
+      tl.fromTo(".s1-doodle-path", { strokeDashoffset: 1 },
+        { strokeDashoffset: 0, duration: 0.55, ease: "power2.out", stagger: 0.07 }, F + 0.55);
+
+      // ---- title synced to the voice (voice starts at 1.75) ----
+      // "this is" @ 2.31
+      tl.fromTo("#s1-thisis", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)" }, 2.24);
+      tl.fromTo("#s1-thisis span", { opacity: 0, y: 18, filter: "blur(6px)" },
+        { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.16, ease: "power3.out", stagger: 0.04 }, 2.28);
+      // "Puan Edlin Noor" @ 2.67
+      tl.fromTo("#s1-name span", { opacity: 0, scale: 0.4, rotation: -10, y: 30 },
+        { opacity: 1, scale: 1, rotation: 0, y: 0, duration: 0.32, ease: "back.out(2.2)", stagger: 0.055 }, 2.62);
+      // "customer of Asyura Confinement" @ 4.29
+      tl.fromTo("#s1-pill", { opacity: 0, scale: 0.6, y: 24 },
+        { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.8)" }, 4.25);
+
+      // ---- resume: graphics leave, the photo is back underneath, framing matches scene 2 ----
+      const OUT = END - 0.32;
+      tl.to(["#s1-title", "#s1-doodles"], { opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in" }, OUT);
+      tl.to("#s1-halftone", { clipPath: "circle(0px at 535px 580px)", duration: 0.3, ease: "power3.in" }, OUT);
+      tl.to("#s1-halftone-vig", { opacity: 0, duration: 0.25 }, OUT);
+      tl.to(OL, { opacity: 0, duration: 0.15 }, OUT + 0.1);
+
+      window.__timelines["s1-intro"] = tl;
+    })();
+  </script>
+</template>
