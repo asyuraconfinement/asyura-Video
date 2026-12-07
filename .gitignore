@@ -8,3 +8,4 @@ output/render_*.mp4
 output/work-*/
 output/*
 !output/testimoni-tira-asyura.mp4
+testimoni-tira/assets/broll/

@@ -24,6 +24,7 @@ TOTAL = round(SPEECH_END + 4.7, 3)          # ~70.4 s
 # Brand (asyuraconfinement.com)
 GREEN = "#1A9E55"
 GREEN_DARK = "#075A3F"
+LOGO_GREEN = "#169D53"  # background of the official logo file
 GOLD = "#C6A667"
 CREAM = "#F8F4EA"
 YELLOW = "#FFD60A"
@@ -51,20 +52,27 @@ GRADE_BROLL = {
 # (start, end, media_start, transform_origin, scale, entrance, playback_rate)
 # Scale + origin crop the TikTok watermark (right edge, ~80% down) out of frame.
 BROLL = [
-    (3.467, 5.467, 5.00, "0% 100%", 1.30, "flash", 1.0),   # CL ambil baby
-    (5.467, 7.133, 8.20, "0% 35%", 1.28, "slide", 1.0),    # mandikan baby
-    (7.133, 10.600, 12.80, "0% 35%", 1.28, "zoom", 1.0),   # sarapan
-    (14.033, 16.100, 17.00, "0% 40%", 1.28, "iris", 1.0),  # sauna
-    (16.100, 18.433, 20.00, "0% 35%", 1.28, "slide", 1.0), # urut
-    (20.200, 22.433, 24.95, "0% 35%", 1.28, "zoom", 1.0),  # herba / tungku
-    (22.433, 24.300, 27.45, "0% 35%", 1.28, "wipe", 1.0),  # bertungku
-    (29.250, 31.700, 30.65, "0% 35%", 1.28, "slide", 1.0), # CL hantar makanan
-    (31.700, 36.433, 34.00, "0% 35%", 1.28, "iris", 1.0),  # makan tengah hari (VO from BTS)
-    (39.900, 42.000, 10.00, "0% 35%", 1.28, "zoom", 1.0),  # petang: mandikan baby
-    (49.100, 50.867, 49.32, "0% 35%", 1.28, "wipe", 1.0),  # makan malam
-    (57.067, 59.400, 22.40, "0% 35%", 1.28, "iris", 1.0),  # CL tak berkira
-    (59.400, 62.400, 54.05, "0% 35%", 1.28, "slide", 1.0), # jaga baby
-    (62.400, SPEECH_END, 0.00, "100% 40%", 1.28, "zoom", 0.96),  # Tamat sudah berpantang
+    # (start, end, source, media_start, transform_origin, scale, entrance, playback_rate)
+    # BTS TikTok: scale + origin crop the TikTok watermark out of frame.
+    (3.467, 5.467, "bts", 5.00, "0% 100%", 1.30, "flash", 1.0),            # CL ambil baby
+    (5.467, 7.133, "bts", 8.20, "0% 35%", 1.28, "slide", 1.0),             # mandikan baby
+    (7.133, 8.950, "broll/buah", 0.40, "50% 50%", 1.02, "zoom", 1.0),      # CL sediakan sarapan (buah)
+    (8.950, 10.600, "bts", 13.20, "0% 35%", 1.28, "slide", 1.0),           # sarapan
+    (14.033, 16.100, "bts", 17.00, "0% 40%", 1.28, "iris", 1.0),           # sauna
+    (16.100, 18.433, "bts", 20.00, "0% 35%", 1.28, "slide", 1.0),          # urut
+    (18.433, 20.300, "broll/herba-rebus", 1.60, "50% 50%", 1.02, "zoom", 1.0),   # mandi herba (air herba direbus)
+    (20.300, 22.433, "broll/herba-set", 0.30, "50% 50%", 1.02, "slide", 1.0),    # CL sediakan herba
+    (22.433, 23.350, "broll/tungku-batu", 2.00, "50% 50%", 1.02, "wipe", 1.0),   # batu tungku dipanaskan
+    (23.350, 24.300, "bts", 28.00, "0% 35%", 1.28, "slide", 1.0),          # CL tungku Tira
+    (29.250, 31.700, "bts", 30.65, "0% 35%", 1.28, "slide", 1.0),          # CL hantar makanan
+    (31.700, 33.900, "bts", 34.00, "0% 35%", 1.28, "iris", 1.0),           # makan tengah hari (VO dari BTS)
+    (33.900, 36.433, "broll/salmon", 0.80, "50% 50%", 1.02, "zoom", 1.0),  # masakan CL
+    (39.900, 42.000, "bts", 10.00, "0% 35%", 1.28, "zoom", 1.0),           # petang: mandikan baby
+    (42.000, 44.333, "broll/herba-set", 3.00, "50% 50%", 1.02, "slide", 1.0),    # Tira mandi herba juga
+    (49.100, 50.867, "bts", 49.32, "0% 35%", 1.28, "wipe", 1.0),           # makan malam
+    (57.067, 59.400, "broll/tungku-urut", 2.00, "50% 50%", 1.02, "iris", 1.0),   # CL tak berkira
+    (59.400, 62.400, "bts", 54.05, "0% 35%", 1.28, "slide", 1.0),          # jaga baby
+    (62.400, SPEECH_END, "bts", 0.00, "100% 40%", 1.28, "zoom", 0.96),     # Tamat sudah berpantang
 ]
 
 # Time-of-day chapter chips: (start, end, kicker, label)
@@ -132,12 +140,12 @@ def build_index():
     tl.append('tl.to("#aroll-frame", {scale: 1.16, duration: 6.1, ease: "sine.inOut"}, 50.9);')
 
     # B-roll
-    for k, (s, e, ms, origin, sc, ent, rate) in enumerate(BROLL, start=1):
+    for k, (s, e, srcname, ms, origin, sc, ent, rate) in enumerate(BROLL, start=1):
         bid = f"broll{k}"
         rate_attr = f' data-playback-rate="{rate}"' if rate != 1.0 else ""
         clips.append(f"""
       <div id="{bid}-frame" class="frame broll" style="transform-origin: {origin}; z-index: {10 + k};">
-        <video id="{bid}" class="clip" src="assets/bts.mp4" data-start="{f(s)}" data-duration="{f(e - s)}"
+        <video id="{bid}" class="clip" src="assets/{srcname}.mp4" data-start="{f(s)}" data-duration="{f(e - s)}"
           data-media-start="{f(ms)}"{rate_attr} data-track-index="1" muted playsinline
           data-color-grading="{jattr(GRADE_BROLL)}"></video>
       </div>""")
@@ -182,21 +190,12 @@ def build_index():
         data-start="{f(END_START)}" data-duration="{f(TOTAL - END_START)}" data-track-index="6" data-track-kind="graphics"
         data-width="{W}" data-height="{H}" style="z-index: 90;"></div>"""
 
-    # Audio: cleaned customer voice, music bed, effects
-    music_auto = {"version": 1, "lanes": [{"target": "volume", "points": [
-        {"t": 0, "v": 0.13}, {"t": END_START - 0.3, "v": 0.13}, {"t": END_START + 0.8, "v": 0.42},
-        {"t": TOTAL - 1.6, "v": 0.38}, {"t": TOTAL - 0.05, "v": 0.0}]}]}
+    # Audio: cleaned customer voice and effects (no music bed, per client)
     voice_fx = {"version": 1, "nodes": [
-        {"type": "highpass", "id": "v1", "label": "Remove rumble", "params": {"frequency": 80}},
-        {"type": "peaking", "id": "v2", "label": "Clarity", "params": {"frequency": 3000, "gain": 1.5, "q": 1}},
-        {"type": "compressor", "id": "v3", "label": "Steady level", "params": {"threshold": -20, "ratio": 2.5, "attack": 0.005, "release": 0.12, "knee": 6}},
-        {"type": "limiter", "id": "v4", "label": "Peaks", "params": {"limit": -1.5}}]}
+        {"type": "highpass", "id": "v1", "label": "Remove rumble", "params": {"frequency": 70}}]}
     audio = [f"""
       <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-duration="{f(SPEECH_END)}"
-        data-track-index="7" data-volume="1" data-fx-chain="{jattr(voice_fx)}"></audio>
-      <audio id="music" class="clip" src="assets/music.mp3" data-start="0" data-duration="{f(TOTAL)}"
-        data-media-start="18" data-track-index="8" data-volume="1" data-fade-in="0.4"
-        data-automation="{jattr(music_auto)}"></audio>"""]
+        data-track-index="7" data-volume="1" data-fx-chain="{jattr(voice_fx)}"></audio>"""]
     SFX_LEN = {"impact-bass-1.mp3": 2.07, "pop.mp3": 0.5, "riser.mp3": 4.3, "sparkle.mp3": 1.78,
                "whoosh-cinematic.mp3": 4.3, "whoosh-short.mp3": 0.55}
     lane_end = {}
@@ -268,10 +267,10 @@ def build_hook():
   <style>
     #root {{ position: absolute; inset: 0; font-family: "Montserrat", sans-serif; }}
     #hook-scrim {{
-      position: absolute; left: 0; right: 0; top: 620px; height: 560px;
+      position: absolute; left: 0; right: 0; top: 470px; height: 560px;
       background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.45) 35%, rgba(0,0,0,0.45) 70%, rgba(0,0,0,0) 100%);
     }}
-    #hook-copy {{ position: absolute; left: 120px; width: 768px; top: 700px; text-align: center; }}
+    #hook-copy {{ position: absolute; left: 120px; width: 768px; top: 540px; text-align: center; }}
     #hook-kicker {{
       display: inline-block; font-weight: 700; font-size: 28px; letter-spacing: 0.2em;
       color: #fff; padding: 12px 26px; border-radius: 999px;
@@ -405,20 +404,20 @@ def build_endcard():
   <style>
     #root {{ position: absolute; inset: 0; font-family: "Montserrat", sans-serif; }}
     #ec-bg {{ position: absolute; inset: 0; background:
-      radial-gradient(80% 55% at 50% 42%, #ffffff 0%, {CREAM} 60%, #efe6d0 100%); }}
+      radial-gradient(85% 60% at 50% 42%, #1FB062 0%, {LOGO_GREEN} 55%, {GREEN_DARK} 100%); }}
     #ec-ring {{ position: absolute; left: 140px; top: 520px; width: 800px; height: 800px; border-radius: 50%;
-      border: 3px solid rgba(198, 166, 103, 0.55); }}
-    #ec-logo {{ position: absolute; left: 150px; top: 712px; width: 780px; height: auto; }}
-    #ec-line {{ position: absolute; left: 340px; top: 1000px; width: 400px; height: 4px; background: {GOLD}; border-radius: 2px; }}
-    #ec-tag {{ position: absolute; left: 0; right: 0; top: 1040px; text-align: center; color: {GREEN_DARK};
+      border: 3px solid rgba(255, 255, 255, 0.35); }}
+    #ec-logo {{ position: absolute; left: 240px; top: 600px; width: 600px; height: auto; }}
+    #ec-line {{ position: absolute; left: 390px; top: 1095px; width: 300px; height: 4px; background: {GOLD}; border-radius: 2px; }}
+    #ec-tag {{ position: absolute; left: 0; right: 0; top: 1130px; text-align: center; color: #FFFFFF;
       font-size: 46px; font-weight: 800; letter-spacing: 0.02em; }}
-    #ec-url {{ position: absolute; left: 0; right: 0; top: 1118px; text-align: center; color: {GREEN};
+    #ec-url {{ position: absolute; left: 0; right: 0; top: 1206px; text-align: center; color: {CREAM};
       font-size: 34px; font-weight: 700; letter-spacing: 0.08em; }}
   </style>
   <div id="root" data-composition-id="endcard" data-width="{W}" data-height="{H}">
     <div id="ec-bg"></div>
     <div id="ec-ring"></div>
-    <img id="ec-logo" src="assets/logo.svg" alt="Asyura Confinement" />
+    <img id="ec-logo" src="assets/logo-official.png" alt="Asyura Confinement" />
     <div id="ec-line"></div>
     <div id="ec-tag">Pakej Berpantang di Rumah</div>
     <div id="ec-url">asyuraconfinement.com</div>

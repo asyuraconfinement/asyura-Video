@@ -2,7 +2,8 @@
 
 Video testimoni pelanggan Asyura Confinement (Tira), disunting dengan [HyperFrames](https://hyperframes.heygen.com).
 
-- **Video akhir:** `output/testimoni-tira-asyura.mp4`. Format 9:16, 1080x1920, 30 fps, kira-kira 70 saat.
+- **Status:** draf v2 (belum di-render). `output/testimoni-tira-asyura.mp4` ialah render v1 yang lama.
+- **Format:** 9:16, 1080x1920, 30 fps, kira-kira 70 saat. Tiada muzik latar; hanya suara pelanggan dan SFX.
 - **Projek HyperFrames:** `testimoni-tira/`. Fail utama ialah `index.html`. Babak lain ada dalam `compositions/`: hook, chip waktu, caption dan end card.
 - **Skrip suntingan:** `tools/`.
 
@@ -14,7 +15,7 @@ Video testimoni pelanggan Asyura Confinement (Tira), disunting dengan [HyperFram
    - Bunyi filler, ayat berulang ("pukul pukul", "scrub scrub", "rehat rehat") dan ayat yang diperbetulkan semula juga dibuang.
    - Setiap jeda dalaman lebih 0.3 s dipendekkan. Tiada jeda lebih 0.5 s yang tinggal.
    - Potongan dibuat ikut grid frame 30 fps supaya video kekal sync dengan suara.
-3. **Audio suara pelanggan.** Rantaian ffmpeg: highpass, denoise (`afftdn`), EQ (kurangkan bunyi "lumpur", tambah presence), compressor dan `dynaudnorm`. LRA turun dari 6.9 LU ke 3.0 LU, jadi suara lebih stabil.
+3. **Audio suara pelanggan (v2).** Rantaian ffmpeg yang lebih lembut supaya suara tidak "pecah": highpass 75 Hz, denoise ringan (`afftdn nr=6`), EQ halus, compressor nisbah 2:1, `dynaudnorm` perlahan dan limiter -1 dBTP. Dinormalkan ke -16 LUFS.
 4. **Komposisi.** `tools/build_composition.py` menjana `index.html` dan `compositions/*.html` daripada `tools/pieces.json` dan `tools/captions.json`.
 5. **Grade warna.** Resipi *Natural Portrait* (`skin-soft`) HyperFrames digunakan melalui `hyperframes media-treatment`.
 
@@ -27,14 +28,14 @@ npx hyperframes@0.10.18 check
 npx hyperframes@0.10.18 render -o ../output/testimoni-tira-asyura.mp4 -q delivery
 ```
 
-Dua fail tidak disimpan dalam git kerana terlalu besar:
+Fail berikut tidak disimpan dalam git kerana terlalu besar:
 
 - `assets/aroll.mp4`: dijana oleh potongan ffmpeg dalam `tools/assemble.py` daripada `IMG_6041.MOV`.
 - `assets/bts.mp4`: klip TikTok BTS yang di-upscale ke 1080x1920.
+- `assets/broll/*.mp4`: footage raw dari folder Drive (mandian herba, tungku, buah, salmon, urut), dipotong ke 1080x1920 tanpa audio.
 
 ## Kredit
 
 - **Footage:** temubual pelanggan dan klip BTS TikTok milik pelanggan.
-- **Muzik:** "Frozen Ripples" oleh cookies+policy (Freesound #572447), CC0.
 - **SFX:** pustaka bundle HyperFrames (Pixabay Content License).
-- **Logo:** asyuraconfinement.com.
+- **Logo:** logo rasmi Asyura Confinement (`Logo asyura.pdf`), ditukar ke PNG lutsinar.
