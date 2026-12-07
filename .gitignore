@@ -6,3 +6,5 @@ testimoni-tira/.media/
 node_modules/
 output/render_*.mp4
 output/work-*/
+output/*
+!output/testimoni-tira-asyura.mp4
