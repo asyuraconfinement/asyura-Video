@@ -1,0 +1,218 @@
+[
+ {
+  "label": "H",
+  "src": "int",
+  "in": 93.16666666666667,
+  "out": 96.63333333333334,
+  "text": "Tira pun dapat berehat banyak sebab CL banyak bantu jagakan baby juga",
+  "at": 0
+ },
+ {
+  "label": "1",
+  "src": "int",
+  "in": 6.633333333333334,
+  "out": 8.633333333333333,
+  "text": "pagi-pagi CL akan ambil baby",
+  "at": 3.4667
+ },
+ {
+  "label": "2",
+  "src": "int",
+  "in": 8.8,
+  "out": 10.466666666666667,
+  "text": "Lepas tu dia akan mandikan baby",
+  "at": 5.4667
+ },
+ {
+  "label": "3",
+  "src": "int",
+  "in": 10.533333333333333,
+  "out": 14.0,
+  "text": "Sementara tu kita akan makan sarapan yang CL sediakan",
+  "at": 7.1333
+ },
+ {
+  "label": "4",
+  "src": "int",
+  "in": 14.4,
+  "out": 17.833333333333332,
+  "text": "Lepas tu dah habis baby mandi dah siap wangi-wangi semua",
+  "at": 10.6
+ },
+ {
+  "label": "5",
+  "src": "int",
+  "in": 19.533333333333335,
+  "out": 21.6,
+  "text": "kita bersauna dulu lepas makan",
+  "at": 14.0333
+ },
+ {
+  "label": "6a",
+  "src": "int",
+  "in": 34.36666666666667,
+  "out": 35.96666666666667,
+  "text": "Lepas daripada tu kita",
+  "at": 16.1
+ },
+ {
+  "label": "6b",
+  "src": "int",
+  "in": 36.56666666666667,
+  "out": 37.3,
+  "text": "berurut",
+  "at": 17.7
+ },
+ {
+  "label": "7",
+  "src": "int",
+  "in": 38.3,
+  "out": 42.3,
+  "text": "Lepas tu kita mandi herba CL dah sediakan herba untuk kita mandi",
+  "at": 18.4333
+ },
+ {
+  "label": "8",
+  "src": "int",
+  "in": 44.43333333333333,
+  "out": 46.3,
+  "text": "Barulah kita bertungku",
+  "at": 22.4333
+ },
+ {
+  "label": "9",
+  "src": "int",
+  "in": 47.9,
+  "out": 50.56666666666667,
+  "text": "CL akan jagakan baby kita berehat kejap",
+  "at": 24.3
+ },
+ {
+  "label": "10a.0",
+  "src": "int",
+  "in": 50.56666666666667,
+  "out": 50.8,
+  "text": "Lepas tu dalam pukul 12 macam tu CL dah siap",
+  "at": 26.9667
+ },
+ {
+  "label": "10a.1",
+  "src": "int",
+  "in": 51.06666666666667,
+  "out": 53.9,
+  "text": "",
+  "at": 27.2
+ },
+ {
+  "label": "10b",
+  "src": "int",
+  "in": 54.63333333333333,
+  "out": 56.3,
+  "text": "untuk masakan tengah hari",
+  "at": 30.0333
+ },
+ {
+  "label": "B1",
+  "src": "bts",
+  "in": 34.0,
+  "out": 38.733333333333334,
+  "text": "Seriously siapa cakap lauk pantang tak sedap Bagi Tira sedap CL ni masak",
+  "at": 31.7
+ },
+ {
+  "label": "11",
+  "src": "int",
+  "in": 60.6,
+  "out": 61.8,
+  "text": "Rehat kita lama lah",
+  "at": 36.4333
+ },
+ {
+  "label": "12",
+  "src": "int",
+  "in": 62.166666666666664,
+  "out": 64.43333333333334,
+  "text": "dalam pukul 4 macam tu",
+  "at": 37.6333
+ },
+ {
+  "label": "12b",
+  "src": "int",
+  "in": 64.4,
+  "out": 68.83333333333333,
+  "text": "CL akan mandikan baby dan juga Tira pun akan mandi herba juga",
+  "at": 39.9
+ },
+ {
+  "label": "13",
+  "src": "int",
+  "in": 72.93333333333334,
+  "out": 74.76666666666667,
+  "text": "kadang ada juga buat scrub",
+  "at": 44.3333
+ },
+ {
+  "label": "13b",
+  "src": "int",
+  "in": 75.53333333333333,
+  "out": 76.66666666666667,
+  "text": "pakaikan bengkung",
+  "at": 46.1667
+ },
+ {
+  "label": "14",
+  "src": "int",
+  "in": 80.1,
+  "out": 81.73333333333333,
+  "text": "dalam malam macam tu",
+  "at": 47.3
+ },
+ {
+  "label": "14b",
+  "src": "int",
+  "in": 83.73333333333333,
+  "out": 85.66666666666667,
+  "text": "makan untuk malam pula",
+  "at": 48.9333
+ },
+ {
+  "label": "15",
+  "src": "int",
+  "in": 88.63333333333334,
+  "out": 91.66666666666667,
+  "text": "hari-hari Tira memang dipenuhi dengan jadual",
+  "at": 50.8667
+ },
+ {
+  "label": "16",
+  "src": "int",
+  "in": 91.63333333333334,
+  "out": 93.13333333333334,
+  "text": "Tapi Alhamdulillah",
+  "at": 53.9
+ },
+ {
+  "label": "16b",
+  "src": "int",
+  "in": 98.1,
+  "out": 99.76666666666667,
+  "text": "Tira banyak rest lah sebenarnya",
+  "at": 55.4
+ },
+ {
+  "label": "B3",
+  "src": "bts",
+  "in": 44.5,
+  "out": 49.833333333333336,
+  "text": "Paling best CL ni tak berkira apa kerja dia Dia selalu jagakan baby time Tira tak sihat",
+  "at": 57.0667
+ },
+ {
+  "label": "B2",
+  "src": "bts",
+  "in": 53.6,
+  "out": 56.93333333333333,
+  "text": "Korang tolonglah book Asyura Confinement Tira memang recommend",
+  "at": 62.4
+ }
+]

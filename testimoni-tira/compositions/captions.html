@@ -1,0 +1,175 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    /* bottom 40% of the frame (y >= 1152), above the platform UI (bottom edge <= 1248) */
+    .cap { position: absolute; left: 120px; width: 660px; top: 1150px; height: 96px; overflow: visible;
+      display: flex; align-items: center; justify-content: center; }
+    .cap-in { text-align: center; white-space: nowrap; font-family: "Montserrat", sans-serif; font-weight: 900;
+      font-size: 80px; line-height: 1; color: #fff; letter-spacing: -0.005em;
+      -webkit-text-stroke: 12px rgba(0,0,0,0.92); paint-order: stroke fill;
+      text-shadow: 0 8px 22px rgba(0,0,0,0.55); }
+    .cw { display: inline-block; }
+    .num { color: #FFD60A; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cg1" class="clip cap" data-start="0.12" data-duration="0.54"><div class="cap-in" id="cg1-in"><span id="cg1w0" class="cw">TIRA</span> <span id="cg1w1" class="cw">PUN</span> <span id="cg1w2" class="cw">DAPAT</span></div></div>
+    <div id="cg2" class="clip cap" data-start="0.66" data-duration="0.68"><div class="cap-in" id="cg2-in"><span id="cg2w0" class="cw">BEREHAT</span> <span id="cg2w1" class="cw">BANYAK</span></div></div>
+    <div id="cg3" class="clip cap" data-start="1.34" data-duration="0.54"><div class="cap-in" id="cg3-in"><span id="cg3w0" class="cw">SEBAB</span> <span id="cg3w1" class="cw">CL</span></div></div>
+    <div id="cg4" class="clip cap" data-start="1.88" data-duration="0.9"><div class="cap-in" id="cg4-in"><span id="cg4w0" class="cw">BANYAK</span> <span id="cg4w1" class="cw">BANTU</span></div></div>
+    <div id="cg5" class="clip cap" data-start="2.78" data-duration="0.727"><div class="cap-in" id="cg5-in"><span id="cg5w0" class="cw">JAGAKAN</span> <span id="cg5w1" class="cw">BABY</span></div></div>
+    <div id="cg6" class="clip cap" data-start="3.507" data-duration="1.08"><div class="cap-in" id="cg6-in"><span id="cg6w0" class="cw">PAGI-PAGI</span> <span id="cg6w1" class="cw">CL</span></div></div>
+    <div id="cg7" class="clip cap" data-start="4.587" data-duration="0.96"><div class="cap-in" id="cg7-in"><span id="cg7w0" class="cw">AKAN</span> <span id="cg7w1" class="cw">AMBIL</span> <span id="cg7w2" class="cw">BABY</span></div></div>
+    <div id="cg8" class="clip cap" data-start="5.547" data-duration="0.74"><div class="cap-in" id="cg8-in"><span id="cg8w0" class="cw">LEPAS</span> <span id="cg8w1" class="cw">TU</span> <span id="cg8w2" class="cw">DIA</span></div></div>
+    <div id="cg9" class="clip cap" data-start="6.287" data-duration="0.88"><div class="cap-in" id="cg9-in"><span id="cg9w0" class="cw">AKAN</span> <span id="cg9w1" class="cw">MANDIKAN</span> <span id="cg9w2" class="cw">BABY</span></div></div>
+    <div id="cg10" class="clip cap" data-start="7.167" data-duration="0.86"><div class="cap-in" id="cg10-in"><span id="cg10w0" class="cw">SEMENTARA</span> <span id="cg10w1" class="cw">TU</span> <span id="cg10w2" class="cw">KITA</span></div></div>
+    <div id="cg11" class="clip cap" data-start="8.027" data-duration="1.54"><div class="cap-in" id="cg11-in"><span id="cg11w0" class="cw">AKAN</span> <span id="cg11w1" class="cw">MAKAN</span> <span id="cg11w2" class="cw">SARAPAN</span></div></div>
+    <div id="cg12" class="clip cap" data-start="9.567" data-duration="1.04"><div class="cap-in" id="cg12-in"><span id="cg12w0" class="cw">YANG</span> <span id="cg12w1" class="cw">CL</span> <span id="cg12w2" class="cw">SEDIAKAN</span></div></div>
+    <div id="cg13" class="clip cap" data-start="10.607" data-duration="0.98"><div class="cap-in" id="cg13-in"><span id="cg13w0" class="cw">LEPAS</span> <span id="cg13w1" class="cw">TU</span> <span id="cg13w2" class="cw">DAH</span></div></div>
+    <div id="cg14" class="clip cap" data-start="11.587" data-duration="1.14"><div class="cap-in" id="cg14-in"><span id="cg14w0" class="cw">HABIS</span> <span id="cg14w1" class="cw">BABY</span> <span id="cg14w2" class="cw">MANDI</span></div></div>
+    <div id="cg15" class="clip cap" data-start="12.727" data-duration="0.44"><div class="cap-in" id="cg15-in"><span id="cg15w0" class="cw">DAH</span> <span id="cg15w1" class="cw">SIAP</span></div></div>
+    <div id="cg16" class="clip cap" data-start="13.167" data-duration="0.9"><div class="cap-in" id="cg16-in"><span id="cg16w0" class="cw">WANGI-WANGI</span></div></div>
+    <div id="cg17" class="clip cap" data-start="14.067" data-duration="1.38"><div class="cap-in" id="cg17-in"><span id="cg17w0" class="cw">KITA</span> <span id="cg17w1" class="cw">BERSAUNA</span> <span id="cg17w2" class="cw">DULU</span></div></div>
+    <div id="cg18" class="clip cap" data-start="15.447" data-duration="0.88"><div class="cap-in" id="cg18-in"><span id="cg18w0" class="cw">LEPAS</span> <span id="cg18w1" class="cw">MAKAN</span></div></div>
+    <div id="cg19" class="clip cap" data-start="16.327" data-duration="1.12"><div class="cap-in" id="cg19-in"><span id="cg19w0" class="cw">LEPAS</span> <span id="cg19w1" class="cw">DARIPADA</span> <span id="cg19w2" class="cw">TU</span></div></div>
+    <div id="cg20" class="clip cap" data-start="17.447" data-duration="1.02"><div class="cap-in" id="cg20-in"><span id="cg20w0" class="cw">KITA</span> <span id="cg20w1" class="cw">BERURUT</span></div></div>
+    <div id="cg21" class="clip cap" data-start="18.467" data-duration="0.4"><div class="cap-in" id="cg21-in"><span id="cg21w0" class="cw">LEPAS</span> <span id="cg21w1" class="cw">TU</span> <span id="cg21w2" class="cw">KITA</span></div></div>
+    <div id="cg22" class="clip cap" data-start="18.867" data-duration="1.04"><div class="cap-in" id="cg22-in"><span id="cg22w0" class="cw">MANDI</span> <span id="cg22w1" class="cw">HERBA</span></div></div>
+    <div id="cg23" class="clip cap" data-start="19.907" data-duration="1.18"><div class="cap-in" id="cg23-in"><span id="cg23w0" class="cw">CL</span> <span id="cg23w1" class="cw">DAH</span> <span id="cg23w2" class="cw">SEDIAKAN</span></div></div>
+    <div id="cg24" class="clip cap" data-start="21.087" data-duration="0.62"><div class="cap-in" id="cg24-in"><span id="cg24w0" class="cw">HERBA</span> <span id="cg24w1" class="cw">UNTUK</span></div></div>
+    <div id="cg25" class="clip cap" data-start="21.707" data-duration="0.88"><div class="cap-in" id="cg25-in"><span id="cg25w0" class="cw">KITA</span> <span id="cg25w1" class="cw">MANDI</span></div></div>
+    <div id="cg26" class="clip cap" data-start="22.587" data-duration="1.64"><div class="cap-in" id="cg26-in"><span id="cg26w0" class="cw">BARULAH</span> <span id="cg26w1" class="cw">KITA</span> <span id="cg26w2" class="cw">BERTUNGKU</span></div></div>
+    <div id="cg27" class="clip cap" data-start="24.227" data-duration="0.76"><div class="cap-in" id="cg27-in"><span id="cg27w0" class="cw">CL</span> <span id="cg27w1" class="cw">AKAN</span></div></div>
+    <div id="cg28" class="clip cap" data-start="24.987" data-duration="0.92"><div class="cap-in" id="cg28-in"><span id="cg28w0" class="cw">JAGAKAN</span> <span id="cg28w1" class="cw">BABY</span></div></div>
+    <div id="cg29" class="clip cap" data-start="25.907" data-duration="1.16"><div class="cap-in" id="cg29-in"><span id="cg29w0" class="cw">KITA</span> <span id="cg29w1" class="cw">BEREHAT</span> <span id="cg29w2" class="cw">KEJAP</span></div></div>
+    <div id="cg30" class="clip cap" data-start="27.067" data-duration="0.46"><div class="cap-in" id="cg30-in"><span id="cg30w0" class="cw">LEPAS</span> <span id="cg30w1" class="cw">TU</span></div></div>
+    <div id="cg31" class="clip cap" data-start="27.527" data-duration="0.9"><div class="cap-in" id="cg31-in"><span id="cg31w0" class="cw">DALAM</span> <span id="cg31w1" class="cw">PUKUL</span> <span id="cg31w2" class="cw num">12</span></div></div>
+    <div id="cg32" class="clip cap" data-start="28.427" data-duration="0.76"><div class="cap-in" id="cg32-in"><span id="cg32w0" class="cw">MACAM</span> <span id="cg32w1" class="cw">TU</span></div></div>
+    <div id="cg33" class="clip cap" data-start="29.187" data-duration="0.9"><div class="cap-in" id="cg33-in"><span id="cg33w0" class="cw">CL</span> <span id="cg33w1" class="cw">DAH</span> <span id="cg33w2" class="cw">SIAP</span></div></div>
+    <div id="cg34" class="clip cap" data-start="30.087" data-duration="1"><div class="cap-in" id="cg34-in"><span id="cg34w0" class="cw">UNTUK</span> <span id="cg34w1" class="cw">MASAKAN</span></div></div>
+    <div id="cg35" class="clip cap" data-start="31.087" data-duration="0.56"><div class="cap-in" id="cg35-in"><span id="cg35w0" class="cw">TENGAH</span> <span id="cg35w1" class="cw">HARI</span></div></div>
+    <div id="cg36" class="clip cap" data-start="31.647" data-duration="0.86"><div class="cap-in" id="cg36-in"><span id="cg36w0" class="cw">SERIOUSLY</span></div></div>
+    <div id="cg37" class="clip cap" data-start="32.507" data-duration="0.84"><div class="cap-in" id="cg37-in"><span id="cg37w0" class="cw">SIAPA</span> <span id="cg37w1" class="cw">CAKAP</span></div></div>
+    <div id="cg38" class="clip cap" data-start="33.347" data-duration="0.62"><div class="cap-in" id="cg38-in"><span id="cg38w0" class="cw">LAUK</span> <span id="cg38w1" class="cw">PANTANG</span></div></div>
+    <div id="cg39" class="clip cap" data-start="33.967" data-duration="0.48"><div class="cap-in" id="cg39-in"><span id="cg39w0" class="cw">TAK</span> <span id="cg39w1" class="cw">SEDAP?</span></div></div>
+    <div id="cg40" class="clip cap" data-start="34.447" data-duration="1.06"><div class="cap-in" id="cg40-in"><span id="cg40w0" class="cw">BAGI</span> <span id="cg40w1" class="cw">TIRA</span> <span id="cg40w2" class="cw">SEDAP</span></div></div>
+    <div id="cg41" class="clip cap" data-start="35.507" data-duration="0.84"><div class="cap-in" id="cg41-in"><span id="cg41w0" class="cw">CL</span> <span id="cg41w1" class="cw">NI</span> <span id="cg41w2" class="cw">MASAK</span></div></div>
+    <div id="cg42" class="clip cap" data-start="36.347" data-duration="0.7"><div class="cap-in" id="cg42-in"><span id="cg42w0" class="cw">REHAT</span> <span id="cg42w1" class="cw">KITA</span></div></div>
+    <div id="cg43" class="clip cap" data-start="37.047" data-duration="0.56"><div class="cap-in" id="cg43-in"><span id="cg43w0" class="cw">LAMA</span> <span id="cg43w1" class="cw">LAH</span></div></div>
+    <div id="cg44" class="clip cap" data-start="37.607" data-duration="1.4"><div class="cap-in" id="cg44-in"><span id="cg44w0" class="cw">DALAM</span> <span id="cg44w1" class="cw">PUKUL</span> <span id="cg44w2" class="cw num">4</span></div></div>
+    <div id="cg45" class="clip cap" data-start="39.007" data-duration="0.88"><div class="cap-in" id="cg45-in"><span id="cg45w0" class="cw">MACAM</span> <span id="cg45w1" class="cw">TU</span></div></div>
+    <div id="cg46" class="clip cap" data-start="39.887" data-duration="0.88"><div class="cap-in" id="cg46-in"><span id="cg46w0" class="cw">CL</span> <span id="cg46w1" class="cw">AKAN</span></div></div>
+    <div id="cg47" class="clip cap" data-start="40.767" data-duration="0.96"><div class="cap-in" id="cg47-in"><span id="cg47w0" class="cw">MANDIKAN</span> <span id="cg47w1" class="cw">BABY</span></div></div>
+    <div id="cg48" class="clip cap" data-start="41.727" data-duration="1.24"><div class="cap-in" id="cg48-in"><span id="cg48w0" class="cw">DAN</span> <span id="cg48w1" class="cw">JUGA</span> <span id="cg48w2" class="cw">TIRA</span></div></div>
+    <div id="cg49" class="clip cap" data-start="42.967" data-duration="0.32"><div class="cap-in" id="cg49-in"><span id="cg49w0" class="cw">PUN</span> <span id="cg49w1" class="cw">AKAN</span></div></div>
+    <div id="cg50" class="clip cap" data-start="43.287" data-duration="0.72"><div class="cap-in" id="cg50-in"><span id="cg50w0" class="cw">MANDI</span> <span id="cg50w1" class="cw">HERBA</span></div></div>
+    <div id="cg51" class="clip cap" data-start="44.007" data-duration="1.3"><div class="cap-in" id="cg51-in"><span id="cg51w0" class="cw">KADANG-KADANG</span> <span id="cg51w1" class="cw">ADA</span> <span id="cg51w2" class="cw">JUGA</span></div></div>
+    <div id="cg52" class="clip cap" data-start="45.307" data-duration="0.68"><div class="cap-in" id="cg52-in"><span id="cg52w0" class="cw">BUAT</span> <span id="cg52w1" class="cw">SCRUB</span></div></div>
+    <div id="cg53" class="clip cap" data-start="45.987" data-duration="1.2"><div class="cap-in" id="cg53-in"><span id="cg53w0" class="cw">PAKAIKAN</span> <span id="cg53w1" class="cw">BENGKUNG</span></div></div>
+    <div id="cg54" class="clip cap" data-start="47.187" data-duration="1.26"><div class="cap-in" id="cg54-in"><span id="cg54w0" class="cw">DALAM</span> <span id="cg54w1" class="cw">MALAM</span></div></div>
+    <div id="cg55" class="clip cap" data-start="48.447" data-duration="0.38"><div class="cap-in" id="cg55-in"><span id="cg55w0" class="cw">MACAM</span> <span id="cg55w1" class="cw">TU</span></div></div>
+    <div id="cg56" class="clip cap" data-start="48.827" data-duration="0.88"><div class="cap-in" id="cg56-in"><span id="cg56w0" class="cw">TIRA</span> <span id="cg56w1" class="cw">AKAN</span> <span id="cg56w2" class="cw">MAKAN</span></div></div>
+    <div id="cg57" class="clip cap" data-start="49.707" data-duration="1.02"><div class="cap-in" id="cg57-in"><span id="cg57w0" class="cw">UNTUK</span> <span id="cg57w1" class="cw">MALAM</span> <span id="cg57w2" class="cw">PULA</span></div></div>
+    <div id="cg58" class="clip cap" data-start="50.727" data-duration="0.86"><div class="cap-in" id="cg58-in"><span id="cg58w0" class="cw">HARI-HARI</span> <span id="cg58w1" class="cw">TIRA</span></div></div>
+    <div id="cg59" class="clip cap" data-start="51.587" data-duration="1.44"><div class="cap-in" id="cg59-in"><span id="cg59w0" class="cw">MEMANG</span> <span id="cg59w1" class="cw">DIPENUHI</span></div></div>
+    <div id="cg60" class="clip cap" data-start="53.027" data-duration="0.84"><div class="cap-in" id="cg60-in"><span id="cg60w0" class="cw">DENGAN</span> <span id="cg60w1" class="cw">JADUAL</span></div></div>
+    <div id="cg61" class="clip cap" data-start="53.867" data-duration="1.42"><div class="cap-in" id="cg61-in"><span id="cg61w0" class="cw">TAPI</span> <span id="cg61w1" class="cw">ALHAMDULILLAH</span></div></div>
+    <div id="cg62" class="clip cap" data-start="55.287" data-duration="0.9"><div class="cap-in" id="cg62-in"><span id="cg62w0" class="cw">TIRA</span> <span id="cg62w1" class="cw">BANYAK</span> <span id="cg62w2" class="cw">REST</span></div></div>
+    <div id="cg63" class="clip cap" data-start="56.187" data-duration="0.74"><div class="cap-in" id="cg63-in"><span id="cg63w0" class="cw">LAH</span> <span id="cg63w1" class="cw">SEBENARNYA</span></div></div>
+    <div id="cg64" class="clip cap" data-start="56.927" data-duration="1.1"><div class="cap-in" id="cg64-in"><span id="cg64w0" class="cw">PALING</span> <span id="cg64w1" class="cw">BEST</span></div></div>
+    <div id="cg65" class="clip cap" data-start="58.027" data-duration="0.54"><div class="cap-in" id="cg65-in"><span id="cg65w0" class="cw">CL</span> <span id="cg65w1" class="cw">NI</span></div></div>
+    <div id="cg66" class="clip cap" data-start="58.567" data-duration="0.76"><div class="cap-in" id="cg66-in"><span id="cg66w0" class="cw">TAK</span> <span id="cg66w1" class="cw">BERKIRA</span></div></div>
+    <div id="cg67" class="clip cap" data-start="59.327" data-duration="0.72"><div class="cap-in" id="cg67-in"><span id="cg67w0" class="cw">APA</span> <span id="cg67w1" class="cw">KERJA</span> <span id="cg67w2" class="cw">DIA</span></div></div>
+    <div id="cg68" class="clip cap" data-start="60.047" data-duration="0.4"><div class="cap-in" id="cg68-in"><span id="cg68w0" class="cw">DIA</span> <span id="cg68w1" class="cw">SELALU</span></div></div>
+    <div id="cg69" class="clip cap" data-start="60.447" data-duration="0.62"><div class="cap-in" id="cg69-in"><span id="cg69w0" class="cw">JAGAKAN</span> <span id="cg69w1" class="cw">BABY</span></div></div>
+    <div id="cg70" class="clip cap" data-start="61.067" data-duration="0.6"><div class="cap-in" id="cg70-in"><span id="cg70w0" class="cw">TIME</span> <span id="cg70w1" class="cw">TIRA</span></div></div>
+    <div id="cg71" class="clip cap" data-start="61.667" data-duration="0.62"><div class="cap-in" id="cg71-in"><span id="cg71w0" class="cw">TAK</span> <span id="cg71w1" class="cw">SIHAT</span></div></div>
+    <div id="cg72" class="clip cap" data-start="62.287" data-duration="1.14"><div class="cap-in" id="cg72-in"><span id="cg72w0" class="cw">KORANG</span> <span id="cg72w1" class="cw">TOLONGLAH</span></div></div>
+    <div id="cg73" class="clip cap" data-start="63.427" data-duration="1.28"><div class="cap-in" id="cg73-in"><span id="cg73w0" class="cw">BOOK</span> <span id="cg73w1" class="cw">ASYURA</span> <span id="cg73w2" class="cw">CONFINEMENT</span></div></div>
+    <div id="cg74" class="clip cap" data-start="64.707" data-duration="0.97"><div class="cap-in" id="cg74-in"><span id="cg74w0" class="cw">TIRA</span> <span id="cg74w1" class="cw">MEMANG</span> <span id="cg74w2" class="cw">RECOMMEND</span></div></div>
+  </div>
+  <script>
+    // fit each 3-word group to the title-safe width
+    document.querySelectorAll(".cap-in").forEach((el) => {
+      const fit = window.__hyperframes && window.__hyperframes.fitTextFontSize
+        ? window.__hyperframes.fitTextFontSize(el.textContent, { fontFamily: "Montserrat", fontWeight: 900, maxWidth: 640, baseFontSize: 80, minFontSize: 46, step: 2 })
+        : null;
+      if (fit && fit.fontSize) el.style.fontSize = fit.fontSize + "px";
+    });
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cg1-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 0.12);
+    tl.fromTo("#cg2-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 0.66);
+    tl.fromTo("#cg3-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 1.34);
+    tl.fromTo("#cg4-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 1.88);
+    tl.fromTo("#cg5-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 2.78);
+    tl.fromTo("#cg6-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 3.507);
+    tl.fromTo("#cg7-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 4.587);
+    tl.fromTo("#cg8-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 5.547);
+    tl.fromTo("#cg9-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 6.287);
+    tl.fromTo("#cg10-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 7.167);
+    tl.fromTo("#cg11-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 8.027);
+    tl.fromTo("#cg12-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 9.567);
+    tl.fromTo("#cg13-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 10.607);
+    tl.fromTo("#cg14-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 11.587);
+    tl.fromTo("#cg15-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 12.727);
+    tl.fromTo("#cg16-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 13.167);
+    tl.fromTo("#cg17-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 14.067);
+    tl.fromTo("#cg18-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 15.447);
+    tl.fromTo("#cg19-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 16.327);
+    tl.fromTo("#cg20-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 17.447);
+    tl.fromTo("#cg21-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 18.467);
+    tl.fromTo("#cg22-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 18.867);
+    tl.fromTo("#cg23-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 19.907);
+    tl.fromTo("#cg24-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 21.087);
+    tl.fromTo("#cg25-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 21.707);
+    tl.fromTo("#cg26-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 22.587);
+    tl.fromTo("#cg27-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 24.227);
+    tl.fromTo("#cg28-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 24.987);
+    tl.fromTo("#cg29-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 25.907);
+    tl.fromTo("#cg30-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 27.067);
+    tl.fromTo("#cg31-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 27.527);
+    tl.fromTo("#cg32-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 28.427);
+    tl.fromTo("#cg33-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 29.187);
+    tl.fromTo("#cg34-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 30.087);
+    tl.fromTo("#cg35-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 31.087);
+    tl.fromTo("#cg36-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 31.647);
+    tl.fromTo("#cg37-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 32.507);
+    tl.fromTo("#cg38-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 33.347);
+    tl.fromTo("#cg39-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 33.967);
+    tl.fromTo("#cg40-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 34.447);
+    tl.fromTo("#cg41-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 35.507);
+    tl.fromTo("#cg42-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 36.347);
+    tl.fromTo("#cg43-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 37.047);
+    tl.fromTo("#cg44-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 37.607);
+    tl.fromTo("#cg45-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 39.007);
+    tl.fromTo("#cg46-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 39.887);
+    tl.fromTo("#cg47-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 40.767);
+    tl.fromTo("#cg48-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 41.727);
+    tl.fromTo("#cg49-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 42.967);
+    tl.fromTo("#cg50-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 43.287);
+    tl.fromTo("#cg51-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 44.007);
+    tl.fromTo("#cg52-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 45.307);
+    tl.fromTo("#cg53-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 45.987);
+    tl.fromTo("#cg54-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 47.187);
+    tl.fromTo("#cg55-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 48.447);
+    tl.fromTo("#cg56-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 48.827);
+    tl.fromTo("#cg57-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 49.707);
+    tl.fromTo("#cg58-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 50.727);
+    tl.fromTo("#cg59-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 51.587);
+    tl.fromTo("#cg60-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 53.027);
+    tl.fromTo("#cg61-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 53.867);
+    tl.fromTo("#cg62-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 55.287);
+    tl.fromTo("#cg63-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 56.187);
+    tl.fromTo("#cg64-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 56.927);
+    tl.fromTo("#cg65-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 58.027);
+    tl.fromTo("#cg66-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 58.567);
+    tl.fromTo("#cg67-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 59.327);
+    tl.fromTo("#cg68-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 60.047);
+    tl.fromTo("#cg69-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 60.447);
+    tl.fromTo("#cg70-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 61.067);
+    tl.fromTo("#cg71-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 61.667);
+    tl.fromTo("#cg72-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 62.287);
+    tl.fromTo("#cg73-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 63.427);
+    tl.fromTo("#cg74-in", {scale: 0.82, y: 18, opacity: 0}, {scale: 1, y: 0, opacity: 1, duration: 0.16, ease: "back.out(2)"}, 64.707);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

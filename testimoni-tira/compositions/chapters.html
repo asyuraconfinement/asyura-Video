@@ -1,0 +1,62 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Montserrat", sans-serif; }
+    .chip { position: absolute; left: 120px; top: 330px; }
+    .chip-in { display: flex; align-items: stretch; gap: 18px; padding: 20px 30px 22px 22px;
+      background: rgba(7, 90, 63, 0.88); border-radius: 22px; box-shadow: 0 14px 40px rgba(0,0,0,0.35); }
+    .chip-bar { width: 8px; border-radius: 4px; background: #C6A667; }
+    .chip-kicker { font-size: 28px; font-weight: 700; letter-spacing: 0.24em; color: #C6A667; }
+    .chip-label { font-size: 64px; font-weight: 900; color: #fff; line-height: 1.05; margin-top: 6px; }
+    .num { color: #FFD60A; }
+  </style>
+  <div id="root" data-composition-id="chapters" data-width="1080" data-height="1920">
+    <div id="ch1" class="clip chip" data-start="0.55" data-duration="3.35">
+      <div id="ch1-in" class="chip-in">
+        <div class="chip-bar"></div>
+        <div class="chip-text">
+          <div class="chip-kicker">RUTIN SEHARI BERPANTANG</div>
+          <div class="chip-label">PAGI</div>
+        </div>
+      </div>
+    </div>
+    <div id="ch2" class="clip chip" data-start="24.2" data-duration="3.2">
+      <div id="ch2-in" class="chip-in">
+        <div class="chip-bar"></div>
+        <div class="chip-text">
+          <div class="chip-kicker">RUTIN SEHARI BERPANTANG</div>
+          <div class="chip-label"><span class="num">12</span> TENGAH HARI</div>
+        </div>
+      </div>
+    </div>
+    <div id="ch3" class="clip chip" data-start="34.63" data-duration="3.27">
+      <div id="ch3-in" class="chip-in">
+        <div class="chip-bar"></div>
+        <div class="chip-text">
+          <div class="chip-kicker">RUTIN SEHARI BERPANTANG</div>
+          <div class="chip-label"><span class="num">4</span> PETANG</div>
+        </div>
+      </div>
+    </div>
+    <div id="ch4" class="clip chip" data-start="44.3" data-duration="3.1">
+      <div id="ch4-in" class="chip-in">
+        <div class="chip-bar"></div>
+        <div class="chip-text">
+          <div class="chip-kicker">RUTIN SEHARI BERPANTANG</div>
+          <div class="chip-label">MALAM</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ch1-in", {opacity: 0, xPercent: -18, filter: "blur(6px)"}, {opacity: 1, xPercent: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.55);
+    tl.to("#ch1-in", {opacity: 0, xPercent: -10, duration: 0.22, ease: "power3.in"}, 3.66);
+    tl.fromTo("#ch2-in", {opacity: 0, xPercent: -18, filter: "blur(6px)"}, {opacity: 1, xPercent: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 24.2);
+    tl.to("#ch2-in", {opacity: 0, xPercent: -10, duration: 0.22, ease: "power3.in"}, 27.16);
+    tl.fromTo("#ch3-in", {opacity: 0, xPercent: -18, filter: "blur(6px)"}, {opacity: 1, xPercent: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 34.63);
+    tl.to("#ch3-in", {opacity: 0, xPercent: -10, duration: 0.22, ease: "power3.in"}, 37.66);
+    tl.fromTo("#ch4-in", {opacity: 0, xPercent: -18, filter: "blur(6px)"}, {opacity: 1, xPercent: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 44.3);
+    tl.to("#ch4-in", {opacity: 0, xPercent: -10, duration: 0.22, ease: "power3.in"}, 47.16);
+    window.__timelines["chapters"] = tl;
+  </script>
+</template>

@@ -1,0 +1,8 @@
+# Large intermediate media (regenerate with tools/, see README)
+testimoni-tira/assets/aroll.mp4
+testimoni-tira/assets/bts.mp4
+testimoni-tira/.hyperframes/
+testimoni-tira/.media/
+node_modules/
+output/render_*.mp4
+output/work-*/
