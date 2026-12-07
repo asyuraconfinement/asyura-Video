@@ -1,0 +1,246 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "DM Serif Display";
+      src: url("assets/fonts/DMSerifDisplay-Regular.ttf") format("truetype");
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1c2a21;
+    }
+    .s4-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    #s4-bg {
+      object-fit: cover;
+      opacity: 0.5;
+    }
+    #s4-tint {
+      background:
+        radial-gradient(ellipse at 50% 35%, rgba(46, 70, 54, 0.35) 0%, rgba(22, 34, 26, 0.92) 80%),
+        linear-gradient(180deg, rgba(22, 34, 26, 0.55) 0%, rgba(22, 34, 26, 0.2) 40%, rgba(22, 34, 26, 0.9) 100%);
+    }
+    #s4-head {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      top: 290px;
+      text-align: center;
+      z-index: 5;
+    }
+    #s4-kicker {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: 30px;
+      letter-spacing: 0.34em;
+      color: #f3d48b;
+      margin-left: 0.34em;
+    }
+    #s4-sub {
+      margin-top: 6px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 500;
+      font-size: 30px;
+      color: rgba(246, 240, 230, 0.8);
+    }
+    /* the screenshot, panned like a camera */
+    #s4-view {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+      -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0) 690px, #000 770px, #000 1170px, rgba(0, 0, 0, 0) 1270px);
+      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0) 690px, #000 770px, #000 1170px, rgba(0, 0, 0, 0) 1270px);
+    }
+    #s4-card {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1183px;
+      height: 2560px;
+      transform-origin: 0px 0px;
+      border-radius: 48px;
+      overflow: hidden;
+      box-shadow: 0 40px 120px rgba(0, 0, 0, 0.55);
+    }
+    #s4-shot {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1183px;
+      height: 2560px;
+    }
+    .s4-hl {
+      position: absolute;
+      height: 50px;
+      border-radius: 8px;
+      background: rgba(244, 196, 84, 0.5);
+      mix-blend-mode: multiply;
+      transform-origin: 0% 50%;
+    }
+    /* transcription panel */
+    #s4-panel {
+      position: absolute;
+      left: 120px;
+      width: 768px;
+      top: 392px;
+      height: 300px;
+      border-radius: 34px;
+      background: rgba(250, 246, 238, 0.97);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+      z-index: 6;
+    }
+    #s4-mark {
+      position: absolute;
+      left: 22px;
+      top: -52px;
+      overflow: visible;
+    }
+    .s4-q {
+      position: absolute;
+      left: 44px;
+      right: 44px;
+      top: 0;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      font-family: "DM Serif Display", serif;
+      font-size: 40px;
+      line-height: 1.2;
+      color: #22362a;
+      opacity: 0;
+    }
+    .s4-q em {
+      font-style: normal;
+      background: linear-gradient(180deg, rgba(242, 207, 125, 0) 58%, rgba(242, 207, 125, 0.9) 58%);
+    }
+    .s4-q .w {
+      display: inline-block;
+      margin-right: 0.24em;
+    }
+    #s4-step {
+      position: absolute;
+      left: 700px;
+      width: 162px;
+      text-align: right;
+      top: 706px;
+      z-index: 6;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 700;
+      font-size: 28px;
+      letter-spacing: 0.2em;
+      color: rgba(243, 212, 139, 0.85);
+    }
+  </style>
+
+  <div data-hf-id="hf-vl4f" id="root" data-composition-id="s4-testimoni" data-width="1080" data-height="1920">
+    <video data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.6,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.06,&quot;highlights&quot;:-0.12,&quot;shadows&quot;:0.08,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:-0.03,&quot;tint&quot;:0.02,&quot;vibrance&quot;:0.03,&quot;saturation&quot;:0.04},&quot;details&quot;:{&quot;vignette&quot;:0,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0.55,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-rjrn" id="s4-bg" class="clip s4-full" src="assets/video/bts2.mp4" data-start="0" data-duration="16" data-media-start="0" data-playback-rate="0.85" data-track-index="0" muted playsinline></video>
+    <div data-hf-id="hf-kcfg" id="s4-tint" class="s4-full"></div>
+
+    <div data-hf-id="hf-fgxb" id="s4-head">
+      <div data-hf-id="hf-5qgt" id="s4-kicker">REAL FEEDBACK</div>
+      <div data-hf-id="hf-oe5f" id="s4-sub">Puan Edlin Nur · selepas 21 hari berpantang</div>
+    </div>
+
+    <div data-hf-id="hf-oeyy" id="s4-view" data-layout-allow-overflow="" data-layout-ignore="">
+      <div data-hf-id="hf-dm8r" id="s4-card">
+        <img data-hf-id="hf-3ebu" id="s4-shot" src="assets/img/testimoni.jpg" alt="Testimoni WhatsApp Puan Edlin Nur">
+        <!-- marker highlights, in screenshot pixels (measured from the text rows) -->
+        <div data-hf-id="hf-pyym" class="s4-hl s4-h1" style="left: 693px; top: 622px; width: 216px"></div>
+        <div data-hf-id="hf-nrr3" class="s4-hl s4-h1" style="left: 74px; top: 679px; width: 324px"></div>
+
+        <div data-hf-id="hf-4cxg" class="s4-hl s4-h2" style="left: 378px; top: 804px; width: 372px"></div>
+        <div data-hf-id="hf-j6nx" class="s4-hl s4-h2" style="left: 390px; top: 865px; width: 398px"></div>
+        <div data-hf-id="hf-t3pk" class="s4-hl s4-h2" style="left: 74px; top: 926px; width: 633px"></div>
+
+        <div data-hf-id="hf-zbun" class="s4-hl s4-h3" style="left: 274px; top: 1473px; width: 462px"></div>
+        <div data-hf-id="hf-qxpg" class="s4-hl s4-h3" style="left: 75px; top: 1534px; width: 703px"></div>
+        <div data-hf-id="hf-2x78" class="s4-hl s4-h3" style="left: 74px; top: 1595px; width: 413px"></div>
+
+        <div data-hf-id="hf-zcnd" class="s4-hl s4-h4" style="left: 494px; top: 1595px; width: 402px"></div>
+        <div data-hf-id="hf-94o2" class="s4-hl s4-h4" style="left: 74px; top: 1656px; width: 522px"></div>
+        <div data-hf-id="hf-n5cn" class="s4-hl s4-h4" style="left: 75px; top: 1716px; width: 446px"></div>
+      </div>
+    </div>
+
+    <div data-hf-id="hf-pdph" id="s4-panel">
+      <svg data-hf-id="hf-gxdi" id="s4-mark" width="120" height="110" viewBox="0 0 120 110" data-layout-ignore><text x="0" y="110" font-family="DM Serif Display" font-size="140" fill="#c9a15c">&#8220;</text></svg>
+      <div data-hf-id="hf-77zj" id="s4-q1" class="s4-q"><div data-hf-id="hf-yeow">
+        <span data-hf-id="hf-9e5k" class="w">Terima</span><span data-hf-id="hf-jlsw" class="w">kasih</span><span data-hf-id="hf-muaj" class="w">banyak-banyak</span><span data-hf-id="hf-occo" class="w">kepada</span><span data-hf-id="hf-bgcq" class="w">seluruh</span><span data-hf-id="hf-g5hd" class="w">team</span><span data-hf-id="hf-na4t" class="w">Asyura,</span><span data-hf-id="hf-yssl" class="w">especially</span><span data-hf-id="hf-fr20" class="w"><em data-hf-id="hf-2lhm">CL&#160;Fatin&#160;Azura!</em></span>
+      </div></div>
+      <div data-hf-id="hf-0eh0" id="s4-q2" class="s4-q"><div data-hf-id="hf-y7yw">
+        <span data-hf-id="hf-i4hh" class="w">Sepanjang</span><span data-hf-id="hf-xths" class="w"><em data-hf-id="hf-14zs">21&#160;hari</em></span><span data-hf-id="hf-tmrs" class="w">berpantang,</span><span data-hf-id="hf-8j4u" class="w">saya</span><span data-hf-id="hf-wmkp" class="w"><em data-hf-id="hf-zygt">sangat&#160;hargai</em></span><span data-hf-id="hf-zi9r" class="w">segala</span><span data-hf-id="hf-3t4x" class="w">bantuan</span><span data-hf-id="hf-zqmr" class="w">dan</span><span data-hf-id="hf-x0vq" class="w"><em data-hf-id="hf-9unj">sokongan</em></span><span data-hf-id="hf-otod" class="w">yang</span><span data-hf-id="hf-7dg7" class="w">diberikan.</span>
+      </div></div>
+      <div data-hf-id="hf-x45p" id="s4-q3" class="s4-q"><div data-hf-id="hf-x11t">
+        <span data-hf-id="hf-jajx" class="w">Walaupun</span><span data-hf-id="hf-cxz3" class="w">dalam</span><span data-hf-id="hf-50rr" class="w">keadaan</span><span data-hf-id="hf-33to" class="w">tak</span><span data-hf-id="hf-noez" class="w">dijangka,</span><span data-hf-id="hf-6hef" class="w">CL</span><span data-hf-id="hf-k8fo" class="w">Fatin</span><span data-hf-id="hf-vtyn" class="w"><em data-hf-id="hf-ls5k">tetap&#160;banyak&#160;membantu</em></span><span data-hf-id="hf-yncq" class="w">&amp;</span><span data-hf-id="hf-vho3" class="w">pastikan</span><span data-hf-id="hf-w89o" class="w"><em data-hf-id="hf-nxbr">baby&#160;dijaga&#160;dengan&#160;baik.</em></span>
+      </div></div>
+      <div data-hf-id="hf-fvve" id="s4-q4" class="s4-q"><div data-hf-id="hf-xfcu">
+        <span data-hf-id="hf-lnzy" class="w">Saya</span><span data-hf-id="hf-eh1u" class="w">sangat</span><span data-hf-id="hf-2lwa" class="w">hargai</span><span data-hf-id="hf-pfsv" class="w">segala</span><span data-hf-id="hf-v1cl" class="w"><em data-hf-id="hf-i6cr">usaha,</em></span><span data-hf-id="hf-vfnm" class="w"><em data-hf-id="hf-xbgb">kesabaran</em></span><span data-hf-id="hf-hdyr" class="w">dan</span><span data-hf-id="hf-u8qj" class="w"><em data-hf-id="hf-4fu1">keprihatinan</em></span><span data-hf-id="hf-39g7" class="w">CL</span><span data-hf-id="hf-58q6" class="w">Fatin.</span>
+      </div></div>
+    </div>
+    <div data-hf-id="hf-pnms" id="s4-step"><span data-hf-id="hf-k8xp" id="s4-n">1</span>&#160;/&#160;4</div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const W = 1183;
+      // where the card sits so image row `yc` lands at screen y 985, at scale s
+      function cam(yc, s) {
+        return { x: 540 - (W * s) / 2, y: 985 - yc * s, scale: s };
+      }
+      const Q = [
+        { at: 1.0, yc: 660, s: 0.84 },
+        { at: 4.3, yc: 890, s: 0.86 },
+        { at: 8.1, yc: 1555, s: 0.86 },
+        { at: 12.3, yc: 1675, s: 0.88 },
+      ];
+
+      // header + panel arrive
+      tl.fromTo("#s4-bg", { opacity: 0 }, { opacity: 0.5, duration: 0.4 }, 0);
+      tl.fromTo("#s4-head", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.45, ease: "expo.out" }, 0.1);
+      tl.fromTo("#s4-step", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.9);
+      tl.fromTo("#s4-panel", { opacity: 0, y: 140, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "expo.out" }, 0.45);
+
+      // card flies in from below, tilted, and settles on paragraph 1
+      const c0 = cam(Q[0].yc, Q[0].s);
+      tl.fromTo("#s4-card", { x: c0.x + 40, y: 1500, scale: 0.7, rotation: 7 },
+        { x: c0.x, y: c0.y, scale: c0.scale, rotation: 0, duration: 0.95, ease: "expo.out" }, 0.05);
+
+      // pan between paragraphs
+      for (let i = 1; i < Q.length; i++) {
+        const c = cam(Q[i].yc, Q[i].s);
+        tl.to("#s4-card", { x: c.x, y: c.y, scale: c.scale, duration: 0.7, ease: "power3.inOut" }, Q[i].at - 0.25);
+      }
+
+      // highlights + transcription for each quote
+      for (let i = 0; i < Q.length; i++) {
+        const n = i + 1;
+        const t = Q[i].at;
+        const next = i + 1 < Q.length ? Q[i + 1].at : 16;
+        tl.fromTo(".s4-h" + n, { scaleX: 0 }, { scaleX: 1, duration: 0.42, ease: "power2.out", stagger: 0.22 }, t + 0.35);
+        tl.fromTo("#s4-q" + n, { opacity: 0 }, { opacity: 1, duration: 0.01 }, t);
+        tl.fromTo("#s4-q" + n + " .w", { opacity: 0, y: 14, filter: "blur(5px)" },
+          { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.2, ease: "power2.out", stagger: 0.055 }, t);
+        if (i + 1 < Q.length) {
+          tl.to("#s4-q" + n, { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in" }, next - 0.22);
+          tl.set("#s4-n", { textContent: String(n + 1) }, next);
+        }
+      }
+      tl.set("#s4-n", { textContent: "1" }, 0);
+
+      // leave: everything lifts away
+      tl.to(["#s4-panel", "#s4-head", "#s4-step"], { opacity: 0, y: -60, filter: "blur(8px)", duration: 0.25, ease: "power2.in" }, 15.7);
+      tl.to("#s4-card", { y: "-=500", opacity: 0, duration: 0.3, ease: "power3.in" }, 15.65);
+
+      window.__timelines["s4-testimoni"] = tl;
+    })();
+  </script>
+</template>
