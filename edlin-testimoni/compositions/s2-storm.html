@@ -24,6 +24,14 @@
         linear-gradient(180deg, rgba(20, 32, 24, 0.45) 0%, rgba(20, 32, 24, 0) 26%),
         linear-gradient(0deg, rgba(20, 32, 24, 0.6) 0%, rgba(20, 32, 24, 0) 45%);
     }
+    #s2-dim {
+      background: radial-gradient(ellipse at 50% 38%, rgba(20, 32, 24, 0.05) 30%, rgba(20, 32, 24, 0.5) 100%);
+      opacity: 0;
+    }
+    #s2-ff {
+      background: #fff8ec;
+      opacity: 0;
+    }
     /* storm light */
     .s2-glare {
       position: absolute;
@@ -108,58 +116,21 @@
       box-shadow: 0 0 14px 4px rgba(255, 220, 150, 0.8);
       opacity: 0;
     }
-    /* captions */
-    #s2-caps {
-      position: absolute;
-      left: 120px;
-      width: 660px;
-      top: 1090px;
-      height: 150px;
-    }
-    .s2-cap {
-      position: absolute;
-      left: 0;
-      top: 0;
-      width: 660px;
-      text-align: center;
-      font-family: "Montserrat", sans-serif;
-      font-weight: 800;
-      font-size: 50px;
-      line-height: 1.15;
-      color: #ffffff;
-      text-shadow:
-        0 3px 0 rgba(15, 25, 18, 0.6),
-        0 6px 24px rgba(10, 18, 12, 0.7);
-      opacity: 0;
-    }
-    .s2-cap span.bx {
-      display: inline;
-      padding: 6px 18px;
-      border-radius: 14px;
-      background: rgba(28, 44, 34, 0.82);
-      -webkit-box-decoration-break: clone;
-      box-decoration-break: clone;
-    }
-    .s2-cap em {
-      font-style: normal;
-      color: #f3d48b;
-    }
-    .s2-cap.big {
-      font-size: 84px;
-      top: -14px;
-    }
   </style>
 
   <div data-hf-id="hf-k4bm" id="root" data-composition-id="s2-storm" data-width="1080" data-height="1920">
-    <!-- clip A: "Nama saya Puan Edlin, saya dah berpantang 21 hari" -->
+    <!-- clip A: plays 0.7 s, then freezes while wave 1 storms in (muted) -->
     <div data-hf-id="hf-tcul" id="s2-cam-a" class="s2-full s2-cam">
-      <video data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0.05,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-hbso" id="s2-va" class="clip s2-full s2-vid" src="assets/video/edlin.mp4" data-start="0" data-duration="5.4" data-media-start="7.15" data-track-index="0" data-has-audio="true" data-volume="1" data-fade-in="0.08" data-fade-out="0.06" playsinline></video>
+      <video data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0.05,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-hbso" id="s2-va" class="clip s2-full s2-vid" src="assets/video/edlin.mp4" data-start="0" data-duration="0.72" data-media-start="6.1" data-track-index="0" muted playsinline></video>
+      <img data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0.05,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" id="s2-fa" class="clip s2-full s2-vid" src="assets/img/s2_freeze_a.jpg" alt="" data-start="0.7" data-duration="3.75" data-track-index="0" />
     </div>
-    <!-- clip B: "So tengok dekat Instagram, and then tengok review semua on the page" -->
+    <!-- clip B: plays 0.7 s, then freezes while wave 2 storms in (muted) -->
     <div data-hf-id="hf-xaym" id="s2-cam-b" class="s2-full s2-cam">
-      <video data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0.05,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-si5w" id="s2-vb" class="clip s2-full s2-vid" src="assets/video/edlin.mp4" data-start="5.4" data-duration="5.85" data-media-start="28.15" data-track-index="0" data-has-audio="true" data-volume="1" data-fade-in="0.06" data-fade-out="0.2" playsinline></video>
+      <video data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0.05,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-si5w" id="s2-vb" class="clip s2-full s2-vid" src="assets/video/edlin.mp4" data-start="4.45" data-duration="0.72" data-media-start="28.3" data-track-index="0" muted playsinline></video>
+      <img data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0.05,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" id="s2-fb" class="clip s2-full s2-vid" src="assets/img/s2_freeze_b.jpg" alt="" data-start="5.15" data-duration="4.55" data-track-index="0" />
     </div>
     <div data-hf-id="hf-ufrf" id="s2-grad" class="s2-full"></div>
+    <div id="s2-dim" class="s2-full"></div>
 
     <!-- storm light -->
     <div data-hf-id="hf-f8rk" id="s2-light" class="s2-full" data-layout-ignore="">
@@ -185,18 +156,11 @@
     <div data-hf-id="hf-06iw" id="s2-w8" class="s2-word" style="left: 470px; top: 870px"><span data-hf-id="hf-utdx" class="card"><span data-hf-id="hf-415r" class="mk"></span><span data-hf-id="hf-8xdd" class="tx">CL Fatin ♥</span></span></div>
     <div data-hf-id="hf-ova7" id="s2-w9" class="s2-word" style="left: 200px; top: 985px"><span data-hf-id="hf-uf2w" class="card"><span data-hf-id="hf-21mm" class="mk"></span><span data-hf-id="hf-9f1s" class="tx">Terima kasih Asyura</span></span></div>
 
+    <div id="s2-ff" class="s2-full"></div>
+
     <!-- sparks burst from each word -->
     <div data-hf-id="hf-6296" id="s2-sparks" class="s2-full" data-layout-ignore=""></div>
 
-    <!-- captions of her speech -->
-    <div data-hf-id="hf-g3m0" id="s2-caps">
-      <div data-hf-id="hf-zshy" id="s2-c1" class="s2-cap"><span data-hf-id="hf-xoae" class="bx">Nama saya <em data-hf-id="hf-xb0v">Puan Edlin</em></span></div>
-      <div data-hf-id="hf-vudx" id="s2-c2" class="s2-cap"><span data-hf-id="hf-9jes" class="bx">saya dah <em data-hf-id="hf-z5x7">berpantang</em></span></div>
-      <div data-hf-id="hf-do4a" id="s2-c3" class="s2-cap big"><span data-hf-id="hf-aedr" class="bx"><em data-hf-id="hf-kn48">21 hari</em></span></div>
-      <div data-hf-id="hf-ik7n" id="s2-c4" class="s2-cap"><span data-hf-id="hf-nwp0" class="bx">So tengok dekat <em data-hf-id="hf-hycp">Instagram</em></span></div>
-      <div data-hf-id="hf-em3m" id="s2-c5" class="s2-cap"><span data-hf-id="hf-fubv" class="bx">and then tengok <em data-hf-id="hf-pfnz">review</em></span></div>
-      <div data-hf-id="hf-anzl" id="s2-c6" class="s2-cap"><span data-hf-id="hf-lnhh" class="bx">semua on the page</span></div>
-    </div>
   </div>
 
   <script>
@@ -204,8 +168,20 @@
       const tl = gsap.timeline({ paused: true });
 
       // ---- camera: punch-ins that keep her face high and centred ----
-      tl.fromTo("#s2-cam-a", { x: -250, y: -560, scale: 1.33 }, { x: -300, y: -640, scale: 1.4, duration: 5.4, ease: "none" }, 0);
-      tl.fromTo("#s2-cam-b", { x: -165, y: -600, scale: 1.3 }, { x: -200, y: -660, scale: 1.35, duration: 5.85, ease: "none" }, 5.4);
+      // A plays, then the freeze punches in a touch
+      tl.fromTo("#s2-cam-a", { x: -311, y: -544, scale: 1.33 }, { x: -321, y: -557, scale: 1.345, duration: 0.7, ease: "none" }, 0);
+      tl.to("#s2-cam-a", { x: -369, y: -624, scale: 1.42, duration: 0.35, ease: "expo.out" }, 0.7);
+      tl.fromTo("#s2-cam-b", { x: -149, y: -576, scale: 1.3 }, { x: -155, y: -585, scale: 1.31, duration: 0.7, ease: "none" }, 4.45);
+      tl.to("#s2-cam-b", { x: -181, y: -683, scale: 1.36, duration: 0.35, ease: "expo.out" }, 5.15);
+
+      // ---- freeze moments: white flash, the frame dims slightly so the words pop ----
+      function freeze(t, end) {
+        tl.fromTo("#s2-ff", { opacity: 0.85 }, { opacity: 0, duration: 0.26, ease: "power2.out", immediateRender: false }, t);
+        tl.fromTo("#s2-dim", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+        tl.to("#s2-dim", { opacity: 0, duration: 0.2, ease: "power2.in" }, end);
+      }
+      freeze(0.7, 4.25);
+      freeze(5.15, 9.4);
 
       // ---- sparks: built once, deterministic angles ----
       const sparkHost = document.getElementById("s2-sparks");
@@ -248,36 +224,23 @@
         tl.to(sel, { opacity: 0, duration: 0.1 }, t + 0.5);
       }
 
-      // wave 1
-      land("#s2-w1", 0.45, -4, "#s2-fl1");
-      land("#s2-w2", 1.2, 3, "#s2-fl2");
-      land("#s2-w3", 1.85, 3, "#s2-fl3");
-      land("#s2-w4", 2.55, -3, "#s2-fl4");
-      glare("#s2-glare1", 0.35);
-      glare("#s2-glare2", 1.75);
-      blowAway(["#s2-w1", "#s2-w2", "#s2-w3", "#s2-w4"], 5.05);
-      // wave 2
-      land("#s2-w5", 5.75, 3, "#s2-fl1");
-      land("#s2-w6", 6.5, -3, "#s2-fl2");
-      land("#s2-w7", 7.15, -4, "#s2-fl3");
-      land("#s2-w8", 7.85, 3, "#s2-fl4");
-      land("#s2-w9", 8.5, -2, null);
-      glare("#s2-glare3", 5.65);
-      glare("#s2-glare4", 8.4);
-      blowAway(["#s2-w5", "#s2-w6", "#s2-w7", "#s2-w8", "#s2-w9"], 10.75);
-
-      // ---- captions (word timing from the transcript) ----
-      function cap(sel, a, b) {
-        tl.fromTo(sel, { opacity: 0, y: 26, filter: "blur(6px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.16, ease: "power3.out" }, a);
-        tl.to(sel, { opacity: 0, filter: "blur(6px)", duration: 0.12, ease: "power2.in" }, b - 0.12);
-      }
-      cap("#s2-c1", 0.12, 1.9);
-      cap("#s2-c2", 1.92, 3.48);
-      tl.fromTo("#s2-c3", { scale: 0.5 }, { scale: 1, duration: 0.4, ease: "back.out(2)" }, 3.5);
-      cap("#s2-c3", 3.5, 5.38);
-      cap("#s2-c4", 5.5, 8.05);
-      cap("#s2-c5", 8.07, 9.85);
-      cap("#s2-c6", 9.87, 11.2);
+      // wave 1 — over freeze A
+      land("#s2-w1", 0.95, -4, "#s2-fl1");
+      land("#s2-w2", 1.55, 3, "#s2-fl2");
+      land("#s2-w3", 2.15, 3, "#s2-fl3");
+      land("#s2-w4", 2.75, -3, "#s2-fl4");
+      glare("#s2-glare1", 0.85);
+      glare("#s2-glare2", 2.05);
+      blowAway(["#s2-w1", "#s2-w2", "#s2-w3", "#s2-w4"], 4.1);
+      // wave 2 — over freeze B
+      land("#s2-w5", 5.4, 3, "#s2-fl1");
+      land("#s2-w6", 6.0, -3, "#s2-fl2");
+      land("#s2-w7", 6.6, -4, "#s2-fl3");
+      land("#s2-w8", 7.2, 3, "#s2-fl4");
+      land("#s2-w9", 7.8, -2, null);
+      glare("#s2-glare3", 5.3);
+      glare("#s2-glare4", 7.7);
+      blowAway(["#s2-w5", "#s2-w6", "#s2-w7", "#s2-w8", "#s2-w9"], 9.25);
 
       window.__timelines["s2-storm"] = tl;
     })();

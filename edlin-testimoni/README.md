@@ -1,16 +1,16 @@
 # Testimoni Puan Edlin Nur — Asyura Confinement (HyperFrames)
 
-9:16, 1080×1920, 30 fps, 56.65 s.
+9:16, 1080×1920, 30 fps, 55.1 s. Tiada muzik latar (hanya suara intro + SFX).
 
 | # | Scene | Masa |
 |---|-------|------|
 | 1 | Intro freeze-frame: sticker cut-out, halftone, doodle boil, suara "Hi, this is Puan Edlin Nur…" | 0 – 6.2 |
-| 2 | Video sambung + highlight storm kata positif + caption | 6.2 – 17.45 |
-| 3 | "What does she say about Asyura Confinement?" | 17.45 – 19.85 |
-| 4 | Screenshot testimoni WhatsApp + marker highlight + transkripsi 4 petikan | 19.85 – 35.85 |
-| 5 | "Pantang makan apa tu?" | 35.85 – 37.65 |
-| 6 | Orbit menu pantang — Breakfast / Lunch / Dinner | 37.65 – 51.65 |
-| 7 | Outro | 51.65 – 56.65 |
+| 2 | Video sambung (senyap) → freeze frame + highlight storm kata positif, 2 gelombang | 6.2 – 15.9 |
+| 3 | "What does she say about Asyura Confinement?" | 15.9 – 18.3 |
+| 4 | Screenshot testimoni WhatsApp + marker highlight + transkripsi 4 petikan | 18.3 – 34.3 |
+| 5 | "Pantang makan apa tu?" | 34.3 – 36.1 |
+| 6 | Orbit menu pantang — Breakfast / Lunch / Dinner | 36.1 – 50.1 |
+| 7 | Outro | 50.1 – 55.1 |
 
 ## Footage proxies (not in git)
 
@@ -31,5 +31,5 @@ npx hyperframes preview          # Studio
 npx hyperframes render --quality delivery -o renders/final.mp4
 ```
 
-Music: generated locally with MusicGen (facebook/musicgen-small). SFX: bundled HyperFrames set (Pixabay licence).
+SFX: bundled HyperFrames set (Pixabay licence).
 Intro voice: Kokoro TTS (af_bella).
