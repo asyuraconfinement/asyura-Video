@@ -1,0 +1,120 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "DM Serif Display";
+      src: url("assets/fonts/DMSerifDisplay-Regular.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "DM Serif Display Italic";
+      src: url("assets/fonts/DMSerifDisplay-Italic.ttf") format("truetype");
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1c2a21;
+    }
+    .s7-full {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+    }
+    #s7-cam {
+      transform-origin: 540px 1000px;
+    }
+    #s7-vid {
+      object-fit: cover;
+    }
+    #s7-grad {
+      background:
+        linear-gradient(180deg, rgba(22, 34, 26, 0.95) 0%, rgba(22, 34, 26, 0.9) 36%, rgba(22, 34, 26, 0.35) 50%, rgba(22, 34, 26, 0) 60%),
+        linear-gradient(0deg, rgba(22, 34, 26, 0.55) 0%, rgba(22, 34, 26, 0) 22%);
+    }
+    #s7-text {
+      position: absolute;
+      left: 90px;
+      width: 900px;
+      top: 300px;
+      text-align: center;
+    }
+    #s7-l1,
+    #s7-l2 {
+      font-family: "DM Serif Display Italic", serif;
+      font-size: 74px;
+      line-height: 1.08;
+      color: #f6f0e6;
+    }
+    #s7-l2 {
+      color: #f3d48b;
+    }
+    #s7-rule {
+      width: 120px;
+      height: 3px;
+      margin: 30px auto 28px;
+      background: #c9a15c;
+      transform-origin: 50% 50%;
+    }
+    #s7-brand {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: 54px;
+      letter-spacing: 0.3em;
+      margin-left: 0.3em;
+      color: #ffffff;
+      text-transform: uppercase;
+      font-size: 46px;
+    }
+    #s7-tags {
+      margin-top: 18px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 500;
+      font-size: 29px;
+      letter-spacing: 0.04em;
+      color: rgba(246, 240, 230, 0.82);
+    }
+    #s7-cta {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 18px 40px;
+      border-radius: 999px;
+      background: #f3d48b;
+      color: #1f2e25;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 800;
+      font-size: 34px;
+      letter-spacing: 0.04em;
+    }
+  </style>
+
+  <div data-hf-id="hf-vdkf" id="root" data-composition-id="s7-outro" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-av4a" id="s7-cam" class="s7-full">
+      <video data-color-grading="{&quot;preset&quot;:&quot;skin-soft&quot;,&quot;intensity&quot;:0.62,&quot;adjust&quot;:{&quot;exposure&quot;:0.04,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.14,&quot;shadows&quot;:0.1,&quot;whites&quot;:-0.04,&quot;blacks&quot;:-0.04,&quot;temperature&quot;:-0.04,&quot;tint&quot;:0.01,&quot;vibrance&quot;:0.04,&quot;saturation&quot;:0.02},&quot;details&quot;:{&quot;vignette&quot;:0.05,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-cagk" id="s7-vid" class="clip s7-full" src="assets/video/edlin.mp4" data-start="0" data-duration="5" data-media-start="34.6" data-track-index="0" muted playsinline></video>
+    </div>
+    <div data-hf-id="hf-yjip" id="s7-grad" class="s7-full"></div>
+    <div data-hf-id="hf-qfy1" id="s7-text">
+      <div data-hf-id="hf-mc4r" id="s7-l1">Berpantang dengan tenang,</div>
+      <div data-hf-id="hf-3mi8" id="s7-l2">dijaga sepenuh hati.</div>
+      <div data-hf-id="hf-mx4e" id="s7-rule"></div>
+      <div data-hf-id="hf-6gl8" id="s7-brand" data-var-text="brand">ASYURA CONFINEMENT</div>
+      <div data-hf-id="hf-fyrd" id="s7-tags">Confinement Lady · Rawatan · Menu Pantang</div>
+      <div data-hf-id="hf-ss51" id="s7-cta">Tempah slot anda sekarang</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s7-cam", { scale: 1.12 }, { scale: 1.02, duration: 5, ease: "power1.out" }, 0);
+      tl.fromTo("#s7-grad", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 0);
+      tl.fromTo("#s7-l1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 0.25);
+      tl.fromTo("#s7-l2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 0.55);
+      tl.fromTo("#s7-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "expo.out" }, 0.85);
+      tl.fromTo("#s7-brand", { opacity: 0, scale: 1.25, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out" }, 1.05);
+      tl.fromTo("#s7-tags", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, 1.45);
+      tl.fromTo("#s7-cta", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.8)" }, 1.75);
+      window.__timelines["s7-outro"] = tl;
+    })();
+  </script>
+</template>
