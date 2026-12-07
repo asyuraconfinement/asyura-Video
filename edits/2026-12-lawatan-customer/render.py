@@ -33,8 +33,7 @@ ZOOM_CUTS = [8.883, 16.55, 24.75]   # cuts that get the zoom-through treatment
 ZT_HALF = 0.20                      # seconds each side of the cut
 HUG_PUSH = (25.6, 28.6)
 CHECK_IN, CHECK_OUT = 16.75, 28.4
-CHECK_ITEMS = [("bawa buah tangan", 16.95), ("ziarah mommy", 17.45),
-               ("jumpa family", 20.85), ("pelukan hangat", 25.4)]
+CHECK_ITEMS = [("Ziarah mommy Edlin", 17.2), ("short feedback interview", 18.85)]
 PULL_START, PULL_END = 28.7, 29.5
 TAIL_HOLD = 1.0                     # freeze last frame for this long
 
@@ -196,7 +195,8 @@ def draw_doodles(canvas, t):
 # ---- checklist card -------------------------------------------------------------
 F_ITEM = ImageFont.truetype(FONT_SEMI, 36)
 F_HEAD = ImageFont.truetype(FONT_BOLD, 24)
-CARD_X, CARD_Y, CARD_W = 56, 380, 470
+CARD_X, CARD_Y = 56, 380
+CARD_W = int(max(F_ITEM.getlength(l) for l, _ in CHECK_ITEMS)) + 140
 ROW_H = 64
 CARD_H = 76 + ROW_H * len(CHECK_ITEMS) + 18
 
