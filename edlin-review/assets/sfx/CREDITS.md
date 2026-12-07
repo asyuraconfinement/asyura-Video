@@ -33,3 +33,10 @@ All files are distributed under the [Pixabay Content License](https://pixabay.co
 - Redistribution as part of derivative works (such as videos rendered with HyperFrames)
 
 without any attribution requirement.
+
+## Rating reaction (added for the Puan Edlin review)
+
+Both are CC0 1.0 (public domain, no attribution required), found through Openverse, trimmed and faded here:
+
+- `applause.mp3` — "Applause 2.WAV" by Sandermotions, https://freesound.org/people/Sandermotions/sounds/277021 (CC0 1.0)
+- `wow.mp3` — "voices saying uaaau.mp3" by fenanada, https://freesound.org/people/fenanada/sounds/686546 (CC0 1.0)

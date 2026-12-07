@@ -13,7 +13,7 @@ import sys
 W, H = 1080, 1920
 FPS = 24
 END_CARD = 3.5          # logo card length
-CAPTION_TOP = 1560      # bottom 20% of the frame starts at y=1536
+CAPTION_TOP = 1245      # caption centre y=1320: ~31% up from the bottom, clear of Puan Edlin's face at every punch-in
 YELLOW = "#FFD23F"
 FONT = "Montserrat"
 FOCUS = "56% 47%"       # punch-in centre: Puan Edlin's face
@@ -133,17 +133,12 @@ def main(edl_path):
 
     # ---------- hook (top band, over the first section) ----------
     h_end = sec["hook"]["end"]
-    swap = 4.34  # "kakak pun bertukar jadi…" starts
+    swap = 0.9  # second line of the hook lands
+    # Hook line as the client wrote it: "Emergency C-section lebih perlukan bantuan CL".
     hook_body = f"""    <div id="hook-scrim" class="clip" data-start="0" data-duration="{h_end}" data-track-index="0"></div>
-    <div id="hook-a" class="clip hook" data-start="0" data-duration="{swap}" data-track-index="1">
-      <div class="hook-kicker">BERSALIN</div>
+    <div id="hook-a" class="clip hook" data-start="0" data-duration="{h_end}" data-track-index="1">
       <div class="hook-big">EMERGENCY<br/>C-SECTION</div>
-      <div class="hook-sub">&amp; perlukan CL saat-saat akhir</div>
-    </div>
-    <div id="hook-b" class="clip hook" data-start="{swap}" data-duration="{round(h_end - swap, 3)}" data-track-index="1">
-      <div class="hook-kicker">TAPI KAKAK CL INI</div>
-      <div class="hook-big">JAGA BABY<br/>BERJAM-JAM</div>
-      <div class="hook-sub">di hospital</div>
+      <div class="hook-line">LEBIH PERLUKAN<br/>BANTUAN CL</div>
     </div>"""
     hook_css = """    #hook-scrim { position: absolute; left: 0; right: 0; top: 0; height: 900px;
       background: linear-gradient(to bottom, rgba(0,0,0,.55), rgba(0,0,0,.25) 60%, rgba(0,0,0,0)); }
@@ -151,16 +146,11 @@ def main(edl_path):
       text-shadow: 0 3px 18px rgba(0,0,0,.5); }
     .hook-kicker { font-weight: 700; font-size: 40px; letter-spacing: 0.18em; opacity: .9; }
     .hook-big { font-weight: 900; font-size: 92px; line-height: 0.98; margin-top: 14px; letter-spacing: -0.01em; }
-    .hook-sub { font-weight: 600; font-size: 38px; margin-top: 22px; opacity: .92; }"""
+    .hook-line { font-weight: 800; font-size: 58px; line-height: 1.08; margin-top: 26px; letter-spacing: 0.03em; }"""
     hook_js = f"""    tl.fromTo("#hook-scrim", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.25 }}, 0);
-    tl.fromTo("#hook-a .hook-kicker", {{ opacity: 0, y: -16 }}, {{ opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }}, 0.1);
     tl.fromTo("#hook-a .hook-big", {{ opacity: 0, scale: 1.25 }}, {{ opacity: 1, scale: 1, duration: 0.35, ease: "power4.out" }}, 0.2);
-    tl.fromTo("#hook-a .hook-sub", {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }}, 1.0);
-    tl.to("#hook-a .hook-big, #hook-a .hook-kicker, #hook-a .hook-sub", {{ opacity: 0, duration: 0.15 }}, {swap - 0.15});
-    tl.fromTo("#hook-b .hook-kicker", {{ opacity: 0, y: -16 }}, {{ opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }}, {swap});
-    tl.fromTo("#hook-b .hook-big", {{ opacity: 0, scale: 1.25 }}, {{ opacity: 1, scale: 1, duration: 0.35, ease: "power4.out" }}, {swap + 0.1});
-    tl.fromTo("#hook-b .hook-sub", {{ opacity: 0, y: 14 }}, {{ opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }}, {swap + 0.8});
-    tl.to("#hook-scrim, #hook-b .hook-big, #hook-b .hook-kicker, #hook-b .hook-sub", {{ opacity: 0, duration: 0.25 }}, {h_end - 0.3});"""
+    tl.fromTo("#hook-a .hook-line", {{ opacity: 0, y: 24 }}, {{ opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }}, {swap});
+    tl.to("#hook-scrim, #hook-a .hook-big, #hook-a .hook-line", {{ opacity: 0, duration: 0.25 }}, {h_end - 0.3});"""
     open("compositions/hook.html", "w").write(scene("hook", hook_body, hook_css, hook_js, h_end))
 
     # ---------- name card + section labels + rating ----------
@@ -245,24 +235,29 @@ def main(edl_path):
     open("compositions/endcard.html", "w").write(scene("endcard", ec_body, ec_css, ec_js, END_CARD))
 
     # ---------- sound effects: peak lands one frame after the picture ----------
-    PEAK = {"whoosh": 0.162, "pop": 0.12, "sparkle": 0.027, "impact-bass-2": 1.986}
-    DUR = {"whoosh": 0.575, "pop": 0.72, "sparkle": 1.802, "impact-bass-2": 2.592}
-    VOL = {"whoosh": 0.3, "pop": 0.6, "sparkle": 0.22, "impact-bass-2": 0.14}
+    PEAK = {"whoosh": 0.162, "pop": 0.12, "sparkle": 0.027, "impact-bass-2": 1.986, "wow": 0.0, "applause": 0.0}
+    DUR = {"whoosh": 0.575, "pop": 0.72, "sparkle": 1.802, "impact-bass-2": 2.592, "wow": 2.0, "applause": 3.2}
+    VOL = {"whoosh": 0.3, "pop": 0.6, "sparkle": 0.22, "impact-bass-2": 0.14, "wow": 0.5, "applause": 0.35}
+    # "Lima" is the rating section's first cut: the crowd reacts as soon as she has said it.
+    lima_end = next(c for c in edl["cuts"] if c["sec"] == "rating")
+    lima_end = round(lima_end["at"] + lima_end["out"] - lima_end["in"], 3)
     hits = [
         ("whoosh", 0.2, "hook-in"),
-        ("whoosh", swap + 0.1, "hook-swap"),
+        ("whoosh", swap, "hook-line"),
         ("pop", f0, "name"),
         ("whoosh", sec["care"]["start"], "lab-care"),
         ("whoosh", sec["food"]["start"], "lab-food"),
         ("whoosh", sec["routine"]["start"], "lab-routine"),
         ("pop", r0 + 0.1, "rating"),
         ("sparkle", r0 + 0.45, "stars"),
+        ("wow", lima_end - 0.05, "wow"),
+        ("applause", lima_end, "applause"),
         ("impact-bass-2", speech - 0.3 + 0.3, "logo"),
     ]
     sfx = []
     for name, t, tag in hits:
         st = round(max(0.0, t + FRAME - PEAK[name]), 3)
-        lane = 6 if name == "sparkle" else 5  # sparkle overlaps the rating pop
+        lane = {"sparkle": 6, "wow": 7, "applause": 8}.get(name, 5)  # rating sounds overlap each other
         sfx.append(
             f'      <audio id="sfx-{tag}" class="clip" src="assets/sfx/{name}.mp3" data-start="{st}" '
             f'data-duration="{DUR[name]}" data-volume="{VOL[name]}" data-track-index="{lane}"></audio>'

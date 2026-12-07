@@ -19,16 +19,16 @@
     .r-stars { position: absolute; left: 120px; right: 120px; top: 640px; display: flex; justify-content: center; gap: 18px; }
     .star { width: 84px; height: 84px; fill: #FFD23F; filter: drop-shadow(0 4px 10px rgba(0,0,0,.45)); }
   </style>
-  <div id="root" data-composition-id="overlays" data-width="1080" data-height="1920" data-duration="52.833">
+  <div id="root" data-composition-id="overlays" data-width="1080" data-height="1920" data-duration="70.458">
     <div id="name-card" class="clip" data-start="8.792" data-duration="3.6" data-track-index="0">
       <div class="name">PUAN EDLIN NUR</div>
       <div class="name-sub"><span class="num">21</span> HARI BERPANTANG</div>
       <div class="name-sub">BERSAMA ASYURA CONFINEMENT</div>
     </div>
     <div id="lab-care" class="clip lab" data-start="13.417" data-duration="2.6" data-track-index="0"><span class="pill">RAWATAN &amp; PENJAGAAN</span></div>
-    <div id="lab-food" class="clip lab" data-start="18.083" data-duration="2.6" data-track-index="0"><span class="pill">PEMAKANAN BERPANTANG</span></div>
-    <div id="lab-routine" class="clip lab" data-start="26.292" data-duration="2.6" data-track-index="0"><span class="pill">RUTIN HARIAN</span></div>
-    <div id="rating" class="clip" data-start="42.542" data-duration="3.8" data-track-index="0">
+    <div id="lab-food" class="clip lab" data-start="22.833" data-duration="2.6" data-track-index="0"><span class="pill">PEMAKANAN BERPANTANG</span></div>
+    <div id="lab-routine" class="clip lab" data-start="33.417" data-duration="2.6" data-track-index="0"><span class="pill">RUTIN HARIAN</span></div>
+    <div id="rating" class="clip" data-start="60.167" data-duration="3.8" data-track-index="0">
       <div id="rating-scrim"></div>
       <div class="r-label">RATING SERVIS CL</div>
       <div class="r-score"><span class="num">5</span><span class="r-of">/<span class="num">5</span></span></div>
@@ -42,19 +42,19 @@
     tl.to("#name-card .name, #name-card .name-sub", { opacity: 0, duration: 0.3 }, 12.042);
     tl.fromTo("#lab-care .pill", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 13.417);
     tl.to("#lab-care .pill", { opacity: 0, duration: 0.3 }, 15.667);
-    tl.fromTo("#lab-food .pill", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 18.083);
-    tl.to("#lab-food .pill", { opacity: 0, duration: 0.3 }, 20.333);
-    tl.fromTo("#lab-routine .pill", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 26.292);
-    tl.to("#lab-routine .pill", { opacity: 0, duration: 0.3 }, 28.542);
-    tl.fromTo("#rating-scrim", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 42.542);
-    tl.fromTo("#rating .r-label", { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 42.542);
-    tl.fromTo("#rating .r-score", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 42.642);
-    tl.fromTo("#star-0", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 42.992);
-    tl.fromTo("#star-1", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 43.082);
-    tl.fromTo("#star-2", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 43.172);
-    tl.fromTo("#star-3", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 43.262);
-    tl.fromTo("#star-4", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 43.352);
-    tl.to("#rating-scrim, #rating .r-label, #rating .r-score, #rating .r-stars", { opacity: 0, duration: 0.3 }, 45.992);
+    tl.fromTo("#lab-food .pill", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 22.833);
+    tl.to("#lab-food .pill", { opacity: 0, duration: 0.3 }, 25.083);
+    tl.fromTo("#lab-routine .pill", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "power3.out" }, 33.417);
+    tl.to("#lab-routine .pill", { opacity: 0, duration: 0.3 }, 35.667);
+    tl.fromTo("#rating-scrim", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 60.167);
+    tl.fromTo("#rating .r-label", { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 60.167);
+    tl.fromTo("#rating .r-score", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 60.267);
+    tl.fromTo("#star-0", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 60.617);
+    tl.fromTo("#star-1", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 60.707);
+    tl.fromTo("#star-2", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 60.797);
+    tl.fromTo("#star-3", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 60.887);
+    tl.fromTo("#star-4", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "back.out(3)" }, 60.977);
+    tl.to("#rating-scrim, #rating .r-label, #rating .r-score, #rating .r-stars", { opacity: 0, duration: 0.3 }, 63.617);
     window.__timelines["overlays"] = tl;
   </script>
 </template>

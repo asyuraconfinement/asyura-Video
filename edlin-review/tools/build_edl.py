@@ -26,15 +26,21 @@ PHRASES = [
     (20.46, 20.46, "found", 1.0),       # alhamdulillah
     # Treatment & care
     (42.61, 47.85, "care", 1.3),        # pagi saya bangun dia dah prepare everything, makan pun dah, tak payah fikir sangat
+    (51.73, 56.35, "care", 1.0),        # jadual rawatan itu memang sama everyday lah, dari pagi ke petang
     # Food
     (68.37, 72.27, "food", 1.0),        # saya nak kurangkan berat badan sikit, so kakak tahu porsi nasi macam mana
+    (73.45, 75.29, "food", 1.3),        # malam-malam saya tak makan nasi sangat, dia pun tahu
     (76.17, 77.35, "food", 1.35),       # dia cukup-cukupkan lauk tu
     (78.83, 80.57, "food", 1.0),        # berjaya sikit lah turun-turun tu
     # Daily routine
     (101.03, 105.85, "routine", 1.0),   # selalunya saya sebelum subuh dah bangun sebab tukar shift dengan suami
+    (113.86, 114.60, "routine", 1.3),   # selalu bertembung dekat dapur
+    (116.28, 118.50, "routine", 1.3),   # akak akan beritahu lah
     (118.68, 121.28, "routine", 1.0),   # mandian herba dah siap, boleh mandi
+    (122.90, 124.26, "routine", 1.3),   # lepas tu baby dah susu
     (124.96, 127.28, "routine", 1.3),   # dah tidur, kita orang buat rawatan lah
     (130.30, 130.98, "routine", 1.3),   # urut semua
+    (141.80, 146.50, "routine", 1.0),   # lepas habis tu saya rehat sekejap dan kakak prepare makan lunch
     (156.16, 157.38, "routine", 1.0),   # kakak sediakan makanan semua
     (157.68, 162.30, "routine", 1.35),  # kalau ada baju nak kena basuh kakak tahulah
     # Rating
@@ -53,7 +59,7 @@ DROP = {11.70}  # second "sebab"
 # Caption spelling fixes (whisper -> what was said).
 FIX = {
     "seaside": "C-SECTION", "akak": "KAKAK", "-pagi": "PAGI", "-cukupkan": "CUKUPKAN",
-    "-turun": "TURUN", "porsi": "PORSI", "lima": "5",
+    "-turun": "TURUN", "-malam": "MALAM", "porsi": "PORSI", "lima": "5",
 }
 
 MAX_GAP = 0.25     # pauses longer than this are cut

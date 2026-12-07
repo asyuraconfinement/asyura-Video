@@ -7,32 +7,21 @@
       text-shadow: 0 3px 18px rgba(0,0,0,.5); }
     .hook-kicker { font-weight: 700; font-size: 40px; letter-spacing: 0.18em; opacity: .9; }
     .hook-big { font-weight: 900; font-size: 92px; line-height: 0.98; margin-top: 14px; letter-spacing: -0.01em; }
-    .hook-sub { font-weight: 600; font-size: 38px; margin-top: 22px; opacity: .92; }
+    .hook-line { font-weight: 800; font-size: 58px; line-height: 1.08; margin-top: 26px; letter-spacing: 0.03em; }
   </style>
   <div id="root" data-composition-id="hook" data-width="1080" data-height="1920" data-duration="8.792">
     <div id="hook-scrim" class="clip" data-start="0" data-duration="8.792" data-track-index="0"></div>
-    <div id="hook-a" class="clip hook" data-start="0" data-duration="4.34" data-track-index="1">
-      <div class="hook-kicker">BERSALIN</div>
+    <div id="hook-a" class="clip hook" data-start="0" data-duration="8.792" data-track-index="1">
       <div class="hook-big">EMERGENCY<br/>C-SECTION</div>
-      <div class="hook-sub">&amp; perlukan CL saat-saat akhir</div>
-    </div>
-    <div id="hook-b" class="clip hook" data-start="4.34" data-duration="4.452" data-track-index="1">
-      <div class="hook-kicker">TAPI KAKAK CL INI</div>
-      <div class="hook-big">JAGA BABY<br/>BERJAM-JAM</div>
-      <div class="hook-sub">di hospital</div>
+      <div class="hook-line">LEBIH PERLUKAN<br/>BANTUAN CL</div>
     </div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#hook-scrim", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 0);
-    tl.fromTo("#hook-a .hook-kicker", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.1);
     tl.fromTo("#hook-a .hook-big", { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power4.out" }, 0.2);
-    tl.fromTo("#hook-a .hook-sub", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 1.0);
-    tl.to("#hook-a .hook-big, #hook-a .hook-kicker, #hook-a .hook-sub", { opacity: 0, duration: 0.15 }, 4.1899999999999995);
-    tl.fromTo("#hook-b .hook-kicker", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 4.34);
-    tl.fromTo("#hook-b .hook-big", { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power4.out" }, 4.4399999999999995);
-    tl.fromTo("#hook-b .hook-sub", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 5.14);
-    tl.to("#hook-scrim, #hook-b .hook-big, #hook-b .hook-kicker, #hook-b .hook-sub", { opacity: 0, duration: 0.25 }, 8.491999999999999);
+    tl.fromTo("#hook-a .hook-line", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.9);
+    tl.to("#hook-scrim, #hook-a .hook-big, #hook-a .hook-line", { opacity: 0, duration: 0.25 }, 8.491999999999999);
     window.__timelines["hook"] = tl;
   </script>
 </template>

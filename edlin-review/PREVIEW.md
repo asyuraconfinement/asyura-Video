@@ -1,6 +1,22 @@
 # Preview — Review Puan Edlin Nur × Asyura Confinement
 
-**Status: PREVIEW SAHAJA — belum render.** Render hanya selepas diluluskan.
+**Status: v3 PREVIEW — belum render penuh.** (v2 telah dirender sebelum ini: 56 s.)
+
+## Perubahan v3 (7 Dis 2026)
+
+- **Panjang 73.7 s** (70.5 s ucapan + logo). 5 ayat Puan Edlin ditambah:
+  - Rawatan: "jadual rawatan itu memang sama everyday lah, dari pagi ke petang"
+  - Pemakanan: "malam-malam saya tak makan nasi sangat, dia pun tahu"
+  - Rutin: "selalu bertembung dekat dapur, kakak akan beritahu lah" · "lepas tu baby dah susu" · "lepas habis tu saya rehat sekejap dan kakak prepare makan lunch"
+  - Masih tiada jeda ≥ 0.45 s; suara −15.1 LUFS sebelum mix.
+- **Caption dinaikkan** ke ~30% dari bawah (tengah y = 1320), paras dada — tidak tutup muka pada semua punch-in.
+- **Hook baharu:** *EMERGENCY C-SECTION — LEBIH PERLUKAN BANTUAN CL* (satu kad, 0–8.8 s).
+- **Rating:** bunyi *wow* + tepukan sejurus selepas Puan Edlin sebut "lima" (kedua-duanya CC0, Freesound — lihat `assets/sfx/CREDITS.md`).
+- Storyboard: [`snapshots/v3/contact-sheet-1.jpg`](snapshots/v3/contact-sheet-1.jpg)
+
+---
+
+## Versi v2 (rujukan)
 
 - Format: 9:16, 1080×1920, 24 fps (ikut footage asal)
 - Panjang: **56.0 s** (52.8 s ucapan + logo 3.2 s)
